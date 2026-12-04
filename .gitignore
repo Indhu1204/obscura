@@ -1,0 +1,21 @@
+# dependencies and build output
+node_modules/
+.vercel/
+dist/
+build/
+.next/
+
+# secrets: never commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# logs and OS/editor files
+*.log
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/

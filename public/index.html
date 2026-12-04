@@ -1,0 +1,402 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>OBSCURA — Seeing what others miss</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="OBSCURA: a hybrid quantum-classical credit card fraud detection workbench. Seeing what others miss.">
+<meta name="theme-color" content="#140509">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,700;0,6..96,900;1,6..96,400&family=Inter:wght@300;400;500&display=swap">
+<style>
+:root{--o:#FF4A08;--v:#F13B13;--s:#C91C1C;--c:#870B19;--b:#30050D;--k:#140509;--iv:#FFF5ED;--ch:#E7B99B;--serif:'Bodoni Moda',Didot,'Bodoni 72',serif;--sans:Inter,system-ui,sans-serif;box-sizing:border-box}
+*{box-sizing:inherit;margin:0}html,body{height:100%}
+body{background:var(--k);color:var(--iv);font:300 14px/1.55 var(--sans);overflow-x:hidden;padding-top:env(safe-area-inset-top,0)}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:1px solid var(--ch);outline-offset:3px}
+nav{position:fixed;top:env(safe-area-inset-top,0);left:0;right:0;z-index:20;display:flex;align-items:center;gap:28px;padding:18px 32px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;background:linear-gradient(#140509cc,transparent)}
+nav .logo{font:700 20px var(--serif);letter-spacing:.02em;text-transform:none;margin-right:auto;color:var(--iv);text-decoration:none}
+nav a{color:var(--iv);text-decoration:none;opacity:.6;padding:4px 0;border-bottom:1px solid transparent;transition:.3s}
+nav a:hover{opacity:1}nav a.on{opacity:1;border-color:var(--o)}
+#mb{display:none;background:none;border:0;font-size:22px}
+main>section{display:none;min-height:100vh;padding:96px 32px 48px}main>section.on{display:block;animation:rm .7s cubic-bezier(.2,.7,.2,1)}
+@keyframes rm{from{opacity:0;transform:translateX(24px);filter:blur(6px)}}
+h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:.95;letter-spacing:-.02em}
+h2{font-size:clamp(44px,7vw,104px)}h3{font-size:28px;font-weight:400}
+.sub{font-family:var(--serif);font-style:italic;font-size:20px;color:var(--ch);margin:12px 0 28px}
+.mt{font-size:11px;letter-spacing:.1em;text-transform:uppercase;opacity:.65}
+.btn{background:var(--o);border:0;color:var(--k);padding:11px 22px;letter-spacing:.12em;font-size:11px;text-transform:uppercase;transition:.25s;border-radius:0}
+.btn:hover{background:var(--iv);transform:translateY(-1px)}.btn:disabled{opacity:.3;pointer-events:none}
+.btn.g{background:none;color:var(--iv);border:1px solid #fff4;padding:8px 14px}.btn.g:hover{border-color:var(--o);color:var(--o)}
+/* HERO */
+#home{padding:0;overflow:hidden;position:relative;background:radial-gradient(ellipse 70% 60% at 50% 38%,var(--o) 0,var(--v) 38%,var(--s) 62%,var(--c) 82%,var(--b) 100%)}
+#home:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 30%,transparent 30%,#14050999 95%),linear-gradient(transparent 55%,var(--k));pointer-events:none}
+#home svg.sp{position:absolute;left:50%;top:50%;width:min(80vh,90vw);transform:translate(-50%,-62%);opacity:.22}
+.stage{position:absolute;left:50%;top:44%;width:0;height:0;perspective:1200px}
+.sh{position:absolute;border-radius:28px;transform-origin:center;opacity:0;animation:shin 3s .2s forwards}
+.sh.a{width:380px;height:240px;left:-80px;top:-40px;background:#30050d;filter:blur(70px);transform:rotate(-14deg) skew(-18deg) scale(1.5,1.9)}
+.sh.b{width:340px;height:215px;left:-40px;top:-10px;background:#140509;filter:blur(28px);transform:rotate(-14deg) skew(-14deg) scale(1.2,1.4)}
+.sh.c{width:340px;height:215px;left:-190px;top:70px;background:#140509;filter:blur(10px);transform:rotate(-12deg) skew(-10deg) scale(.95,1.1);animation-name:shin2}
+.sh.r{width:420px;height:270px;left:-250px;top:-130px;background:var(--o);filter:blur(60px);mix-blend-mode:screen;animation-name:shin2}
+@keyframes shin{to{opacity:.85}}@keyframes shin2{to{opacity:.55}}
+.card{position:absolute;width:340px;height:215px;left:-170px;top:-108px;border-radius:18px;opacity:0;animation:cin 2.2s 1.6s forwards,fl 9s 3.8s ease-in-out infinite;transform:rotateX(52deg) rotateZ(-22deg) rotateY(6deg);transform-style:preserve-3d;
+background:linear-gradient(125deg,#3a2a2c,#120709 40%,#2a1417 62%,#0b0405),#000;box-shadow:inset 0 0 0 1px #ffb89a44,inset 2px 2px 14px #ff8a5a33,0 0 40px #ff4a0855;padding:22px;font-size:10px;letter-spacing:.2em;color:#e7b99baa}
+.card:before{content:"";position:absolute;inset:0;border-radius:18px;background:repeating-linear-gradient(115deg,#ffffff06 0 2px,transparent 2px 5px),linear-gradient(105deg,transparent 30%,#ffb89a30 48%,transparent 56%)}
+.card b{font:700 22px var(--serif);letter-spacing:.04em;color:var(--iv);display:block}
+.card i{position:absolute;left:22px;top:92px;width:42px;height:32px;border-radius:6px;background:linear-gradient(135deg,#c9a07e,#6b4b36)}
+.card u{position:absolute;left:22px;bottom:34px;text-decoration:none}.card em{position:absolute;right:22px;bottom:22px;display:flex}
+.card em:before,.card em:after{content:"";width:28px;height:28px;border-radius:50%;background:#C91C1Caa;margin-left:-10px;border:1px solid #ffb89a55}
+@keyframes cin{to{opacity:1}}@keyframes fl{50%{transform:rotateX(50deg) rotateZ(-20deg) rotateY(4deg) translateY(-10px)}}
+.fog{position:absolute;left:50%;top:44%;width:520px;height:300px;margin:-120px 0 0 -300px;background:radial-gradient(#140509dd,transparent 65%);filter:blur(30px);animation:fog 11s ease-in-out infinite;z-index:2;pointer-events:none}
+@keyframes fog{50%{transform:translate(40px,-14px) scale(1.15);opacity:.6}}
+.wm{position:absolute;left:0;right:0;bottom:4vh;z-index:4;text-align:center;font:900 clamp(70px,19vw,330px)/.8 var(--serif);letter-spacing:-.04em;color:var(--iv);text-shadow:0 0 80px #870b1966}
+.hl{position:absolute;z-index:5;left:32px;bottom:calc(4vh + 40px);font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+.hr{position:absolute;z-index:5;right:32px;top:100px;text-align:right;max-width:260px;font-family:var(--serif);font-style:italic;font-size:19px;line-height:1.3}
+.hr .btn{margin-top:18px;font-style:normal}
+.side{position:absolute;z-index:5;left:32px;top:110px;display:flex;flex-direction:column;align-items:center;gap:8px;font-size:11px}.side:after{content:"";width:1px;height:160px;background:var(--iv)}
+/* panels */
+.panel{border:1px solid #ffffff1c;background:#30050d55;padding:18px}
+.panel h4{font:400 12px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--ch);margin-bottom:12px}
+label{display:block;margin:12px 0 4px;font-size:11px;letter-spacing:.08em;opacity:.7}
+select,input[type=number],input[type=text],input[type=search]{width:100%;background:#140509;border:1px solid #ffffff2a;padding:7px 9px;border-radius:0}
+input[type=range]{width:100%;accent-color:var(--o)}
+.lab{display:grid;grid-template-columns:260px 1fr 280px;gap:14px;margin-top:18px}
+.cw{overflow:auto;border:1px solid #ffffff1c;background:radial-gradient(ellipse at 20% 0,#870b1955,var(--k) 70%);height:380px;position:relative}
+.gt{cursor:pointer}.gt rect{fill:var(--c);stroke:var(--o);stroke-width:1.2;transition:.3s}.gt text{fill:var(--iv);font:500 11px var(--sans);text-anchor:middle}
+.gt:hover rect{fill:var(--s)}.gt.done rect{fill:#a0141e;filter:drop-shadow(0 0 5px #ff4a08)}.gt.act rect{fill:var(--o);filter:drop-shadow(0 0 12px #ff4a08)}.gt.act text{fill:var(--k)}
+.gt.sel rect{stroke:var(--ch);stroke-width:2.5}.cx circle{fill:var(--o);stroke:none}
+.rw{display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #ffffff12}.rw b{font-weight:500}
+.bar{height:6px;background:var(--o);margin:3px 0 8px;transition:width .6s}
+.tl{margin-top:14px}.tr{height:4px;background:#ffffff1c;margin:10px 0}.tr i{display:block;height:100%;background:var(--o);width:0;transition:width .4s}
+#log{font-size:11px;opacity:.75;max-height:84px;overflow:auto;font-variant-numeric:tabular-nums}
+.big{font:400 clamp(44px,6vw,84px)/1 var(--serif)}
+.dz{border:1px dashed #ffffff55;padding:46px 20px;text-align:center;transition:.3s;cursor:pointer}.dz:hover,.dz.h{border-color:var(--o);background:#ff4a0814}
+.grid{display:grid;gap:14px}.g2{grid-template-columns:1fr 1fr}.g4{grid-template-columns:repeat(4,1fr)}
+.st{padding:8px 0;border-bottom:1px solid #ffffff12;display:flex;gap:10px;opacity:.35;transition:.4s}.st.on{opacity:1}.st.ok:before{content:"✓";color:var(--o)}.st.ok{opacity:1}.st.wait:before{content:"○"}
+table{width:100%;border-collapse:collapse;font-size:12px}th{font-weight:400;text-align:left;letter-spacing:.08em;color:var(--ch);padding:8px;border-bottom:1px solid #ffffff33;white-space:nowrap}
+td{padding:7px 8px;border-bottom:1px solid #ffffff10;white-space:nowrap}tbody tr{cursor:pointer;transition:.2s}tbody tr:hover{background:#ff4a0818}tr.fr td{color:#ff7a5a;background:#c91c1c22}
+.tw{overflow:auto;max-height:60vh}
+#dr{position:fixed;right:0;top:0;bottom:0;width:min(380px,100%);background:#1a060c;border-left:1px solid var(--o);z-index:30;padding:80px 24px 24px;transform:translateX(100%);transition:.5s cubic-bezier(.2,.7,.2,1);overflow:auto}#dr.on{transform:none}
+.empty{border:1px solid #ffffff1c;padding:40px;text-align:center;font-family:var(--serif);font-style:italic;font-size:22px;color:var(--ch)}
+.mr{display:grid;grid-template-columns:140px 1fr 60px;gap:12px;align-items:center;margin:6px 0}.mr .bar{margin:0}
+.ed{max-width:760px;font-family:var(--serif);font-size:19px;line-height:1.55;font-weight:400}.ed p{margin:0 0 20px}.ed h3{margin:36px 0 10px}
+.dis{font-size:22px;font-family:var(--serif);font-style:italic}
+@media(max-width:900px){nav{gap:14px;padding:14px 18px}nav a{display:none}nav.m a{display:block}nav.m{flex-wrap:wrap;background:#140509f2}#mb{display:block;color:var(--iv)}main>section{padding:84px 16px 32px}.lab,.g2,.g4{grid-template-columns:1fr}.hr{display:none}.side{display:none}.card,.sh{scale:.7}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-iteration-count:1!important;transition:none!important}}
+main>section:not(#home){padding:0;background:#fdfaf7;color:#140509}
+.hero{position:relative;height:88vh;min-height:640px;overflow:hidden;color:#fff;background:radial-gradient(ellipse 75% 70% at 62% 36%,var(--o) 0,var(--v) 36%,var(--s) 60%,var(--c) 82%,var(--b) 100%)}
+.hero:after{content:"";position:absolute;inset:0;z-index:2;background:radial-gradient(ellipse at 55% 30%,transparent 35%,#14050966 100%),linear-gradient(transparent 60%,#fdfaf7 99%);pointer-events:none}
+.hs{position:absolute;inset:0}.hero .stage{left:70%;top:36%;scale:.85}.hero.v2 .stage{left:76%;top:30%;scale:.7}
+.hs svg.k{position:absolute;right:5%;top:14%;width:min(620px,62vw);filter:drop-shadow(0 40px 40px #140509aa);opacity:0;animation:cin 2s .6s forwards}
+.ht{position:absolute;z-index:3;left:32px;right:32px;bottom:24%;display:grid;grid-template-columns:1fr minmax(0,280px);gap:40px;align-items:end;text-shadow:0 2px 40px #870b1988}
+.ht h2{color:#fff;font-size:clamp(48px,8vw,124px);margin-top:12px;animation:hrv 1.2s .3s both}
+.ht p{font:italic 400 19px/1.35 var(--serif)}
+@keyframes hrv{from{opacity:0;transform:translateY(24px)}}
+.wk{max-width:1240px;margin:0 auto;padding:36px 36px 72px;border:solid #e8e0da;border-width:0 1px;animation:wkin 1s .4s both}
+@keyframes wkin{from{opacity:0;transform:translateY(30px)}}
+.an{display:flex;align-items:center;gap:8px;margin-bottom:28px;opacity:1}.an:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--v)}
+.wk .panel{background:none;border:0;border-top:1px solid #140509;padding:14px 0 0}
+.wk .panel h4{color:#140509;font:700 20px var(--serif);letter-spacing:0;text-transform:none}
+.wk select,.wk input[type=number],.wk input[type=search],.wk input[type=text]{background:#fff;border-color:#d9d0c9;color:#140509}
+.wk .dz{border-color:#c9bfb8}.wk .dz:hover,.wk .dz.h{border-color:var(--v);background:#f13b1310}
+.wk .btn{background:var(--v);color:#fff}.wk .btn:hover{background:#140509}
+.wk .btn.g{background:none;color:#140509;border:1px solid #cfc5be}.wk .btn.g:hover{border-color:var(--v);color:var(--v)}
+.wk .rw,.wk .st{border-color:#e8e0da}.wk .tr{background:#e8e0da}.wk #log{color:#4a3d38}
+.wk th{color:#6b5d57;border-color:#140509}.wk td{border-color:#eee6e0}.wk tbody tr:hover{background:#f13b1310}.wk tr.fr td{color:var(--s);background:#c91c1c10}
+.wk .empty{border-color:#e8e0da;color:var(--c)}.wk .cw{border:0;background:radial-gradient(ellipse at 20% 0,#870b19,#30050d 55%,#140509)}
+#dr{background:#fffdfb;color:#140509}#dr .btn.g{color:#140509;border-color:#ccc}
+nav.sc{background:#140509f2}
+@media(max-width:900px){.hero{min-height:560px}.ht{grid-template-columns:1fr;bottom:20%}.ht p{display:none}.wk{padding:24px 16px}.hero .stage{left:62%;top:30%;scale:.5}}
+:root{--g:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 1.2 -.1'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+#home{background:radial-gradient(ellipse 90% 28% at 50% 66%,#ff5a0a77,transparent),radial-gradient(ellipse 62% 56% at 50% 40%,#ff6c12 0,#FF4A08 16%,#F13B13 36%,#C91C1C 56%,#870B19 74%,#30050D 90%,#140509 100%)}
+.hero{background:radial-gradient(ellipse 90% 28% at 60% 62%,#ff5a0a66,transparent),radial-gradient(ellipse 70% 62% at 62% 38%,#ff6c12 0,#FF4A08 16%,#F13B13 36%,#C91C1C 58%,#870B19 76%,#30050D 92%,#140509 100%)}
+#home:before,.hero:before{content:"";position:absolute;inset:0;z-index:3;pointer-events:none;opacity:.32;mix-blend-mode:overlay;background:var(--g)}
+#home.on{animation:env 2.4s ease both}@keyframes env{from{filter:brightness(0)}}
+.sh,.card{transition:translate .9s cubic-bezier(.2,.7,.2,1)}
+.sh.a,.sh.b,.sh.c{translate:calc(var(--px,0)*-30px) calc(var(--py,0)*-14px)}.sh.r{translate:calc(var(--px,0)*46px) calc(var(--py,0)*20px)}.card{translate:calc(var(--px,0)*12px) calc(var(--py,0)*8px);filter:blur(.35px)}
+.card:after{content:"";position:absolute;inset:0;border-radius:18px;background:var(--g);opacity:.4;mix-blend-mode:overlay}
+.wm span{display:inline-block;opacity:0;transform:translateY(45%);filter:blur(14px);animation:lt 1.7s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:calc(2.6s + var(--i)*.1s)}
+@keyframes lt{to{opacity:1;transform:none;filter:none}}
+#home svg.sp{animation:sp 3s 3s both}@keyframes sp{from{opacity:0}}
+.sp path{stroke-dasharray:1200;animation:dr 4s 2.8s both}@keyframes dr{from{stroke-dashoffset:1200}to{stroke-dashoffset:0}}
+#home .hr,#home .hl,#home .side{opacity:0;animation:cin 1.6s 3.6s forwards}
+.bar{animation:bw .9s cubic-bezier(.2,.7,.2,1)}@keyframes bw{from{width:0}}
+.cw{cursor:grab}.cw.eh .gt:not(.en){opacity:.22}.cw.eh .gt.en line{stroke:#FF4A08;stroke-width:2.4}
+#intel .g2{grid-template-columns:5fr 4fr;gap:72px}#intel .g2>div:first-child{padding-right:48px;border-right:1px solid #e8e0da}
+.lab{gap:36px}.g2g{display:grid;grid-template-columns:5fr 6fr;gap:56px;margin-top:8px}
+.md{margin-bottom:6px}.md summary{display:flex;justify-content:space-between;align-items:baseline;cursor:pointer;border-top:1px solid #140509;padding:12px 0;list-style:none;font:400 24px var(--serif)}.md summary::-webkit-details-marker{display:none}.md[open] summary{color:var(--v)}
+.md>*:not(summary){animation:wkin .6s both}
+.rv{opacity:0;transform:translateY(28px);transition:opacity 1s,transform 1s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+.pc{stroke-dasharray:1000;animation:dr 1.6s ease both}
+@media(max-width:900px){#intel .g2,.g2g{grid-template-columns:1fr;gap:28px}#intel .g2>div:first-child{border:0;padding:0}}
+@media(prefers-reduced-motion:reduce){*{animation-delay:0s!important}.rv{opacity:1;transform:none}}
+
+:root{--gx:max(32px,calc((100vw - 1240px)/2 + 36px))}
+nav{padding:18px var(--gx)}
+#home{height:100vh;min-height:620px}
+.side,.hl,.ht{left:var(--gx)}.ht{right:var(--gx)}.hr,.hl2{right:var(--gx);left:auto}
+.hl{bottom:calc(4vh + min(15.6vw,270px) + 20px)}
+.hl,.hl2{font:300 11px/1.8 var(--sans);letter-spacing:.16em;text-transform:uppercase}.hl2{text-align:right}
+.hr{top:112px;max-width:300px;text-align:right;font:300 14px/1.6 var(--sans)}
+.hr p{font:400 30px/1.08 var(--serif);letter-spacing:-.01em;margin:10px 0 8px}
+.hr span{display:block;opacity:.88}.hr .mt{opacity:.8}
+.hr input{margin:16px 0 8px;accent-color:#fff}
+.qb{display:flex;height:6px;background:#ffffff33}.qb i{display:block;height:100%;transition:width .5s cubic-bezier(.2,.7,.2,1)}#q0{background:#fff}#q1{background:#140509}
+.qr{display:flex;justify-content:space-between;gap:12px;margin-top:8px;font-size:10px;letter-spacing:.1em;text-transform:uppercase}
+.hr .btn{background:none;border:1px solid #fff;color:#fff;padding:8px 16px;margin-top:14px;transform:none}.hr .btn:hover{background:#fff;color:var(--s)}
+.hr a.btn{border:0;border-bottom:1px solid #fff;padding:6px 0;margin-left:18px}.hr a.btn:hover{background:none;color:var(--ch)}
+#home.on~#home2{display:block}
+.fb{height:240px;position:relative;background:linear-gradient(#140509 0,#5c1409 22%,#a42310 42%,#f04611 62%,#ffb06a 82%,#fdfaf7 100%)}
+.fb:before{content:"";position:absolute;inset:0;background:var(--g);opacity:.3;mix-blend-mode:overlay}
+.hh2{font-weight:400;max-width:980px;letter-spacing:-.03em;margin:8px 0 40px}
+.sec{margin-top:96px}.sec h3{font-size:clamp(34px,4vw,56px);font-weight:400;letter-spacing:-.02em;margin-bottom:20px}
+.rm{display:grid;grid-template-columns:64px minmax(0,1fr) minmax(0,1.3fr) 40px;gap:20px;align-items:baseline;padding:26px 8px;border-top:1px solid #140509;text-decoration:none;color:#140509;transition:padding .5s cubic-bezier(.2,.7,.2,1),background .5s,color .3s}
+.rm span{font:400 13px var(--sans);letter-spacing:.12em;color:#8b7d76}.rm b{font:400 clamp(28px,4vw,52px)/1 var(--serif);letter-spacing:-.02em}.rm i{font:300 15px/1.6 var(--sans);font-style:normal;color:#4a3d38}.rm em{font:400 28px var(--serif);font-style:normal;transition:.4s}
+.rm:hover{padding-left:28px;background:linear-gradient(90deg,#ff6a1f2e,transparent 70%);color:var(--c)}.rm:hover em{transform:translateX(8px);color:var(--v)}
+.pl{display:flex;flex-wrap:wrap;border-top:1px solid #140509;margin-top:6px}
+.ps{flex:1;min-width:120px;text-align:left;background:none;border:0;border-left:1px solid #e8e0da;border-bottom:2px solid transparent;padding:14px 12px;font:400 16px/1.2 var(--serif);color:#140509;transition:.3s}.ps:hover{background:#f13b1310}.ps.on{color:var(--v);border-bottom-color:var(--v)}
+.pd{display:grid;grid-template-columns:1fr 1fr 2fr;gap:36px;padding:24px 0;border-bottom:1px solid #e8e0da;animation:wkin .5s both}
+.pd b{display:block;font:400 11px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#6b5d57;margin-bottom:6px}.pd p{font:400 18px/1.4 var(--serif)}.pd code{font:400 12px var(--sans);color:var(--c)}
+.stp{display:flex;flex-wrap:wrap;border-bottom:1px solid #e8e0da;margin-bottom:28px}
+.stp a{flex:1;min-width:90px;text-decoration:none;color:#8b7d76;padding:0 0 12px;font:400 12px var(--sans);letter-spacing:.14em;text-transform:uppercase;border-bottom:2px solid transparent;margin-bottom:-1px;transition:.3s}.stp b{display:block;font:400 22px var(--serif);letter-spacing:0}.stp a:hover{color:#140509}.stp a.on{color:var(--v);border-color:var(--v)}
+.nxt{display:flex;justify-content:space-between;margin-top:64px;padding-top:20px;border-top:1px solid #140509}.nxt a{font:400 28px var(--serif);color:#140509;text-decoration:none;transition:.3s}.nxt a:hover{color:var(--v)}
+.gf{display:flex;gap:6px;margin-top:10px;flex-wrap:wrap}
+.bd{font:400 14px/1.6 var(--sans);color:#4a3d38}
+@media(max-width:900px){.rm{grid-template-columns:40px 1fr 24px}.rm i{display:none}.pd{grid-template-columns:1fr;gap:14px}}
+.hl2{left:var(--gx);right:auto;text-align:left}
+.hr{max-width:280px}.hr p{font-size:27px;margin:8px 0 6px}
+.bk{position:absolute;z-index:5;left:var(--gx);top:78px;font:400 11px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:#fff;text-decoration:none;opacity:.85;transition:.3s}.bk:hover{opacity:1;transform:translateX(-4px)}
+.hero .side{top:124px}
+.nxt a.hm{font:400 12px var(--sans);letter-spacing:.14em;text-transform:uppercase;align-self:center}
+.hr svg{width:190px;height:auto;display:block;margin:6px 0 4px auto;cursor:grab;touch-action:none;filter:drop-shadow(0 14px 22px #30050d99);outline-offset:6px}.hr svg:active{cursor:grabbing}
+.hr svg text{fill:#fff;font:400 9px var(--sans);letter-spacing:.14em}
+.hr .bd2{font:300 13px/1.55 var(--sans);opacity:.9;max-width:250px;margin-left:auto}
+.lab{grid-template-columns:240px minmax(0,1fr) 280px;align-items:start}.lab>*{min-width:0}
+@media(max-width:900px){.lab{grid-template-columns:1fr}}
+.hr{display:flex;flex-direction:column;align-items:flex-end;max-width:330px;bottom:calc(4vh + min(15.6vw,270px) + 34px);overflow:hidden}
+.hr p{max-width:280px;flex:none}.hr .mt,.hr .bd2{flex:none}
+.hr svg{flex:1 1 0;min-height:64px;max-height:190px;width:auto;height:auto;aspect-ratio:220/210;margin:8px 0}
+.hr>div:last-child{display:flex;gap:20px;align-items:center;margin-top:8px;white-space:nowrap;flex:none}
+.hr .btn{margin-top:0;padding:8px 16px}.hr a.btn{margin-left:0;padding:6px 0}
+@media(max-height:780px){.hr .bd2{display:none}}
+@media(max-height:620px){.hr p{display:none}}
+.hr{width:330px;max-width:330px;align-items:stretch;text-align:left;overflow:visible}
+.hr .an2{display:flex;align-items:center;gap:12px;font:400 9px var(--sans);letter-spacing:.24em;text-transform:uppercase;opacity:.85;flex:none}.an2 i{flex:1;height:1px;background:#fff6}
+.hr .hd{font:400 40px/.98 var(--serif);letter-spacing:-.025em;margin:16px 0 4px;max-width:none}.hd em{font-style:italic}
+.hr svg{align-self:flex-start;aspect-ratio:370/210;max-height:180px;max-width:100%;width:auto;height:auto;margin:6px 0 4px;filter:none}
+.hr svg .n{font:400 46px var(--serif);fill:#fff;letter-spacing:-.02em}.hr svg .u{font:400 15px var(--sans);letter-spacing:.1em}
+.hr svg .c{font:italic 400 13px var(--serif);fill:#fff;fill-opacity:.9;letter-spacing:.03em}
+.hr svg .k{font:italic 400 11px var(--serif);fill:#fff;fill-opacity:.8;letter-spacing:.04em}
+.hr svg .g1 line{stroke:#fff;stroke-opacity:.38;stroke-width:.5}
+.sx{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font:400 9px/1.6 var(--sans);letter-spacing:.24em;text-transform:uppercase;opacity:.9;margin:2px 0 16px;min-height:15px;flex:none}
+.sx i{font:italic 400 15px var(--serif);letter-spacing:.02em;text-transform:none}.sx b{font-weight:400;letter-spacing:.14em}
+.hr>div:last-child{justify-content:space-between;gap:16px}
+.hb{position:relative;overflow:hidden;background:none;border:1px solid #fff9;color:#fff;padding:12px 24px;font:400 10px var(--sans);letter-spacing:.28em;text-transform:uppercase;cursor:pointer;transition:color .6s cubic-bezier(.2,.7,.2,1),border-color .6s,transform .3s}
+.hb:before{content:"";position:absolute;inset:0;background:#fff;transform:scaleX(0);transform-origin:left;transition:transform .6s cubic-bezier(.2,.7,.2,1)}.hb span{position:relative}
+.hb:hover,.hb:focus-visible{color:var(--s);border-color:#fff}.hb:hover:before,.hb:focus-visible:before{transform:scaleX(1)}.hb:active{transform:scale(.97)}
+.hk{display:inline-flex;align-items:baseline;gap:10px;color:#fff;text-decoration:none;font:italic 400 18px/1 var(--serif);padding-bottom:7px;background:linear-gradient(#fff,#fff) 0 100%/32% 1px no-repeat;transition:background-size .7s cubic-bezier(.2,.7,.2,1)}
+.hk i{font-style:normal;transition:transform .7s cubic-bezier(.2,.7,.2,1)}.hk:hover,.hk:focus-visible{background-size:100% 1px}.hk:hover i{transform:translateX(6px)}
+@media(max-height:780px){.sx{display:none}}
+@media(max-height:620px){.hr .hd{display:none}}
+/* deploy fix: long unbroken sample JSON in the Model Arena drop zone overflowed the viewport on phones */
+.dz .mt{overflow-wrap:anywhere}
+</style></head><body>
+<noscript><p style="padding:96px 32px;font:18px/1.5 Georgia,serif">OBSCURA needs JavaScript enabled to run.</p></noscript>
+<nav id="nv"><a class="logo" href="#home">OBSCURA®</a><a href="#intel">Intelligence</a><a href="#lab">Quantum Lab</a><a href="#arena">Model Arena</a><a href="#tx">Transactions</a><a href="#res">Research</a><button id="mb" aria-label="Menu">≡</button></nav>
+<main>
+<section id="home">
+<svg class="sp" viewBox="0 0 400 250" fill="none" stroke="#FFF5ED" stroke-width=".5"><rect x="0" y="0" width="400" height="248"/><rect x="153" y="0" width="247" height="153"/><rect x="153" y="94" width="94" height="59"/><path d="M153 0A248 248 0 0 0 153 248M153 248A153 153 0 0 0 400 94M400 94A94 94 0 0 0 247 94"/></svg>
+<div class="side"><span>01</span></div>
+<div class="stage"><div class="sh r"></div><div class="sh a"></div><div class="sh b"></div><div class="sh c"></div><div class="card"><b>OBSCURA</b><i></i><u>•••• •••• •••• ••••</u><em></em></div></div><div class="fog"></div>
+<div class="hr"><div class="an2"><span>Fig 01</span><i></i><span>Illustration, not model output</span></div><p class="hd">Both, until <em>observed</em></p><svg id="qs" viewBox="-150 0 370 210" tabindex="0" role="img" aria-label="A qubit state on a sphere. Drag or use arrow keys to tilt it"><defs><radialGradient id="qbg" cx="35%" cy="30%"><stop offset="0" stop-color="#fff" stop-opacity=".3"/><stop offset="1" stop-color="#140509" stop-opacity=".4"/></radialGradient><filter id="qgl"><feGaussianBlur stdDeviation="3.5"/></filter></defs><g class="g1"><line x1="-150" x2="110" y1="25" y2="25"/><line x1="-150" x2="110" y1="185" y2="185"/></g><circle cx="110" cy="105" r="70" fill="url(#qbg)" stroke="#fff" stroke-opacity=".7"/><ellipse cx="110" cy="105" rx="70" ry="22" fill="none" stroke="#fff" stroke-opacity=".4" stroke-dasharray="2 4"/><line x1="110" y1="25" x2="110" y2="185" stroke="#fff" stroke-opacity=".35"/><line id="va" x1="110" y1="105" x2="110" y2="35" stroke="#fff" stroke-width="2"/><circle id="vg" r="10" fill="#FF4A08" filter="url(#qgl)"/><circle id="vh" r="5" fill="#fff"/><text class="c" x="-150" y="17">Safe</text><text class="n" x="-150" y="68"><tspan id="v0">68</tspan><tspan class="u" dy="-22">%</tspan></text><text class="c" x="-150" y="112">θ <tspan id="tl">69</tspan>°</text><text class="n" x="-150" y="172"><tspan id="v1">32</tspan><tspan class="u" dy="-22">%</tspan></text><text class="c" x="-150" y="200">Suspicious</text><text class="k" x="120" y="30">|0⟩</text><text class="k" x="120" y="190">|1⟩</text><text class="k" x="184" y="109">φ</text></svg><div class="sx" id="sx"><span>Drag the sphere to tilt the state</span></div><div><button class="hb" id="ms"><span>Measure</span></button><a class="hk" href="#lab"><span>Enter the observatory</span><i>→</i></a></div></div>
+<div class="hl hl2">Seeing what others miss ↓</div>
+<div class="wm">Obscura</div></section>
+
+<section id="intel"><h2>Intelligence Lab</h2><p class="sub">Bring a dataset. Shape the experiment.</p>
+<div class="grid g2"><div>
+<div class="dz" id="dz" tabindex="0">Drop a CSV here, or click to choose a file<div class="mt" style="margin-top:8px">Parsed in your browser. Nothing is uploaded.</div></div><input type="file" id="fi" accept=".csv" hidden>
+<div class="panel" style="margin-top:14px"><h4>Dataset</h4><div id="ds" class="mt">No dataset loaded yet.</div><div id="cd"></div></div></div>
+<div class="panel"><h4>Preprocessing and experiment</h4>
+<label>Label column</label><select id="lc"></select>
+<label>Feature scaling</label><select id="sc"><option>Standardise</option><option>Min-max</option></select>
+<label>Test split: <span id="tsv">25</span>%</label><input type="range" id="ts" min="10" max="50" value="25">
+<label>PCA dimensions: <span id="pcv">4</span></label><input type="range" id="pc" min="2" max="6" value="4">
+<label>Class imbalance</label><select id="im"><option>Class weights</option><option>Undersample majority</option><option>None</option></select>
+<label>Quantum feature map</label><select id="fmx"><option value="zz">ZZ feature map</option><option value="ang">Angle (RY)</option><option value="angcz">Angle + CZ</option></select>
+<button class="btn" id="run" style="margin-top:18px" disabled>Run experiment</button><div id="stg" style="margin-top:14px"></div></div></div></section>
+
+<section id="lab"><h2>The Quantum Observatory</h2><p class="sub">Where transaction features enter quantum space.</p>
+<div class="lab"><div class="panel"><h4>Configuration</h4>
+<label>Qubits: <span id="nqv">4</span></label><input type="range" id="nq" min="2" max="6" value="4">
+<label>Feature map</label><select id="fm"><option value="zz">ZZ feature map</option><option value="ang">Angle (RY)</option><option value="angcz">Angle + CZ</option></select>
+<label>Repetitions: <span id="rpv">1</span></label><input type="range" id="rp" min="1" max="3" value="1">
+<label>Entanglement</label><select id="en"><option>linear</option><option>circular</option><option>full</option></select>
+<label>Backend</label><div class="mt">No simulator attached. Playback is visual only.</div>
+<label>Input vector</label><div class="mt" id="xin"></div></div>
+<div><div class="cw" id="cw"></div>
+<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;align-items:center"><button class="btn" id="pl">Run circuit</button><button class="btn g" id="bk">‹ Back</button><button class="btn g" id="fw">Step ›</button><button class="btn g" id="rs">Reset</button><button class="btn g" id="eh">Highlight entanglement</button><button class="btn g" id="ml">Load measurements</button><input type="file" id="mf" accept=".json" hidden><button class="btn g" id="zo">Zoom −</button><button class="btn g" id="zi">Zoom +</button><label style="margin:0 0 0 auto">Speed</label><input type="range" id="sp" min="150" max="1200" value="600" style="width:100px"></div>
+<div class="panel tl"><h4>Execution timeline</h4><div class="tr"><i id="tp"></i></div><div class="mt" id="ts2">Layer – / –</div><div id="log"></div></div></div>
+<div class="panel"><h4>Inspector</h4><div id="info" class="dis">Select a gate or a qubit.</div><h4 style="margin-top:22px">Diagnostics</h4><div id="dg"></div><div class="mt" style="margin-top:14px">Kernel</div><div class="dis" style="font-size:17px">K(x, y) = |⟨φ(x)|φ(y)⟩|²</div><div id="mh" class="mt" style="margin-top:12px">Measurement histogram appears only when real measurement data exists. None is attached.</div></div></div></section>
+
+<section id="arena"><h2>Model Arena</h2><p class="sub">Four models. One imbalanced problem. No invented numbers.</p>
+<div class="dz" id="az">Load results JSON to compare models<div class="mt" style="margin-top:8px">{"models":[{"name":"QSVM","precision":0.8,"recall":0.7,"f1":0.75,"pr_auc":0.72,"roc_auc":0.95,"train_s":12,"infer_s":0.4}, …]}</div></div><input type="file" id="af" accept=".json" hidden>
+<div id="ar" style="margin-top:24px"><div class="empty">Waiting for real experiment results.</div></div></section>
+
+<section id="tx"><h2>Transaction Intelligence</h2><p class="sub">Inspect one transaction at a time.</p>
+<div id="tb"><div class="empty">Load a CSV in the Intelligence Lab to explore its transactions.</div></div></section>
+
+<section id="res"><h2>Research</h2><p class="sub">Method, limits and the road to deployment.</p>
+<div class="ed"><h3>Architecture</h3><p>A transaction table is scaled, reduced with PCA to a small number of dimensions, and encoded into a quantum feature map. The overlap between two encoded states defines a kernel, which a support vector machine uses to separate fraud from legitimate payments.</p>
+<h3>Methodology</h3><p>Logistic regression, random forest and a classical RBF-SVM are trained on the same split as the QSVM. Because fraud is rare, PR-AUC leads the comparison; accuracy is ignored.</p>
+<h3>Limitations</h3><p>Kernel matrices grow quadratically with training samples, and simulating more than a few qubits is costly. This interface plays back circuit structure visually and does not execute it. Results appear only when you supply them.</p>
+<h3>Deployment roadmap</h3><p>First, attach a simulator service that returns circuit structure and kernel matrices. Second, benchmark on hardware backends. Third, serve the best-performing model behind a scoring API with drift monitoring.</p></div></section>
+</main><aside id="dr"></aside>
+<script>
+const $=s=>document.querySelector(s),pi=Math.PI;
+const S={rows:[],cols:[],lbl:-1,n:4,fm:'zz',reps:1,en:'linear',g:[],L:0,step:-1,sel:null,zoom:1,t:null,x:[.4,1.1,.7,1.9,.3,1.5]};
+/* routing */
+function route(){const h=(location.hash||'#home').slice(1),ids=['home','intel','lab','arena','tx','res'],id=ids.includes(h)?h:'home';
+document.querySelectorAll('main>section').forEach(s=>s.classList.toggle('on',s.id===id));
+document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.hash==='#'+id));$('#nv').classList.remove('m');scrollTo(0,0);if(id==='lab')build()}
+addEventListener('hashchange',route);$('#mb').onclick=()=>$('#nv').classList.toggle('m');
+/* circuit */
+function build(){clearInterval(S.t);S.t=null;const{n,fm,reps,en}=S,g=[],f=Array(n).fill(0);
+const add=(t,q,p)=>{const l=Math.max(...q.map(i=>f[i]));q.forEach(i=>f[i]=l+1);g.push({t,q,p,l})};
+let pr=[];for(let i=0;i<n-1;i++)pr.push([i,i+1]);if(en==='circular'&&n>2)pr.push([n-1,0]);
+if(en==='full'){pr=[];for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)pr.push([i,j])}
+const x=i=>S.x[i];
+for(let r=0;r<reps;r++){
+if(fm==='zz'){for(let i=0;i<n;i++)add('H',[i]);for(let i=0;i<n;i++)add('RZ',[i],2*x(i));
+pr.forEach(([a,b])=>{add('CX',[a,b]);add('RZ',[b],2*(pi-x(a))*(pi-x(b)));add('CX',[a,b])})}
+else{for(let i=0;i<n;i++)add('RY',[i],x(i));if(fm==='angcz')pr.forEach(p=>add('CZ',p))}}
+for(let i=0;i<n;i++)add('M',[i]);
+S.g=g;S.L=Math.max(...g.map(a=>a.l))+1;S.step=-1;S.sel=null;S.log=[];
+$('#xin').textContent=S.x.slice(0,n).map(v=>v.toFixed(2)).join(', ')+(S.rows.length?' (from your data, scaled to 0–π)':' (placeholder values)');
+log('Circuit generated: '+n+' qubits, '+g.length+' gates');draw();diag();info()}
+function draw(){const C=64,R=56,L=56,W=L+S.L*C+30,H=S.n*R+30,z=S.zoom;let s=`<svg width="${W*z}" height="${H*z}" viewBox="0 0 ${W} ${H}">`;
+const px=l=>L+l*C+C/2,py=q=>30+q*R;
+for(let q=0;q<S.n;q++){const act=S.sel&&S.sel.q===q;
+s+=`<text x="8" y="${py(q)+4}" fill="#E7B99B" font-size="11" style="cursor:pointer" data-q="${q}">q${q}</text><line x1="${L-10}" x2="${W-10}" y1="${py(q)}" y2="${py(q)}" stroke="#FFF5ED" stroke-opacity="${act?.9:.35}" stroke-width="${act?1.6:1}"/>`;
+if(S.step>=0)s+=`<line x1="${L-10}" x2="${px(S.step)}" y1="${py(q)}" y2="${py(q)}" stroke="#FF4A08" stroke-width="2.2" style="filter:drop-shadow(0 0 4px #ff4a08)"/>`}
+S.g.forEach((g,i)=>{const x=px(g.l),cls='gt'+(g.q.length>1?' en':'')+(g.l<S.step?' done':'')+(g.l===S.step?' act':'')+(S.sel&&S.sel.i===i?' sel':'');
+if(g.q.length>1){const[a,b]=g.q;s+=`<g class="${cls}" data-i="${i}"><line x1="${x}" x2="${x}" y1="${py(a)}" y2="${py(b)}" stroke="${g.l<=S.step?'#FF4A08':'#E7B99B'}" stroke-width="1.6"/>`;
+s+=`<circle cx="${x}" cy="${py(a)}" r="5" fill="#FF4A08"/>`;
+s+=g.t==='CX'?`<circle cx="${x}" cy="${py(b)}" r="11" fill="#30050D" stroke="#FF4A08" stroke-width="1.6"/><path d="M${x-11} ${py(b)}H${x+11}M${x} ${py(b)-11}V${py(b)+11}" stroke="#FF4A08"/>`:`<circle cx="${x}" cy="${py(b)}" r="5" fill="#FF4A08"/>`;s+='</g>'}
+else{const y=py(g.q[0]);s+=`<g class="${cls}" data-i="${i}"><rect x="${x-17}" y="${y-17}" width="34" height="34" rx="${g.t==='M'?17:2}"/><text x="${x}" y="${y+4}">${g.t==='M'?'M':g.t}</text></g>`}});
+$('#cw').innerHTML=s+'</svg>';
+$('#tp').style.width=S.L?(S.step+1)/S.L*100+'%':0;$('#ts2').textContent='Layer '+(S.step+1)+' / '+S.L;
+$('#cw').querySelectorAll('[data-i]').forEach(e=>e.onclick=()=>{const i=+e.dataset.i;S.sel={i,q:S.g[i].q[0]};draw();info()});
+$('#cw').querySelectorAll('[data-q]').forEach(e=>e.onclick=()=>{S.sel={q:+e.dataset.q};draw();info()})}
+const NM={H:'Hadamard',RX:'X rotation',RY:'Y rotation',RZ:'Z rotation',CX:'Controlled-X',CZ:'Controlled-Z',M:'Measurement'};
+function info(){const e=$('#info'),s=S.sel;if(!s){e.textContent='Select a gate or a qubit.';return}
+if(s.i===undefined){const gs=S.g.filter(g=>g.q.includes(s.q));e.innerHTML=`Qubit ${s.q}<div class="mt" style="margin-top:8px">${gs.length} operations<br>${gs.filter(g=>g.q.length>1).length} entangling<br>Input feature x${s.q} = ${S.x[s.q].toFixed(3)} rad</div>`;return}
+const g=S.g[s.i];e.innerHTML=`${g.t} gate<div class="mt" style="margin-top:8px">${NM[g.t]}<br>Qubit${g.q.length>1?'s':''} ${g.q.map(q=>String(q).padStart(2,'0')).join(' → ')}<br>${g.t==='CX'?'Control '+g.q[0]+', target '+g.q[1]+'<br>':''}${g.t==='CZ'?'Controls '+g.q.join(', ')+'<br>':''}${g.p!==undefined?'Parameter: '+g.p.toFixed(4)+' rad<br>':''}Circuit layer: ${String(g.l+1).padStart(2,'0')}</div>`}
+function diag(){const c={};S.g.forEach(g=>c[g.t]=(c[g.t]||0)+1);const m=Math.max(...Object.values(c)),ent=S.g.filter(g=>g.q.length>1).length;
+$('#dg').innerHTML=[['Qubits',S.n],['Total gates',S.g.length],['Depth',S.L],['Entangling gates',ent],['Measurements',c.M||0],['Status',S.step<0?'Idle':S.step>=S.L-1?'Playback complete':'Playing']].map(r=>`<div class="rw"><span>${r[0]}</span><b>${r[1]}</b></div>`).join('')+'<div style="margin-top:12px">'+Object.entries(c).map(([k,v])=>`<div class="mt">${k} · ${v}</div><div class="bar" style="width:${v/m*100}%"></div>`).join('')+'</div>'}
+function log(m){S.log.unshift(new Date().toLocaleTimeString()+'  '+m);$('#log').innerHTML=S.log.slice(0,20).join('<br>')}
+function go(d){S.step=Math.max(-1,Math.min(S.L-1,S.step+d));draw();diag();const gs=S.g.filter(g=>g.l===S.step);if(S.step>=0)log('Layer '+(S.step+1)+': '+gs.map(g=>g.t+'['+g.q.join(',')+']').join(' '));
+if(S.step>=S.L-1&&S.t){stop();log('Visual playback complete (no backend computation was run)')}}
+function stop(){clearInterval(S.t);S.t=null;$('#pl').textContent='Run circuit'}
+$('#pl').onclick=()=>{if(S.t){stop();log('Paused');return}if(S.step>=S.L-1)S.step=-1;$('#pl').textContent='Pause';go(1);S.t=setInterval(()=>go(1),+$('#sp').value)};
+$('#sp').oninput=()=>{if(S.t){clearInterval(S.t);S.t=setInterval(()=>go(1),+$('#sp').value)}};
+$('#fw').onclick=()=>go(1);$('#bk').onclick=()=>go(-1);$('#rs').onclick=()=>{stop();S.step=-1;S.sel=null;draw();diag();info();log('Reset')};
+$('#zi').onclick=()=>{S.zoom=Math.min(2,S.zoom+.2);draw()};$('#zo').onclick=()=>{S.zoom=Math.max(.5,S.zoom-.2);draw()};
+$('#nq').oninput=e=>{S.n=+e.target.value;$('#nqv').textContent=S.n;build()};$('#rp').oninput=e=>{S.reps=+e.target.value;$('#rpv').textContent=S.reps;build()};
+$('#fm').onchange=e=>{S.fm=e.target.value;$('#fmx').value=S.fm;build()};$('#fmx').onchange=e=>{S.fm=e.target.value;$('#fm').value=S.fm};$('#en').onchange=e=>{S.en=e.target.value;build()};
+/* data */
+function parse(t){const L=t.trim().split(/\r?\n/).map(l=>{const o=[];let c='',q=0;for(const ch of l){if(ch==='"')q=!q;else if(ch===','&&!q){o.push(c);c=''}else c+=ch}o.push(c);return o});return L}
+function load(f){const r=new FileReader();r.onload=()=>{const L=parse(r.result);S.cols=L[0].map(s=>s.trim());S.rows=L.slice(1);
+const gi=S.cols.findIndex(c=>/^(class|label|fraud|is_fraud)$/i.test(c));S.lbl=gi>=0?gi:S.cols.length-1;
+$('#lc').innerHTML=S.cols.map((c,i)=>`<option value="${i}" ${i===S.lbl?'selected':''}>${c}</option>`).join('');$('#run').disabled=false;stats();loadX();txView()};r.readAsText(f)}
+function isF(v){return v==='1'||/^(true|fraud|yes)$/i.test(v)}
+function stats(){S.lbl=+$('#lc').value;const n=S.rows.length,f=S.rows.filter(r=>isF(r[S.lbl])).length,miss=S.rows.reduce((a,r)=>a+r.filter(v=>v===''||v==null).length,0);
+$('#ds').innerHTML=`<div class="big">${n.toLocaleString()}</div><div class="mt">rows</div><div class="rw"><span>Features</span><b>${S.cols.length-1}</b></div><div class="rw"><span>Fraud</span><b>${n?(f/n*100).toFixed(3):0}%</b></div><div class="rw"><span>Missing values</span><b>${miss}</b></div>`;
+$('#cd').innerHTML=`<div class="mt" style="margin-top:12px">Legitimate · ${(n-f).toLocaleString()}</div><div class="bar" style="width:${n?(n-f)/n*100:0}%"></div><div class="mt">Fraud · ${f.toLocaleString()}</div><div class="bar" style="background:var(--s);width:${n?Math.max(f/n*100,.5):0}%"></div>`}
+function loadX(){const idx=S.cols.map((c,i)=>i).filter(i=>i!==S.lbl&&S.rows.length&&!isNaN(parseFloat(S.rows[0][i]))).slice(0,6);
+const cs=idx.map(i=>{const v=S.rows.slice(0,2000).map(r=>parseFloat(r[i])).filter(x=>!isNaN(x));return[Math.min(...v),Math.max(...v)]});
+S.x=idx.map((i,k)=>{const[a,b]=cs[k],v=parseFloat(S.rows[0][i]);return b>a?(v-a)/(b-a)*pi:0});while(S.x.length<6)S.x.push(.5)}
+$('#lc').onchange=()=>{stats();txView()};$('#ts').oninput=e=>$('#tsv').textContent=e.target.value;$('#pc').oninput=e=>$('#pcv').textContent=e.target.value;
+const dz=$('#dz');dz.onclick=()=>$('#fi').click();dz.onkeydown=e=>e.key==='Enter'&&$('#fi').click();$('#fi').onchange=e=>e.target.files[0]&&load(e.target.files[0]);
+dz.ondragover=e=>{e.preventDefault();dz.classList.add('h')};dz.ondragleave=()=>dz.classList.remove('h');dz.ondrop=e=>{e.preventDefault();dz.classList.remove('h');e.dataTransfer.files[0]&&load(e.dataTransfer.files[0])};
+$('#run').onclick=()=>{const b=$('#run');b.disabled=true;const n=S.rows.length,ts=+$('#ts').value/100,f=S.rows.filter(r=>isF(r[S.lbl])).length,d=+$('#pc').value;
+const numeric=S.cols.map((c,i)=>i).filter(i=>i!==S.lbl&&!isNaN(parseFloat(S.rows[0][i])));
+const st=[['Validate dataset',()=>`${n} rows, ${numeric.length} numeric features`],['Scale features ('+$('#sc').value+')',()=>`${numeric.length} columns scaled`],['Stratified split',()=>`train ${Math.round(n*(1-ts))} · test ${Math.round(n*ts)} · ≈${Math.round(f*ts)} fraud in test`],['Reduce to '+d+' dimensions (PCA)',null],['Quantum kernel and model fit',null]];
+$('#stg').innerHTML=st.map((s,i)=>`<div class="st" id="s${i}"><span>${s[0]}</span><span class="mt" style="margin-left:auto" id="r${i}"></span></div>`).join('');
+st.forEach((s,i)=>setTimeout(()=>{const e=$('#s'+i);e.classList.add('on');if(s[1]){e.classList.add('ok');$('#r'+i).textContent=s[1]()}else{e.classList.add('wait');$('#r'+i).textContent='needs training backend'}
+if(i===st.length-1){b.disabled=false;S.n=Math.min(d,6);S.fm=$('#fmx').value;$('#nq').value=S.n;$('#nqv').textContent=S.n;$('#fm').value=S.fm;
+$('#stg').insertAdjacentHTML('beforeend','<p class="mt" style="margin-top:12px">Steps without a ✓ need a training backend, which is not attached. The Quantum Lab now uses your settings.</p>')}},i*600))};
+/* arena */
+$('#az').onclick=()=>$('#af').click();
+$('#af').onchange=e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{arena(JSON.parse(r.result).models)}catch(x){$('#ar').innerHTML='<div class="empty">That file could not be read. Check that it is valid JSON with a "models" list.</div>'}};r.readAsText(f)};
+function arena(m){const k=[['pr_auc','PR-AUC'],['roc_auc','ROC-AUC'],['f1','F1'],['precision','Precision'],['recall','Recall']],best=Math.max(...m.map(x=>x.pr_auc||0));
+const q=m.find(x=>/qsvm|quantum/i.test(x.name)),cl=m.filter(x=>x!==q);const bc=cl.length?cl.reduce((a,b)=>(b.pr_auc||0)>(a.pr_auc||0)?b:a):null;
+let h=q&&bc?`<p class="dis" style="margin-bottom:20px">${q.name} PR-AUC ${(q.pr_auc).toFixed(3)} vs best classical ${bc.name} ${(bc.pr_auc).toFixed(3)}: ${q.pr_auc>=bc.pr_auc?'quantum leads by ':'quantum trails by '}${Math.abs(q.pr_auc-bc.pr_auc).toFixed(3)}.</p>`:'';
+h+='<div class="grid g2">'+m.map(x=>`<div class="panel" style="${x.pr_auc===best?'border-color:var(--o)':''}"><h4>${x.name}</h4><div class="big">${x.pr_auc!=null?x.pr_auc.toFixed(3):'–'}</div><div class="mt">PR-AUC</div>`+k.slice(1).map(([a,l])=>`<div class="mr"><span class="mt">${l}</span><div class="bar" style="width:${(x[a]||0)*100}%"></div><span>${x[a]!=null?x[a].toFixed(3):'–'}</span></div>`).join('')+`<div class="rw"><span>Training time</span><b>${x.train_s!=null?x.train_s+' s':'–'}</b></div><div class="rw"><span>Inference time</span><b>${x.infer_s!=null?x.infer_s+' s':'–'}</b></div></div>`).join('')+'</div>';$('#ar').innerHTML=h}
+/* transactions */
+let TQ={q:'',f:'all',s:''};
+function txView(){if(!S.rows.length)return;const amt=S.cols.findIndex(c=>/amount/i.test(c));
+$('#tb').innerHTML=`<div class="grid g4" style="margin-bottom:14px"><input type="search" id="tq" placeholder="Search transactions"><select id="tf"><option value="all">All labels</option><option value="1">Fraud only</option><option value="0">Legitimate only</option></select>${amt>=0?'<select id="tso"><option value="">Original order</option><option value="d">Amount, high to low</option><option value="a">Amount, low to high</option></select>':'<span></span>'}<span class="mt" id="tc"></span></div><div class="tw"><table><thead id="th"></thead><tbody id="tbd"></tbody></table></div>`;
+const cols=[...new Set([...S.cols.map((c,i)=>i).filter(i=>i!==S.lbl).slice(0,7)])];
+$('#th').innerHTML='<tr><th>#</th>'+cols.map(i=>`<th>${S.cols[i]}</th>`).join('')+`<th>${S.cols[S.lbl]}</th></tr>`;
+const rd=()=>{let r=S.rows.map((x,i)=>[x,i]).filter(([x])=>(TQ.f==='all'||(isF(x[S.lbl])?'1':'0')===TQ.f)&&(!TQ.q||x.join(' ').toLowerCase().includes(TQ.q)));
+if(TQ.s&&amt>=0)r.sort((a,b)=>(parseFloat(a[0][amt])-parseFloat(b[0][amt]))*(TQ.s==='a'?1:-1));$('#tc').textContent=r.length.toLocaleString()+' matches, showing 200';
+$('#tbd').innerHTML=r.slice(0,200).map(([x,i])=>`<tr class="${isF(x[S.lbl])?'fr':''}" data-i="${i}"><td>${i+1}</td>${cols.map(c=>`<td>${(+x[c]).toString()==='NaN'?x[c]:(+x[c]).toFixed(3).replace(/\.?0+$/,'')}</td>`).join('')}<td>${x[S.lbl]}</td></tr>`).join('');
+$('#tbd').querySelectorAll('tr').forEach(t=>t.onclick=()=>{const x=S.rows[+t.dataset.i];$('#dr').innerHTML=`<button class="btn g" id="dx">Close</button><h3 style="margin:18px 0">Transaction ${+t.dataset.i+1}</h3><div class="mt" style="margin-bottom:10px">Actual label: ${isF(x[S.lbl])?'fraud':'legitimate'}. No model scores are attached.</div>`+S.cols.map((c,j)=>`<div class="rw"><span>${c}</span><b>${x[j]}</b></div>`).join('');$('#dr').classList.add('on');$('#dx').onclick=()=>$('#dr').classList.remove('on')})};
+$('#tq').oninput=e=>{TQ.q=e.target.value.toLowerCase();rd()};$('#tf').onchange=e=>{TQ.f=e.target.value;rd()};$('#tso')&&($('#tso').onchange=e=>{TQ.s=e.target.value;rd()});rd()}
+function circ(){let s='<svg class="k" viewBox="0 0 600 300"><g stroke="#FFF5ED" stroke-opacity=".55" fill="#140509">';for(let q=0;q<5;q++)s+=`<line x1="0" x2="600" y1="${40+q*55}" y2="${40+q*55}"/>`;for(let c=0;c<8;c++){for(let q=0;q<5;q++)if((c*3+q*2)%5<2)s+=`<rect x="${30+c*70}" y="${22+q*55}" width="36" height="36" rx="2"/>`;const q=c%4;if(c%3===1)s+=`<line x1="${48+c*70}" x2="${48+c*70}" y1="${40+q*55}" y2="${95+q*55}" stroke-opacity=".9"/><circle cx="${48+c*70}" cy="${40+q*55}" r="5" fill="#FFF5ED"/>`}return s+'</g></svg>'}
+function bars(){const r=(a,i)=>[120,190,150,230].map((h,j)=>`<rect x="${60+j*130}" y="${300-h}" width="90" height="${h}" ${a}/>`).join('');return'<svg class="k" viewBox="0 0 600 300"><defs><filter id="bl"><feGaussianBlur stdDeviation="14"/></filter><filter id="bs"><feGaussianBlur stdDeviation="1.5"/></filter></defs><g fill="#140509" opacity=".75" filter="url(#bl)">'+r('')+'</g><g fill="#30050D" stroke="#FFF5ED" stroke-opacity=".4" filter="url(#bs)" transform="translate(-14 -8)">'+r('')+'</g></svg>'}
+function geo(){return $('#home .sp').outerHTML.replace('class="sp"','class="k"')+'<svg class="k" viewBox="0 0 400 300" style="z-index:-1"><defs><filter id="b2"><feGaussianBlur stdDeviation="14"/></filter></defs><circle cx="230" cy="150" r="90" fill="#140509" filter="url(#b2)" opacity=".8"/></svg>'}
+const H={intel:['01','Intelligence','The Intelligence Lab.','Where financial transactions are examined, compressed and prepared for quantum analysis.','c','Dataset and experiment'],lab:['02','Quantum computing','The Quantum Observatory.','Exploring how transaction features enter quantum space.','q','Circuit workspace'],arena:['03','Model evaluation','The Model Arena.','Classical intelligence meets quantum computation.','b','Evaluation workspace'],tx:['04','Transaction analysis','Beyond the Transaction.','Identifying the patterns hidden within ordinary financial activity.','t','Transaction explorer'],res:['05','Research','Inside the Intelligence.','The architecture, experiments and evidence behind OBSCURA.','g','Method and deployment']};
+const STG=$('#home .stage').outerHTML,SUB={c:()=>STG,t:()=>STG,q:circ,b:bars,g:geo};
+Object.entries(H).forEach(([id,[n,cat,t,d,k,an]])=>{const s=$('#'+id);s.querySelector('h2').remove();s.querySelector('.sub').remove();const w=document.createElement('div');w.className='wk';w.innerHTML=`<div class="mt an">${an}</div>`;while(s.firstChild)w.append(s.firstChild);
+s.innerHTML=`<div class="hero${k==='t'?' v2':''}"><div class="hs">${SUB[k]()}</div><div class="side"><span>${n}</span></div><div class="ht"><div><div class="mt">${n} / ${cat}</div><h2>${t}</h2></div><p>${d}</p></div></div>`;s.append(w)});
+addEventListener('scroll',()=>$('#nv').classList.toggle('sc',scrollY>innerHeight*.45));
+/*NEW*/
+{const sv=$('#qs'),R=70,t=[0,0],red=matchMedia('(prefers-reduced-motion:reduce)').matches;let th=1.2,ph=.9;
+const at=(i,o)=>{for(const k in o)$(i).setAttribute(k,o[k])},dr=()=>{const p1=Math.sin(th/2)**2,x=110+R*Math.sin(th)*Math.cos(ph),y=105-R*Math.cos(th)+22*Math.sin(th)*Math.sin(ph);at('#va',{x2:x,y2:y});at('#vg',{cx:x,cy:y});at('#vh',{cx:x,cy:y});$('#v0').textContent=Math.round((1-p1)*100);$('#v1').textContent=100-Math.round((1-p1)*100);$('#tl').textContent=Math.round(th*180/Math.PI);return p1};
+const to=v=>{if(red){th=v;dr();return}const s0=th,t0=performance.now(),f=n=>{const k=Math.min(1,(n-t0)/550);th=s0+(v-s0)*(1-Math.pow(1-k,3));dr();k<1&&requestAnimationFrame(f)};requestAnimationFrame(f)};
+const mv=e=>{const r=sv.getBoundingClientRect(),y=(e.clientY-r.top)/r.height*210;th=Math.acos(Math.max(-1,Math.min(1,(105-y)/R)));dr()};
+sv.onpointerdown=e=>{sv.setPointerCapture(e.pointerId);mv(e)};sv.onpointermove=e=>{if(e.buttons)mv(e)};
+sv.onkeydown=e=>{if(e.key==='ArrowUp')th=Math.max(0,th-.1);if(e.key==='ArrowDown')th=Math.min(Math.PI,th+.1);dr()};
+$('#ms').onclick=()=>{const r=Math.random()<dr()?1:0;t[r]++;to(r?Math.PI:0);$('#sx').innerHTML='Observed <i>|'+r+'⟩</i><b>|0⟩ ×'+t[0]+'  |1⟩ ×'+t[1]+'</b>';};
+dr();if(!red){const tk=()=>{ph+=.012;dr();requestAnimationFrame(tk)};tk()}}
+const PL=[['Transaction','One row of your CSV','A row of numbers','Raw card activity: amount, time and anonymised features.','pandas.read_csv'],['Python preprocessing','Raw numeric columns','Cleaned, scaled columns','Fills gaps and puts every feature on one scale so none dominates.','sklearn StandardScaler'],['Scikit-learn PCA','Scaled columns','A few components, one per qubit','Compresses many features into as few as the circuit can hold.','sklearn.decomposition.PCA'],['Qiskit feature map','Components scaled to 0\u2013\u03c0','A quantum state','Writes the numbers into rotation angles of a circuit.','qiskit.circuit.library.ZZFeatureMap'],['Quantum kernel','Two quantum states','Similarity from 0 to 1','Scores how alike two transactions look in quantum space.','FidelityQuantumKernel'],['SVM','Kernel matrix of training data','A decision boundary','A support vector machine draws the fraud boundary from those similarities.','qiskit_machine_learning QSVC'],['Fraud prediction','A new transaction','Fraud or legitimate, plus a score','The score shows how far it sits from the boundary.','QSVC.decision_function']];
+const pipe=()=>'<div class="pw"><div class="pl">'+PL.map((p,i)=>`<button class="ps" data-i="${i}">${p[0]}</button>`).join('')+'</div><div class="pd"></div></div>';
+const row=(n,b,i,h)=>`<a class="rm rv" href="${h}"><span>${n}</span><b>${b}</b><i>${i}</i><em>\u2192</em></a>`;
+{const e=document.createElement('section');e.id='home2';e.innerHTML='<div class="fb"></div><div class="wk"><div class="mt an">Inside the method</div><h2 class="hh2">From a swipe to a state vector.</h2>'+
+[['01','Encode','Every transaction becomes a set of rotation angles on a handful of qubits.','#lab'],['02','Entangle','Gates tie the qubits together, so patterns between features live in the state, not in any single value.','#lab'],['03','Compare','The overlap of two states becomes a kernel. A support vector machine uses it to draw the fraud boundary.','#arena']].map(r=>row(...r,r[3]).replace(/^(.*)$/,'$1')).join('').replace(/\u2192<\/em><\/a>/g,'\u2192</em></a>')+
+'<div class="sec"><h3>The hybrid pipeline</h3><div class="bd">Select a stage to see what goes in, what comes out and why it exists.</div>'+pipe()+'</div><div class="sec"><h3>Five rooms, one pipeline.</h3>'+
+[['01','Intelligence Lab','Bring a dataset. Compress it for the circuit.','#intel'],['02','Quantum Observatory','Step through the circuit gate by gate.','#lab'],['03','Model Arena','Quantum against classical, PR-AUC first.','#arena'],['04','Transactions','Inspect one payment at a time.','#tx'],['05','Research','Method, limits and roadmap.','#res']].map(r=>row(r[0],r[1],r[2],r[3])).join('')+
+'</div><div class="sec" style="border-top:1px solid #140509;padding-top:24px"><div style="font:900 clamp(60px,14vw,200px)/.85 var(--serif);letter-spacing:-.04em;background:linear-gradient(90deg,#C91C1C,#F13B13,#FF4A08);-webkit-background-clip:text;background-clip:text;color:transparent">Obscura</div><div class="mt" style="margin-top:16px">Seeing what others miss \u00b7 Hybrid quantum-classical fraud detection</div></div></div>';document.querySelector('main').append(e)}
+$('#res .ed').insertAdjacentHTML('beforebegin','<div style="margin-bottom:56px"><h3 style="font-size:44px;font-weight:400">The hybrid pipeline</h3>'+pipe()+'</div>');
+document.addEventListener('click',e=>{const b=e.target.closest('.ps');if(!b)return;const w=b.closest('.pw'),i=+b.dataset.i,p=PL[i];w.querySelectorAll('.ps').forEach((x,j)=>x.classList.toggle('on',i===j));w.querySelector('.pd').innerHTML=`<div><b>Input</b><p>${p[1]}</p></div><div><b>Output</b><p>${p[2]}</p></div><div><b>Purpose</b><p>${p[3]}</p><code>${p[4]}</code></div>`});
+document.querySelectorAll('.pw .ps:first-child').forEach(b=>b.click());
+{const io2=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.15});document.querySelectorAll('#home2 .rv').forEach(x=>io2.observe(x))}
+const ORD=[['intel','Data'],['lab','Circuit'],['arena','Compare'],['tx','Inspect'],['res','Research']];
+ORD.forEach(([id],k)=>{const w=$('#'+id+' .wk'),nx=ORD[k+1],pv=ORD[k-1];w.insertAdjacentHTML('afterbegin','<div class="stp">'+ORD.map(([i,n],j)=>`<a href="#${i}" class="${j===k?'on':''}"><b>0${j+1}</b>${n}</a>`).join('')+'</div>');w.insertAdjacentHTML('beforeend',`<div class="nxt">${pv?`<a href="#${pv[0]}">\u2190 ${pv[1]}</a>`:'<span></span>'}${nx?`<a href="#${nx[0]}">${nx[1]} \u2192</a>`:'<a href="#home">Back to start \u2191</a>'}</div>`)});
+$('#fi').insertAdjacentHTML('afterend','<div style="margin-top:12px"><button class="btn g" id="syn">Use synthetic demo data</button> <span class="mt">generated in your browser, not real transactions</span></div>');
+$('#syn').onclick=()=>{let z=7;const r=()=>(z=(z*16807)%2147483647)/2147483647,g=()=>Math.sqrt(-2*Math.log(r()||1e-9))*Math.cos(6.283*r());let c='V1,V2,V3,V4,Amount,Class\n';for(let i=0;i<600;i++){const f=r()<.04;c+=[(g()+(f?1.6:0)).toFixed(3),(g()-(f?1.2:0)).toFixed(3),(g()*(f?1.5:1)).toFixed(3),(g()+(f?.9:0)).toFixed(3),(f?r()*900+20:r()*120+3).toFixed(2),f?1:0].join(',')+'\n'}load(new File([c],'synthetic-demo.csv'));setTimeout(()=>$('#ds').insertAdjacentHTML('afterbegin','<div class="mt" style="color:var(--v);margin-bottom:8px">Synthetic demo data, generated in your browser</div>'),250)};
+$('#cw').insertAdjacentHTML('afterend','<div id="gf" class="gf"></div>');
+const _dg=diag;diag=()=>{_dg();const t=[...new Set(S.g.map(g=>g.t))];if(S.hf&&!t.includes(S.hf))S.hf=null;$('#gf').innerHTML='<span class="mt" style="align-self:center">Isolate</span>'+['All',...t].map(k=>`<button class="btn g" style="padding:5px 10px;${(S.hf||'All')===k?'border-color:var(--v);color:var(--v)':''}" data-k="${k}">${k}</button>`).join('');$('#gf').querySelectorAll('button').forEach(b=>b.onclick=()=>{S.hf=b.dataset.k==='All'?null:b.dataset.k;draw();diag()})};
+const _dw=draw;draw=()=>{_dw();if(S.hf)$('#cw').querySelectorAll('[data-i]').forEach(e=>e.style.opacity=S.g[+e.dataset.i].t===S.hf?1:.18)};
+$('#ar').insertAdjacentHTML('afterend','<div style="margin-top:56px"><h3 style="font-size:44px;font-weight:400;margin-bottom:12px">How to read the arena</h3>'+[['PR-AUC','Area under the precision-recall curve. It judges how well a model finds rare fraud without drowning in false alarms. Higher is better, and it matters most here.'],['Precision','Of the transactions flagged as fraud, the share that really were fraud.'],['Recall','Of all real fraud, the share the model caught.'],['F1-score','One number balancing precision and recall.'],['ROC-AUC','How well the model ranks fraud above legitimate payments. It can look flattering when fraud is rare.']].map(m=>`<details class="md"><summary>${m[0]}</summary><div class="bd" style="padding:0 0 14px;max-width:640px">${m[1]}</div></details>`).join('')+'</div>');
+document.querySelectorAll('.hero').forEach(h=>h.insertAdjacentHTML('beforeend','<a class="bk" href="#home">\u2190 Back to home</a>'));
+document.querySelectorAll('.nxt').forEach(n=>n.children[0].insertAdjacentHTML('afterend','<a class="hm" href="#home">Home</a>'));
+{const w=$('.wm');w.innerHTML=[...w.textContent].map((c,i)=>`<span style="--i:${i}">${c}</span>`).join('')}
+addEventListener('pointermove',e=>{const r=document.documentElement.style;r.setProperty('--px',(e.clientX/innerWidth*2-1).toFixed(3));r.setProperty('--py',(e.clientY/innerHeight*2-1).toFixed(3))});
+$('#eh').onclick=()=>{S.eh=!S.eh;$('#cw').classList.toggle('eh',S.eh);log(S.eh?'Entangling gates highlighted':'Highlight cleared')};
+{const c=$('#cw');let d=null;c.onpointerdown=e=>{if(e.target.closest('.gt,[data-q]'))return;d=[e.clientX,e.clientY,c.scrollLeft,c.scrollTop];c.setPointerCapture(e.pointerId)};c.onpointermove=e=>{if(d){c.scrollLeft=d[2]-(e.clientX-d[0]);c.scrollTop=d[3]-(e.clientY-d[1])}};c.onpointerup=()=>d=null}
+$('#ml').onclick=()=>$('#mf').click();
+$('#mf').onchange=e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{const j=JSON.parse(r.result),c=j.counts||j,k=Object.entries(c).sort(),t=k.reduce((a,b)=>a+b[1],0),m=Math.max(...k.map(a=>a[1]));$('#mh').innerHTML='<div class="mt">Measured outcomes · '+t+' shots</div>'+k.map(([b,v])=>`<div class="mr" style="grid-template-columns:56px 1fr 44px"><span class="mt">${b}</span><div class="bar" style="width:${v/m*100}%"></div><span>${(v/t*100).toFixed(1)}%</span></div>`).join('');log('Measurement counts loaded')}catch(x){$('#mh').textContent='Could not read counts. Use JSON like {"0000": 512, "1111": 488}.'}};r.readAsText(f)};
+const TIP={pr_auc:'Area under the precision-recall curve. The key metric when fraud is rare.',roc_auc:'Ranking quality across all thresholds. Can look flattering on imbalanced data.',f1:'Harmonic mean of precision and recall.',precision:'Of flagged transactions, the share that were fraud.',recall:'Of all fraud, the share that was caught.'},CL=['#C91C1C','#140509','#8b7d76','#F13B13'];
+function cm(c){const t=c[0][0]+c[0][1]+c[1][0]+c[1][1],cell=(v,l,h)=>`<div style="padding:14px;background:rgba(201,28,28,${h?(v/t*3).toFixed(2):0});border:1px solid #e8e0da"><div class="big" style="font-size:28px">${v}</div><div class="mt">${l}</div></div>`;return `<div style="display:grid;grid-template-columns:1fr 1fr;margin-top:12px">${cell(c[0][0],'True legitimate',0)}${cell(c[0][1],'False alarm',1)}${cell(c[1][0],'Missed fraud',1)}${cell(c[1][1],'Caught fraud',0)}</div>`}
+function arena(m){S.am=m;S.ams=new Set(m.map(x=>x.name));ar()}
+function ar(){const m=S.am,best=Math.max(...m.map(x=>x.pr_auc||0)),q=m.find(x=>/qsvm|quantum/i.test(x.name)),cl=m.filter(x=>x!==q),bc=cl.length?cl.reduce((a,b)=>(b.pr_auc||0)>(a.pr_auc||0)?b:a):null;let h='';
+if(q&&bc){const d=q.pr_auc-bc.pr_auc;h+=`<p class="big" style="max-width:900px">${q.name} ${d>=0?'leads':'trails'} ${bc.name} by ${Math.abs(d).toFixed(3)} PR-AUC.</p>`}
+h+='<div style="display:flex;gap:8px;flex-wrap:wrap;margin:24px 0">'+m.map((x,i)=>`<button class="btn g" data-n="${x.name}" style="${S.ams.has(x.name)?'border-color:'+CL[i%4]+';color:'+CL[i%4]:'opacity:.5'}">${x.name}</button>`).join('')+'</div><div class="g2g"><div>';
+const cv=m.filter(x=>x.pr_curve&&S.ams.has(x.name));
+h+=cv.length?'<svg viewBox="0 0 400 300" style="width:100%;max-width:520px"><path d="M40 20V260H380" fill="none" stroke="#cfc5be"/>'+cv.map(x=>`<path class="pc" d="${x.pr_curve.map((p,j)=>(j?'L':'M')+(40+p[0]*340).toFixed(1)+' '+(260-p[1]*240).toFixed(1)).join('')}" fill="none" stroke="${CL[m.indexOf(x)%4]}" stroke-width="2"/>`).join('')+'<text x="210" y="290" font-size="10" fill="#6b5d57" text-anchor="middle">Recall</text><text x="8" y="140" font-size="10" fill="#6b5d57" transform="rotate(-90 8 140)">Precision</text></svg>':'<div class="empty">No precision-recall curve supplied. Add "pr_curve": [[recall, precision], …] to a model.</div>';
+h+='</div><div>'+m.map(x=>`<details class="md" ${x===q?'open':''}><summary><span>${x.name} <small class="mt" title="${TIP.pr_auc}">PR-AUC</small></span><b class="big" style="font-size:44px${x.pr_auc===best?';color:var(--v)':''}">${x.pr_auc!=null?x.pr_auc.toFixed(3):'–'}</b></summary>`+['roc_auc','f1','precision','recall'].map(a=>`<div class="mr" title="${TIP[a]}"><span class="mt">${a.replace('_','-')}</span><div class="bar" style="width:${(x[a]||0)*100}%"></div><span>${x[a]!=null?x[a].toFixed(3):'–'}</span></div>`).join('')+`<div class="rw"><span>Training</span><b>${x.train_s??'–'} s</b></div><div class="rw"><span>Inference</span><b>${x.infer_s??'–'} s</b></div>`+(x.confusion?cm(x.confusion):'<div class="mt" style="margin-top:8px">No confusion matrix supplied.</div>')+'</details>').join('')+'</div></div>';
+$('#ar').innerHTML=h;$('#ar').querySelectorAll('button[data-n]').forEach(b=>b.onclick=()=>{const n=b.dataset.n;S.ams.has(n)?S.ams.delete(n):S.ams.add(n);ar()})}
+document.querySelectorAll('#res .ed h3').forEach(h=>{const p=h.nextElementSibling,d=document.createElement('details');d.className='md rv';d.open=h.textContent==='Architecture';const s=document.createElement('summary');s.textContent=h.textContent;d.append(s,p);h.replaceWith(d)});
+{const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')));document.querySelectorAll('#res .rv').forEach(d=>io.observe(d))}
+route();
+</script></body></html>
