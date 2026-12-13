@@ -1,0 +1,83 @@
+{
+  "candidate_id": "F41_COMBINED_SUP_D8_REUPLOAD2",
+  "source_representation_experiment": "B_SUPERVISED_D8_N200_QSVC",
+  "source_training_ids_sha256": "2e4a4ba69abce0be2b228abbbecb99f3e69db155dcdaab6cba50479a0590b7e9",
+  "validation_ids_sha256": "8279866edf1a1647e171f88fdb33211ee8bedf991f8f723b8362a2f22ffec513",
+  "representation": "Phase4 StageB supervised 4-16-8 encoder, fitted on exact original n=200 training sample; d8 latent adjacent pair mean; existing train-only scaler and saved weights",
+  "feature_map": {
+    "id": "ry_rz_reupload_two_blocks",
+    "kind": "RY(x_i), RZ(2*x_i) per block; CX ring after each block",
+    "qubits": 4,
+    "blocks": 2,
+    "parameter_count": 4,
+    "input_map": "four pooled latent angles in [0,pi]"
+  },
+  "qsvc": {
+    "C": 1,
+    "class_weight": "balanced"
+  },
+  "matched_rbf": {
+    "C": 1,
+    "class_weight": "balanced",
+    "gamma": "scale"
+  },
+  "seed": 20261212,
+  "threshold": 1.7842961929981787,
+  "threshold_selection": {
+    "threshold": 1.7842961929981787,
+    "rule": "max validation recall at precision >= 0.85",
+    "validation_precision": 0.875,
+    "validation_recall": 0.26515151515151514
+  },
+  "dataset_fingerprint": "2e4a4ba69abce0be2b228abbbecb99f3e69db155dcdaab6cba50479a0590b7e9",
+  "split_fingerprint": "8279866edf1a1647e171f88fdb33211ee8bedf991f8f723b8362a2f22ffec513",
+  "encoder_weight_sha256": "a0fc47c2ee0d84d18a381b9c3793ed8d7def5d7b05b0f5909879ff1b597e30e1",
+  "encoder_transform_sha256": "0a8f540252dc958fece8b0364cabd51d2dfc2032ea43c693a5bb34e9ffece1fa",
+  "feature_map_circuit_qpy": "../results/stage_c/circuits/c6_reupload_2.qpy",
+  "training_feature_sha256": "93a594d526d0ceb3221012a25b98b0be56d66b0dbf105c8a79d169545bd4f7ad",
+  "validation_feature_sha256": "349a1f59fea7c6df26f1df2bae4d52b1ad63dd3f1214e22d47130351ffe26e3e",
+  "software": {
+    "python": "3.11.9",
+    "numpy": "2.1.3",
+    "scikit_learn": "1.6.1",
+    "qiskit": "1.4.2",
+    "qiskit_aer": "0.17.0"
+  },
+  "preprocessing": {
+    "artifact": "obscura_quantum/artifacts/feature_preprocessor.joblib",
+    "sha256": "aac48ffe00aaee644507e987a2c2966e99c6bebcd5dce3338bc357e1c66fe2a8",
+    "fit_scope": "original chronological fit partition only",
+    "features": [
+      "log_amount",
+      "amount_deviation",
+      "avg_amount_24h",
+      "txn_count_1h"
+    ],
+    "imputation": "training-fitted median",
+    "clipping": "training-fitted 1st/99th percentile",
+    "angle_mapping": "[0,pi]"
+  },
+  "encoder": {
+    "architecture": "4-16-8, ReLU hidden, tanh latent, fraud logit head",
+    "objective": "class-weighted binary cross-entropy",
+    "class_weight": "balanced from gradient-fit subset",
+    "optimizer": "Adam",
+    "learning_rate": 0.005,
+    "l2": 0.0001,
+    "early_stopping": "internal stratified 20% holdout drawn only from the original 200 training IDs",
+    "gradient_fit_ids_sha256": "3a3a050ecb2743b779a00f09d5c8850f8e179dcbfde2ba995ad472f491999459",
+    "early_stop_holdout_ids_sha256": "0ade8c74cf0b4b86f38388f9c0d44dbddf91263ef9f80c77939d76bc9909bfeb",
+    "max_epochs": 80,
+    "patience": 8,
+    "seed": 20261212,
+    "weights_path": "obscura_quantum/phase4/models/B_SUPERVISED_D8_N200_ENCODER.npz",
+    "transform_path": "obscura_quantum/phase4/models/B_SUPERVISED_D8_N200_ENCODER_transform.npz"
+  },
+  "kernel": {
+    "method": "exact statevector fidelity",
+    "simulator": "Qiskit Aer statevector (classical simulation)",
+    "cache_fingerprint": "configuration + QPY circuit hash + ordered transaction IDs + exact feature data",
+    "psd_repair": false
+  },
+  "training_ids_reference": "Exact ordered IDs are in source Stage B predictions.npz; SHA-256 fingerprint in source_training_ids_sha256."
+}

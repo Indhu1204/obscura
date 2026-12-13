@@ -1,0 +1,28 @@
+﻿phase: 5
+protocol:
+  seed: 20261212
+  development_source: existing_chronological_fit_partition_only
+  development_partition_fractions: {core_train: 0.80, development_audit: 0.10, validation: 0.10}
+  outer_validation_evaluation_rows: 10000
+  phase4_1_test_access: forbidden_for_selection
+  final_future_evaluation: blocked_until_new_chronological_data
+  classifier_training_rows: 500
+  training_sampling: deterministic_balanced_class_sample_from_core_train
+  representation_learning_rows: 20000
+  feature_order: [log_amount, amount_deviation, avg_amount_24h, txn_count_1h]
+  preprocessing: {median_imputation: true, clip_quantiles: [0.01, 0.99], map_range: [0.0, 3.141592653589793], fit_scope: core_train_only}
+models:
+  qsvc: {C: 1.0, class_weight: balanced, kernel: exact_statevector_fidelity}
+  rbf: {C: 1.0, class_weight: balanced, gamma: scale}
+  feature_map: reupload_2
+  qubits: 4
+  validation_min_precision: 0.85
+  precision_targets: [0.8, 0.85, 0.9]
+representation_candidates:
+  - original_4
+  - supervised_latent8_pooled4
+  - original_plus_latent8_pca4
+  - selected2_plus_supervised_latent2
+  - selected2_plus_pca2_of_remaining_original_and_latent
+  - fraud_aware_hybrid4
+  - feature_selection_top2

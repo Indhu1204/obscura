@@ -1,0 +1,31 @@
+﻿# Phase 4 implementation plan — written before experiment code
+
+## Inspected prior implementation and evidence
+
+- Phase 2.5 uses four continuous behavioral inputs in order: `log_amount`, `amount_deviation`, `avg_amount_24h`, `txn_count_1h`. The train/validation/test timeline is chronological; the original split cutoff is `2020-03-06 07:16:43`. The feature replay is causal (features before commit; same-second transactions share only earlier history), excludes labels, and does not load terminal RF V2 card state.
+- Phase 2.5 preprocessing is median imputation, fit-partition 1st/99th percentile clipping and MinMax `[0, pi]`; its saved transformer was fit on the 1,037,340-row historical fit partition, not validation or test. The transformed four features enter both SVCs.
+- Original classifier configuration: sklearn RBF SVC `C=1`, `class_weight=balanced`, default `gamma=scale`; Qiskit QSVC `C=1`, `class_weight=balanced`, with exact Aer statevector fidelity kernel. The historical map is Qiskit ZZFeatureMap, four qubits/features, reps=1, full entanglement. Phase 2.5's initial validation window is the latest contiguous 10,000 rows.
+- Phase 3 reused the 200 training IDs (100 fraud/100 genuine), latest 10,000 validation IDs (132 fraud), and earliest contiguous 100,000 test IDs (402 fraud). Its Phase3 final result stores exact IDs/scores under `phase3/artifacts/phase3_final/`; test ID SHA-256 is `57a8c227e2c9b51f29484cc6cd06d43c41bdf44f863a49f4737221bbaab2e5e7` using the recorded byte-array method. Validation ID hash is `ff71a63176d5d3074671a116b8e2fdf5734d13bab1ae664ecba9f91584f95643`.
+- Historical full-holdout references from the Phase 3 report are original RBF AP=0.32275 and original QSVC AP=0.14162; AE+RBF=0.29411; AE+QSVC=0.06155; fraud-aware AE+RBF=0.10662; fraud-aware AE+QSVC=0.12267. They are reference values, not fresh Phase 4 test results. The Phase 3 fraud-aware QSVC had zero detections at its validation threshold.
+- The prior AE work used a 4-16-4-16-4 NumPy network, but Phase 4's supervised encoder must be trained only with the classifier sample's labels; Phase 3's 20k-row supervised pretraining will not be reused for that purpose.
+
+## Evaluation and leakage controls
+
+1. Stage A trains original-feature RBF/QSVC on nested chronological class-balanced subsets of sizes 200, 500, 1,000 and 2,000. The existing 200 IDs must match exactly. Each pair gets identical IDs/features and the latest 10,000 validation rows. Stage A reads no test arrays/labels.
+2. Stage B fits representations on classifier-training IDs only. The Stage A validation-selected feasible training size is fixed for all representations. PCA(4) is valid but retains all original four dimensions; PCA(8) is mathematically unavailable because only four source columns exist, so it is recorded `skipped` rather than fabricated. Supervised and hybrid encoders use only their training IDs and an internal stratified holdback from those IDs for early stopping. No final validation/test labels enter encoder gradients. For 8-d latent vectors, scale all eight training-fitted coordinates and average adjacent pairs into four angles; RBF receives the same four pooled values that QSVC encodes.
+3. Stage C compares circuit maps on the original four-dimensional representation with training size 200 held fixed. C1 and C3 are exactly the same full-entanglement ZZ map (reps=1); record C3 as a duplicate alias of C1 instead of paying for a false independent run. Other circuits are linear ZZ reps=1, full ZZ reps=2, documented RY/RZ plus ring entanglement, and two-block data re-uploading. Stage C uses validation only. Circuit description and fingerprint are part of every kernel cache key.
+4. Stage D selects a small set from Stage A-C by validation AP and the predeclared precision-target operating rule. Freeze configs/thresholds before opening test labels. Only then score exact Phase 3 test IDs (100k) and compare original baseline references, best representation candidate, best circuit/training candidate, and matched RBFs.
+5. All thresholds are derived from validation only. Report AP, ROC-AUC and validation-selected threshold metrics; derive recall at precision targets from validation score curves and evaluate those fixed thresholds on test. Use paired chronological day-block bootstrap for final AP differences; no test-based tuning.
+6. Record train/validation/test ID fingerprints, config fingerprints, kernel diagnostics, timings, memory, status, relative artifacts and limitations for every experiment in a common registry. Running/failed/skipped entries remain explicit. Quantum caching includes circuit and transformed data fingerprints and writes only under Phase 4.
+
+## Feasibility gates and expected limits
+
+- Before each quantum stage, measure Aer encoding and kernel cost. The 2,000-row Gram matrix is 4,000,000 float64 values (32 MB); state encoding is small. Phase 3 measured ~118s for 10k validation + 100k test states on three maps, so Phase 4 Stage A-C validation-only fits are feasible, while final Stage D full test is expected to require roughly that per distinct circuit/representation. Stage D will contain only validation-selected candidates.
+- Feature-map kernels use actual Qiskit/Aer statevectors and exact fidelities; no classical substitute or unreported PSD repair. Record minimum eigenvalue and symmetry/diagonal diagnostics.
+- Same four source features make PCA(8) unavailable without inventing features. PCA(4) is not dimensionality reduction. Any skipped dimension/configuration gets a status/reason in registry and report.
+- The target AP 0.34275 (historical 0.32275 + 0.02) and all success criteria are fixed before runs. Phase 4 test results cannot change those criteria.
+- Save pre-execution SHA-256 hashes for every Phase 2.5/3 file and protected frontend/RF/dataset files. Recheck after all Phase 4 work.
+
+## Phase 4 structure
+
+Keep reusable model, circuit, leakage, metrics, statistics, caching and registry code under `phase4/`; each stage has its own experiment entry point and config. Per-experiment results/configs/predictions/cache remain in Phase 4 stage result folders. The initial implementation will not edit the website; it will export a website-ready registry/catalog and integration guide.

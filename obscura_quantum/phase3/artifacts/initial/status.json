@@ -1,0 +1,5 @@
+﻿{
+  "status": "failed_before_classifier_training",
+  "reason": "Anomaly-error scaler expected an N x 1 matrix; fixed in run_experiment.py after preserving fitted autoencoder checkpoints.",
+  "model_predictions_completed": false
+}

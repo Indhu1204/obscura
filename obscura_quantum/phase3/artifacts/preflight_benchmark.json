@@ -1,0 +1,17 @@
+{
+  "benchmark_rows": 256,
+  "elapsed_seconds": 0.26470230001723394,
+  "state_shape": [
+    256,
+    16
+  ],
+  "state_bytes": 65536,
+  "phase2_5_seconds_per_row_reference": 0.00957803587,
+  "conservative_seconds_per_row": 0.00957803587,
+  "rows_per_representation": 110200,
+  "estimated_seconds_per_representation": 1055.4995528739998,
+  "estimated_seconds_all_3_quantum_representations": 3166.4986586219993,
+  "configured_representation_budget": 7200,
+  "configured_total_budget": 14400,
+  "phase2_5_preserved": true
+}

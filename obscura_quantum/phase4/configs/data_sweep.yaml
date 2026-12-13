@@ -1,0 +1,17 @@
+﻿experiment:
+  stage: A
+  seed: 20261212
+  training_sizes: [200, 500, 1000, 2000]
+  base_size: 200
+  validation_rows: 10000
+  minimum_validation_precision: 0.85
+  qsvc_c: 1.0
+  rbf_c: 1.0
+  rbf_gamma: scale
+  class_weight: balanced
+  quantum_map: {name: zz_full_reps1, qubits: 4, reps: 1, entanglement: full}
+budget:
+  max_kernel_bytes: 67108864
+  max_seconds_per_model: 1800
+  aer_batch_size: 512
+  prediction_batch_rows: 512

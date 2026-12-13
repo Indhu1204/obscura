@@ -1,0 +1,67 @@
+{
+  "run_id": "initial_retry1",
+  "status": "complete",
+  "exact_phase2_5_200_training_ids": true,
+  "exact_latest_10000_validation_ids": true,
+  "exact_earliest_100000_test_ids": true,
+  "representation_training_disjoint_from_validation_test": true,
+  "historical_baseline_scores_exactly_reused": true,
+  "thresholds_selected_from_validation_only": true,
+  "model_checks": {
+    "Original RBF SVM": {
+      "threshold_validation_only": true,
+      "validation_metrics_reproduced": true,
+      "test_metrics_reproduced": true
+    },
+    "Original QSVC": {
+      "threshold_validation_only": true,
+      "validation_metrics_reproduced": true,
+      "test_metrics_reproduced": true
+    },
+    "Autoencoder + RBF SVM": {
+      "threshold_validation_only": true,
+      "validation_metrics_reproduced": true,
+      "test_metrics_reproduced": true
+    },
+    "Latent + reconstruction error + RBF SVM": {
+      "threshold_validation_only": true,
+      "validation_metrics_reproduced": true,
+      "test_metrics_reproduced": true
+    },
+    "Fraud-aware Autoencoder + RBF SVM": {
+      "threshold_validation_only": true,
+      "validation_metrics_reproduced": true,
+      "test_metrics_reproduced": true
+    },
+    "Autoencoder + QSVC": {
+      "threshold_validation_only": true,
+      "validation_metrics_reproduced": true,
+      "test_metrics_reproduced": true
+    },
+    "Latent + reconstruction error + QSVC": {
+      "threshold_validation_only": true,
+      "validation_metrics_reproduced": true,
+      "test_metrics_reproduced": true
+    },
+    "Fraud-aware Autoencoder + QSVC": {
+      "threshold_validation_only": true,
+      "validation_metrics_reproduced": true,
+      "test_metrics_reproduced": true
+    }
+  },
+  "test_fraud_count_reported_after_score_freeze": 402,
+  "quantum_dimensions": {
+    "Autoencoder + QSVC": [
+      200,
+      200
+    ],
+    "Latent + reconstruction error + QSVC": [
+      200,
+      200
+    ],
+    "Fraud-aware Autoencoder + QSVC": [
+      200,
+      200
+    ]
+  }
+}

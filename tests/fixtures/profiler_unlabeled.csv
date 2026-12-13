@@ -1,0 +1,4 @@
+﻿amount,merchant_category,transaction_time,region
+3.25,grocery,2024-04-01T11:00:00,north
+19.80,travel,2024-04-01T11:04:00,south
+150.00,grocery,2024-04-02T01:15:00,north

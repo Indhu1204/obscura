@@ -1,0 +1,31 @@
+{
+  "experiment_id": "P5_B_SUPERVISED_LATENT8_POOLED4_RBF",
+  "split": "phase5_validation_only",
+  "representation": "supervised_latent8_pooled4",
+  "feature_names": [
+    "pooled(latent_0,1)",
+    "pooled(latent_2,3)",
+    "pooled(latent_4,5)",
+    "pooled(latent_6,7)"
+  ],
+  "feature_dimension": 4,
+  "configuration": {
+    "C": 1,
+    "class_weight": "balanced",
+    "gamma": "scale",
+    "feature_map": null,
+    "angle_mapping": "[0,pi] train-fitted scaler if required"
+  },
+  "feature_map": null,
+  "qubits": null,
+  "hyperparameters": {
+    "C": 1,
+    "class_weight": "balanced",
+    "gamma": "scale",
+    "feature_map": null,
+    "angle_mapping": "[0,pi] train-fitted scaler if required"
+  },
+  "training_ids_sha256": "1aa6e69cee5fc0617e0745838be2c682194b3473f80e3ff55eede1246e209a69",
+  "validation_ids_sha256": "247bb69d011be0623d36f3c16be1d07a97860e86f66e84687a5d8267475ea64f",
+  "seed": 20261212
+}

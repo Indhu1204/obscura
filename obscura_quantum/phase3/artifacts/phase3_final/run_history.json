@@ -1,0 +1,18 @@
+﻿{
+  "run_id": "phase3_final",
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "interrupted_by_software_error",
+      "failure": "Cache writer referenced its state array after closing the memmap.",
+      "models_evaluated": false,
+      "recovery": "Fixed cache writer return path and resumed with --resume; completed training-state cache reused."
+    },
+    {
+      "attempt": 2,
+      "status": "complete",
+      "test_statevectors_encoded_after_fit_and_validation_threshold": true,
+      "metrics_used_in_report": true
+    }
+  ]
+}

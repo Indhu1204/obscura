@@ -1,0 +1,1869 @@
+{
+  "schema_version": "1.0",
+  "records": [
+    {
+      "experiment_id": "P5_B_ORIGINAL_4_RBF",
+      "stage": "B",
+      "timestamp_utc": "2026-12-12T09:40:54.746118+00:00",
+      "status": "completed",
+      "dataset_id": "Sparkov chronological feature artifact",
+      "split_id": "901225fd0cabf5c9e8a55e8846233961e4d64fcecbf54dd8343e5728ade7e56e",
+      "representation": "original_4",
+      "feature_names": [
+        "log_amount",
+        "amount_deviation",
+        "avg_amount_24h",
+        "txn_count_1h"
+      ],
+      "feature_dimension": 4,
+      "model_type": "RBF",
+      "circuit_configuration": null,
+      "hyperparameters": {
+        "C": 1,
+        "class_weight": "balanced",
+        "gamma": "scale",
+        "feature_map": null,
+        "angle_mapping": "[0,pi] train-fitted scaler if required"
+      },
+      "metrics_validation": {
+        "rows": 10000,
+        "fraud": 57,
+        "fraud_prevalence": 0.0057,
+        "average_precision": 0.24766582539613902,
+        "roc_auc": 0.9878165190709853,
+        "precision": 1.0,
+        "recall": 0.017543859649122806,
+        "f1": 0.034482758620689655,
+        "false_positive_rate": 0.0,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9943,
+            0
+          ],
+          [
+            56,
+            1
+          ]
+        ],
+        "fraud_detected": 1,
+        "fraud_missed": 56,
+        "false_alerts": 0,
+        "threshold": 1.6891511350179897
+      },
+      "metrics_test": null,
+      "runtime": {
+        "fit_seconds": 0.003140000015264377,
+        "prediction_seconds": 0.07825519997277297,
+        "kernel_seconds": null
+      },
+      "memory_bytes": 178946048,
+      "reproducibility": {
+        "seed": 20261212,
+        "training_ids_sha256": "1aa6e69cee5fc0617e0745838be2c682194b3473f80e3ff55eede1246e209a69",
+        "validation_ids_sha256": "247bb69d011be0623d36f3c16be1d07a97860e86f66e84687a5d8267475ea64f",
+        "threshold_source": "Phase 5 validation"
+      },
+      "artifact_paths": {
+        "result": "results\\stage_b\\P5_B_ORIGINAL_4_RBF\\result.json",
+        "predictions": "results\\stage_b\\P5_B_ORIGINAL_4_RBF\\predictions.npz",
+        "config": "results\\stage_b\\P5_B_ORIGINAL_4_RBF\\config.json"
+      },
+      "failure_reason": null,
+      "interpretation": "Validation AP 0.247666; test not evaluated.",
+      "website_eligible": true
+    },
+    {
+      "experiment_id": "P5_B_ORIGINAL_4_QSVC",
+      "stage": "B",
+      "timestamp_utc": "2026-12-12T09:41:08.110941+00:00",
+      "status": "completed",
+      "dataset_id": "Sparkov chronological feature artifact",
+      "split_id": "901225fd0cabf5c9e8a55e8846233961e4d64fcecbf54dd8343e5728ade7e56e",
+      "representation": "original_4",
+      "feature_names": [
+        "log_amount",
+        "amount_deviation",
+        "avg_amount_24h",
+        "txn_count_1h"
+      ],
+      "feature_dimension": 4,
+      "model_type": "QSVC",
+      "circuit_configuration": "reupload_2, four qubits",
+      "hyperparameters": {
+        "C": 1,
+        "class_weight": "balanced",
+        "gamma": null,
+        "feature_map": "reupload_2, four qubits",
+        "angle_mapping": "[0,pi] train-fitted scaler if required"
+      },
+      "metrics_validation": {
+        "rows": 10000,
+        "fraud": 57,
+        "fraud_prevalence": 0.0057,
+        "average_precision": 0.13730294265167278,
+        "roc_auc": 0.9696656909295265,
+        "precision": 0.1553030303030303,
+        "recall": 0.7192982456140351,
+        "f1": 0.2554517133956386,
+        "false_positive_rate": 0.022427838680478727,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9720,
+            223
+          ],
+          [
+            16,
+            41
+          ]
+        ],
+        "fraud_detected": 41,
+        "fraud_missed": 16,
+        "false_alerts": 223,
+        "threshold": 1.0037732704238
+      },
+      "metrics_test": null,
+      "runtime": {
+        "fit_seconds": 0.01502649998292327,
+        "prediction_seconds": 0.3249442999076564,
+        "kernel_seconds": 0.0029353999998420477
+      },
+      "memory_bytes": 213696512,
+      "reproducibility": {
+        "seed": 20261212,
+        "training_ids_sha256": "1aa6e69cee5fc0617e0745838be2c682194b3473f80e3ff55eede1246e209a69",
+        "validation_ids_sha256": "247bb69d011be0623d36f3c16be1d07a97860e86f66e84687a5d8267475ea64f",
+        "threshold_source": "Phase 5 validation"
+      },
+      "artifact_paths": {
+        "result": "results\\stage_b\\P5_B_ORIGINAL_4_QSVC\\result.json",
+        "predictions": "results\\stage_b\\P5_B_ORIGINAL_4_QSVC\\predictions.npz",
+        "config": "results\\stage_b\\P5_B_ORIGINAL_4_QSVC\\config.json"
+      },
+      "failure_reason": null,
+      "interpretation": "Validation AP 0.137303; test not evaluated.",
+      "website_eligible": true
+    },
+    {
+      "experiment_id": "P5_B_SUPERVISED_LATENT8_POOLED4_RBF",
+      "stage": "B",
+      "timestamp_utc": "2026-12-12T09:41:08.551154+00:00",
+      "status": "completed",
+      "dataset_id": "Sparkov chronological feature artifact",
+      "split_id": "901225fd0cabf5c9e8a55e8846233961e4d64fcecbf54dd8343e5728ade7e56e",
+      "representation": "supervised_latent8_pooled4",
+      "feature_names": [
+        "pooled(latent_0,1)",
+        "pooled(latent_2,3)",
+        "pooled(latent_4,5)",
+        "pooled(latent_6,7)"
+      ],
+      "feature_dimension": 4,
+      "model_type": "RBF",
+      "circuit_configuration": null,
+      "hyperparameters": {
+        "C": 1,
+        "class_weight": "balanced",
+        "gamma": "scale",
+        "feature_map": null,
+        "angle_mapping": "[0,pi] train-fitted scaler if required"
+      },
+      "metrics_validation": {
+        "rows": 10000,
+        "fraud": 57,
+        "fraud_prevalence": 0.0057,
+        "average_precision": 0.18047196935768017,
+        "roc_auc": 0.9831972065333806,
+        "precision": 0.2318840579710145,
+        "recall": 0.5614035087719298,
+        "f1": 0.3282051282051282,
+        "false_positive_rate": 0.010660766368299306,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9837,
+            106
+          ],
+          [
+            25,
+            32
+          ]
+        ],
+        "fraud_detected": 32,
+        "fraud_missed": 25,
+        "false_alerts": 106,
+        "threshold": 1.1808365856420042
+      },
+      "metrics_test": null,
+      "runtime": {
+        "fit_seconds": 0.002799100009724498,
+        "prediction_seconds": 0.0979034999909345,
+        "kernel_seconds": null
+      },
+      "memory_bytes": 214953984,
+      "reproducibility": {
+        "seed": 20261212,
+        "training_ids_sha256": "1aa6e69cee5fc0617e0745838be2c682194b3473f80e3ff55eede1246e209a69",
+        "validation_ids_sha256": "247bb69d011be0623d36f3c16be1d07a97860e86f66e84687a5d8267475ea64f",
+        "threshold_source": "Phase 5 validation"
+      },
+      "artifact_paths": {
+        "result": "results\\stage_b\\P5_B_SUPERVISED_LATENT8_POOLED4_RBF\\result.json",
+        "predictions": "results\\stage_b\\P5_B_SUPERVISED_LATENT8_POOLED4_RBF\\predictions.npz",
+        "config": "results\\stage_b\\P5_B_SUPERVISED_LATENT8_POOLED4_RBF\\config.json"
+      },
+      "failure_reason": null,
+      "interpretation": "Validation AP 0.180472; test not evaluated.",
+      "website_eligible": true
+    },
+    {
+      "experiment_id": "P5_B_SUPERVISED_LATENT8_POOLED4_QSVC",
+      "stage": "B",
+      "timestamp_utc": "2026-12-12T09:41:21.433795+00:00",
+      "status": "completed",
+      "dataset_id": "Sparkov chronological feature artifact",
+      "split_id": "901225fd0cabf5c9e8a55e8846233961e4d64fcecbf54dd8343e5728ade7e56e",
+      "representation": "supervised_latent8_pooled4",
+      "feature_names": [
+        "pooled(latent_0,1)",
+        "pooled(latent_2,3)",
+        "pooled(latent_4,5)",
+        "pooled(latent_6,7)"
+      ],
+      "feature_dimension": 4,
+      "model_type": "QSVC",
+      "circuit_configuration": "reupload_2, four qubits",
+      "hyperparameters": {
+        "C": 1,
+        "class_weight": "balanced",
+        "gamma": null,
+        "feature_map": "reupload_2, four qubits",
+        "angle_mapping": "[0,pi] train-fitted scaler if required"
+      },
+      "metrics_validation": {
+        "rows": 10000,
+        "fraud": 57,
+        "fraud_prevalence": 0.0057,
+        "average_precision": 0.10919401810088367,
+        "roc_auc": 0.974274416807381,
+        "precision": 0.16766467065868262,
+        "recall": 0.49122807017543857,
+        "f1": 0.25,
+        "false_positive_rate": 0.013979684199939656,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9804,
+            139
+          ],
+          [
+            29,
+            28
+          ]
+        ],
+        "fraud_detected": 28,
+        "fraud_missed": 29,
+        "false_alerts": 139,
+        "threshold": 1.379333237741442
+      },
+      "metrics_test": null,
+      "runtime": {
+        "fit_seconds": 0.006187399994814768,
+        "prediction_seconds": 0.12292999992496334,
+        "kernel_seconds": 0.0029680999869015068
+      },
+      "memory_bytes": 223625216,
+      "reproducibility": {
+        "seed": 20261212,
+        "training_ids_sha256": "1aa6e69cee5fc0617e0745838be2c682194b3473f80e3ff55eede1246e209a69",
+        "validation_ids_sha256": "247bb69d011be0623d36f3c16be1d07a97860e86f66e84687a5d8267475ea64f",
+        "threshold_source": "Phase 5 validation"
+      },
+      "artifact_paths": {
+        "result": "results\\stage_b\\P5_B_SUPERVISED_LATENT8_POOLED4_QSVC\\result.json",
+        "predictions": "results\\stage_b\\P5_B_SUPERVISED_LATENT8_POOLED4_QSVC\\predictions.npz",
+        "config": "results\\stage_b\\P5_B_SUPERVISED_LATENT8_POOLED4_QSVC\\config.json"
+      },
+      "failure_reason": null,
+      "interpretation": "Validation AP 0.109194; test not evaluated.",
+      "website_eligible": true
+    },
+    {
+      "experiment_id": "P5_B_ORIGINAL_PLUS_LATENT8_PCA4_RBF",
+      "stage": "B",
+      "timestamp_utc": "2026-12-12T09:41:21.831095+00:00",
+      "status": "completed",
+      "dataset_id": "Sparkov chronological feature artifact",
+      "split_id": "901225fd0cabf5c9e8a55e8846233961e4d64fcecbf54dd8343e5728ade7e56e",
+      "representation": "original_plus_latent8_pca4",
+      "feature_names": [
+        "PCA0",
+        "PCA1",
+        "PCA2",
+        "PCA3"
+      ],
+      "feature_dimension": 4,
+      "model_type": "RBF",
+      "circuit_configuration": null,
+      "hyperparameters": {
+        "C": 1,
+        "class_weight": "balanced",
+        "gamma": "scale",
+        "feature_map": null,
+        "angle_mapping": "[0,pi] train-fitted scaler if required"
+      },
+      "metrics_validation": {
+        "rows": 10000,
+        "fraud": 57,
+        "fraud_prevalence": 0.0057,
+        "average_precision": 0.1659647074154436,
+        "roc_auc": 0.9848099077019714,
+        "precision": 0.18503937007874016,
+        "recall": 0.8245614035087719,
+        "f1": 0.3022508038585209,
+        "false_positive_rate": 0.020818666398471287,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9736,
+            207
+          ],
+          [
+            10,
+            47
+          ]
+        ],
+        "fraud_detected": 47,
+        "fraud_missed": 10,
+        "false_alerts": 207,
+        "threshold": 0.9994123359136362
+      },
+      "metrics_test": null,
+      "runtime": {
+        "fit_seconds": 0.0025968000118155032,
+        "prediction_seconds": 0.0781241999939084,
+        "kernel_seconds": null
+      },
+      "memory_bytes": 224731136,
+      "reproducibility": {
+        "seed": 20261212,
+        "training_ids_sha256": "1aa6e69cee5fc0617e0745838be2c682194b3473f80e3ff55eede1246e209a69",
+        "validation_ids_sha256": "247bb69d011be0623d36f3c16be1d07a97860e86f66e84687a5d8267475ea64f",
+        "threshold_source": "Phase 5 validation"
+      },
+      "artifact_paths": {
+        "result": "results\\stage_b\\P5_B_ORIGINAL_PLUS_LATENT8_PCA4_RBF\\result.json",
+        "predictions": "results\\stage_b\\P5_B_ORIGINAL_PLUS_LATENT8_PCA4_RBF\\predictions.npz",
+        "config": "results\\stage_b\\P5_B_ORIGINAL_PLUS_LATENT8_PCA4_RBF\\config.json"
+      },
+      "failure_reason": null,
+      "interpretation": "Validation AP 0.165965; test not evaluated.",
+      "website_eligible": true
+    },
+    {
+      "experiment_id": "P5_B_ORIGINAL_PLUS_LATENT8_PCA4_QSVC",
+      "stage": "B",
+      "timestamp_utc": "2026-12-12T09:41:36.089855+00:00",
+      "status": "completed",
+      "dataset_id": "Sparkov chronological feature artifact",
+      "split_id": "901225fd0cabf5c9e8a55e8846233961e4d64fcecbf54dd8343e5728ade7e56e",
+      "representation": "original_plus_latent8_pca4",
+      "feature_names": [
+        "PCA0",
+        "PCA1",
+        "PCA2",
+        "PCA3"
+      ],
+      "feature_dimension": 4,
+      "model_type": "QSVC",
+      "circuit_configuration": "reupload_2, four qubits",
+      "hyperparameters": {
+        "C": 1,
+        "class_weight": "balanced",
+        "gamma": null,
+        "feature_map": "reupload_2, four qubits",
+        "angle_mapping": "[0,pi] train-fitted scaler if required"
+      },
+      "metrics_validation": {
+        "rows": 10000,
+        "fraud": 57,
+        "fraud_prevalence": 0.0057,
+        "average_precision": 0.2545192975180093,
+        "roc_auc": 0.9882840965432791,
+        "precision": 0.23333333333333334,
+        "recall": 0.7368421052631579,
+        "f1": 0.35443037974683544,
+        "false_positive_rate": 0.013879110932314191,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9805,
+            138
+          ],
+          [
+            15,
+            42
+          ]
+        ],
+        "fraud_detected": 42,
+        "fraud_missed": 15,
+        "false_alerts": 138,
+        "threshold": 1.022039003624239
+      },
+      "metrics_test": null,
+      "runtime": {
+        "fit_seconds": 0.0091252000129316,
+        "prediction_seconds": 0.1711649999488145,
+        "kernel_seconds": 0.00529980001738295
+      },
+      "memory_bytes": 216670208,
+      "reproducibility": {
+        "seed": 20261212,
+        "training_ids_sha256": "1aa6e69cee5fc0617e0745838be2c682194b3473f80e3ff55eede1246e209a69",
+        "validation_ids_sha256": "247bb69d011be0623d36f3c16be1d07a97860e86f66e84687a5d8267475ea64f",
+        "threshold_source": "Phase 5 validation"
+      },
+      "artifact_paths": {
+        "result": "results\\stage_b\\P5_B_ORIGINAL_PLUS_LATENT8_PCA4_QSVC\\result.json",
+        "predictions": "results\\stage_b\\P5_B_ORIGINAL_PLUS_LATENT8_PCA4_QSVC\\predictions.npz",
+        "config": "results\\stage_b\\P5_B_ORIGINAL_PLUS_LATENT8_PCA4_QSVC\\config.json"
+      },
+      "failure_reason": null,
+      "interpretation": "Validation AP 0.254519; test not evaluated.",
+      "website_eligible": true
+    },
+    {
+      "experiment_id": "P5_B_SELECTED2_PLUS_SUPERVISED_LATENT2_RBF",
+      "stage": "B",
+      "timestamp_utc": "2026-12-12T09:41:36.566438+00:00",
+      "status": "completed",
+      "dataset_id": "Sparkov chronological feature artifact",
+      "split_id": "901225fd0cabf5c9e8a55e8846233961e4d64fcecbf54dd8343e5728ade7e56e",
+      "representation": "selected2_plus_supervised_latent2",
+      "feature_names": [
+        "avg_amount_24h",
+        "log_amount",
+        "latent_0",
+        "latent_1"
+      ],
+      "feature_dimension": 4,
+      "model_type": "RBF",
+      "circuit_configuration": null,
+      "hyperparameters": {
+        "C": 1,
+        "class_weight": "balanced",
+        "gamma": "scale",
+        "feature_map": null,
+        "angle_mapping": "[0,pi] train-fitted scaler if required"
+      },
+      "metrics_validation": {
+        "rows": 10000,
+        "fraud": 57,
+        "fraud_prevalence": 0.0057,
+        "average_precision": 0.10608042759059498,
+        "roc_auc": 0.9768875573223514,
+        "precision": 0.16566265060240964,
+        "recall": 0.9649122807017544,
+        "f1": 0.2827763496143959,
+        "false_positive_rate": 0.027858795132253845,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9666,
+            277
+          ],
+          [
+            2,
+            55
+          ]
+        ],
+        "fraud_detected": 55,
+        "fraud_missed": 2,
+        "false_alerts": 277,
+        "threshold": 0.9971262338680789
+      },
+      "metrics_test": null,
+      "runtime": {
+        "fit_seconds": 0.004698800010373816,
+        "prediction_seconds": 0.09622780000790954,
+        "kernel_seconds": null
+      },
+      "memory_bytes": 217710592,
+      "reproducibility": {
+        "seed": 20261212,
+        "training_ids_sha256": "1aa6e69cee5fc0617e0745838be2c682194b3473f80e3ff55eede1246e209a69",
+        "validation_ids_sha256": "247bb69d011be0623d36f3c16be1d07a97860e86f66e84687a5d8267475ea64f",
+        "threshold_source": "Phase 5 validation"
+      },
+      "artifact_paths": {
+        "result": "results\\stage_b\\P5_B_SELECTED2_PLUS_SUPERVISED_LATENT2_RBF\\result.json",
+        "predictions": "results\\stage_b\\P5_B_SELECTED2_PLUS_SUPERVISED_LATENT2_RBF\\predictions.npz",
+        "config": "results\\stage_b\\P5_B_SELECTED2_PLUS_SUPERVISED_LATENT2_RBF\\config.json"
+      },
+      "failure_reason": null,
+      "interpretation": "Validation AP 0.106080; test not evaluated.",
+      "website_eligible": true
+    },
+    {
+      "experiment_id": "P5_B_SELECTED2_PLUS_SUPERVISED_LATENT2_QSVC",
+      "stage": "B",
+      "timestamp_utc": "2026-12-12T09:41:50.848463+00:00",
+      "status": "completed",
+      "dataset_id": "Sparkov chronological feature artifact",
+      "split_id": "901225fd0cabf5c9e8a55e8846233961e4d64fcecbf54dd8343e5728ade7e56e",
+      "representation": "selected2_plus_supervised_latent2",
+      "feature_names": [
+        "avg_amount_24h",
+        "log_amount",
+        "latent_0",
+        "latent_1"
+      ],
+      "feature_dimension": 4,
+      "model_type": "QSVC",
+      "circuit_configuration": "reupload_2, four qubits",
+      "hyperparameters": {
+        "C": 1,
+        "class_weight": "balanced",
+        "gamma": null,
+        "feature_map": "reupload_2, four qubits",
+        "angle_mapping": "[0,pi] train-fitted scaler if required"
+      },
+      "metrics_validation": {
+        "rows": 10000,
+        "fraud": 57,
+        "fraud_prevalence": 0.0057,
+        "average_precision": 0.3798083407549373,
+        "roc_auc": 0.9929263468436755,
+        "precision": 0.4852941176470588,
+        "recall": 0.5789473684210527,
+        "f1": 0.528,
+        "false_positive_rate": 0.00352006436689128,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9908,
+            35
+          ],
+          [
+            24,
+            33
+          ]
+        ],
+        "fraud_detected": 33,
+        "fraud_missed": 24,
+        "false_alerts": 35,
+        "threshold": 1.1271168068762287
+      },
+      "metrics_test": null,
+      "runtime": {
+        "fit_seconds": 0.006877300009364262,
+        "prediction_seconds": 0.11639700006344356,
+        "kernel_seconds": 0.002677799988305196
+      },
+      "memory_bytes": 217174016,
+      "reproducibility": {
+        "seed": 20261212,
+        "training_ids_sha256": "1aa6e69cee5fc0617e0745838be2c682194b3473f80e3ff55eede1246e209a69",
+        "validation_ids_sha256": "247bb69d011be0623d36f3c16be1d07a97860e86f66e84687a5d8267475ea64f",
+        "threshold_source": "Phase 5 validation"
+      },
+      "artifact_paths": {
+        "result": "results\\stage_b\\P5_B_SELECTED2_PLUS_SUPERVISED_LATENT2_QSVC\\result.json",
+        "predictions": "results\\stage_b\\P5_B_SELECTED2_PLUS_SUPERVISED_LATENT2_QSVC\\predictions.npz",
+        "config": "results\\stage_b\\P5_B_SELECTED2_PLUS_SUPERVISED_LATENT2_QSVC\\config.json"
+      },
+      "failure_reason": null,
+      "interpretation": "Validation AP 0.379808; test not evaluated.",
+      "website_eligible": true
+    },
+    {
+      "experiment_id": "P5_B_SELECTED2_PLUS_PCA2_OF_REMAINING_ORIGINAL_AND_LATENT_RBF",
+      "stage": "B",
+      "timestamp_utc": "2026-12-12T09:41:51.229197+00:00",
+      "status": "completed",
+      "dataset_id": "Sparkov chronological feature artifact",
+      "split_id": "901225fd0cabf5c9e8a55e8846233961e4d64fcecbf54dd8343e5728ade7e56e",
+      "representation": "selected2_plus_pca2_of_remaining_original_and_latent",
+      "feature_names": [
+        "avg_amount_24h",
+        "log_amount",
+        "PCA0",
+        "PCA1"
+      ],
+      "feature_dimension": 4,
+      "model_type": "RBF",
+      "circuit_configuration": null,
+      "hyperparameters": {
+        "C": 1,
+        "class_weight": "balanced",
+        "gamma": "scale",
+        "feature_map": null,
+        "angle_mapping": "[0,pi] train-fitted scaler if required"
+      },
+      "metrics_validation": {
+        "rows": 10000,
+        "fraud": 57,
+        "fraud_prevalence": 0.0057,
+        "average_precision": 0.14029005277101148,
+        "roc_auc": 0.9827190424013367,
+        "precision": 0.2029520295202952,
+        "recall": 0.9649122807017544,
+        "f1": 0.3353658536585366,
+        "false_positive_rate": 0.021723825807100472,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9727,
+            216
+          ],
+          [
+            2,
+            55
+          ]
+        ],
+        "fraud_detected": 55,
+        "fraud_missed": 2,
+        "false_alerts": 216,
+        "threshold": 0.999644331294451
+      },
+      "metrics_test": null,
+      "runtime": {
+        "fit_seconds": 0.00253950001206249,
+        "prediction_seconds": 0.0761264999746345,
+        "kernel_seconds": null
+      },
+      "memory_bytes": 218513408,
+      "reproducibility": {
+        "seed": 20261212,
+        "training_ids_sha256": "1aa6e69cee5fc0617e0745838be2c682194b3473f80e3ff55eede1246e209a69",
+        "validation_ids_sha256": "247bb69d011be0623d36f3c16be1d07a97860e86f66e84687a5d8267475ea64f",
+        "threshold_source": "Phase 5 validation"
+      },
+      "artifact_paths": {
+        "result": "results\\stage_b\\P5_B_SELECTED2_PLUS_PCA2_OF_REMAINING_ORIGINAL_AND_LATENT_RBF\\result.json",
+        "predictions": "results\\stage_b\\P5_B_SELECTED2_PLUS_PCA2_OF_REMAINING_ORIGINAL_AND_LATENT_RBF\\predictions.npz",
+        "config": "results\\stage_b\\P5_B_SELECTED2_PLUS_PCA2_OF_REMAINING_ORIGINAL_AND_LATENT_RBF\\config.json"
+      },
+      "failure_reason": null,
+      "interpretation": "Validation AP 0.140290; test not evaluated.",
+      "website_eligible": true
+    },
+    {
+      "experiment_id": "P5_B_SELECTED2_PLUS_PCA2_OF_REMAINING_ORIGINAL_AND_LATENT_QSVC",
+      "stage": "B",
+      "timestamp_utc": "2026-12-12T09:42:03.906165+00:00",
+      "status": "completed",
+      "dataset_id": "Sparkov chronological feature artifact",
+      "split_id": "901225fd0cabf5c9e8a55e8846233961e4d64fcecbf54dd8343e5728ade7e56e",
+      "representation": "selected2_plus_pca2_of_remaining_original_and_latent",
+      "feature_names": [
+        "avg_amount_24h",
+        "log_amount",
+        "PCA0",
+        "PCA1"
+      ],
+      "feature_dimension": 4,
+      "model_type": "QSVC",
+      "circuit_configuration": "reupload_2, four qubits",
+      "hyperparameters": {
+        "C": 1,
+        "class_weight": "balanced",
+        "gamma": null,
+        "feature_map": "reupload_2, four qubits",
+        "angle_mapping": "[0,pi] train-fitted scaler if required"
+      },
+      "metrics_validation": {
+        "rows": 10000,
+        "fraud": 57,
+        "fraud_prevalence": 0.0057,
+        "average_precision": 0.1390306036905466,
+        "roc_auc": 0.9829166600500043,
+        "precision": 0.18181818181818182,
+        "recall": 0.8771929824561403,
+        "f1": 0.30120481927710846,
+        "false_positive_rate": 0.02262898521572966,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9718,
+            225
+          ],
+          [
+            7,
+            50
+          ]
+        ],
+        "fraud_detected": 50,
+        "fraud_missed": 7,
+        "false_alerts": 225,
+        "threshold": 0.9880169333723838
+      },
+      "metrics_test": null,
+      "runtime": {
+        "fit_seconds": 0.006254699983401224,
+        "prediction_seconds": 0.11839449999388307,
+        "kernel_seconds": 0.0040250000020023435
+      },
+      "memory_bytes": 237371392,
+      "reproducibility": {
+        "seed": 20261212,
+        "training_ids_sha256": "1aa6e69cee5fc0617e0745838be2c682194b3473f80e3ff55eede1246e209a69",
+        "validation_ids_sha256": "247bb69d011be0623d36f3c16be1d07a97860e86f66e84687a5d8267475ea64f",
+        "threshold_source": "Phase 5 validation"
+      },
+      "artifact_paths": {
+        "result": "results\\stage_b\\P5_B_SELECTED2_PLUS_PCA2_OF_REMAINING_ORIGINAL_AND_LATENT_QSVC\\result.json",
+        "predictions": "results\\stage_b\\P5_B_SELECTED2_PLUS_PCA2_OF_REMAINING_ORIGINAL_AND_LATENT_QSVC\\predictions.npz",
+        "config": "results\\stage_b\\P5_B_SELECTED2_PLUS_PCA2_OF_REMAINING_ORIGINAL_AND_LATENT_QSVC\\config.json"
+      },
+      "failure_reason": null,
+      "interpretation": "Validation AP 0.139031; test not evaluated.",
+      "website_eligible": true
+    },
+    {
+      "experiment_id": "P5_B_FRAUD_AWARE_HYBRID4_RBF",
+      "stage": "B",
+      "timestamp_utc": "2026-12-12T09:42:04.297340+00:00",
+      "status": "completed",
+      "dataset_id": "Sparkov chronological feature artifact",
+      "split_id": "901225fd0cabf5c9e8a55e8846233961e4d64fcecbf54dd8343e5728ade7e56e",
+      "representation": "fraud_aware_hybrid4",
+      "feature_names": [
+        "hybrid_latent_0",
+        "hybrid_latent_1",
+        "hybrid_latent_2",
+        "hybrid_latent_3"
+      ],
+      "feature_dimension": 4,
+      "model_type": "RBF",
+      "circuit_configuration": null,
+      "hyperparameters": {
+        "C": 1,
+        "class_weight": "balanced",
+        "gamma": "scale",
+        "feature_map": null,
+        "angle_mapping": "[0,pi] train-fitted scaler if required"
+      },
+      "metrics_validation": {
+        "rows": 10000,
+        "fraud": 57,
+        "fraud_prevalence": 0.0057,
+        "average_precision": 0.11253289795596685,
+        "roc_auc": 0.978240885327066,
+        "precision": 0.1864406779661017,
+        "recall": 0.9649122807017544,
+        "f1": 0.3125,
+        "false_positive_rate": 0.024137584230111635,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9703,
+            240
+          ],
+          [
+            2,
+            55
+          ]
+        ],
+        "fraud_detected": 55,
+        "fraud_missed": 2,
+        "false_alerts": 240,
+        "threshold": 1.000002929194597
+      },
+      "metrics_test": null,
+      "runtime": {
+        "fit_seconds": 0.002523999981349334,
+        "prediction_seconds": 0.07890829999814741,
+        "kernel_seconds": null
+      },
+      "memory_bytes": 237621248,
+      "reproducibility": {
+        "seed": 20261212,
+        "training_ids_sha256": "1aa6e69cee5fc0617e0745838be2c682194b3473f80e3ff55eede1246e209a69",
+        "validation_ids_sha256": "247bb69d011be0623d36f3c16be1d07a97860e86f66e84687a5d8267475ea64f",
+        "threshold_source": "Phase 5 validation"
+      },
+      "artifact_paths": {
+        "result": "results\\stage_b\\P5_B_FRAUD_AWARE_HYBRID4_RBF\\result.json",
+        "predictions": "results\\stage_b\\P5_B_FRAUD_AWARE_HYBRID4_RBF\\predictions.npz",
+        "config": "results\\stage_b\\P5_B_FRAUD_AWARE_HYBRID4_RBF\\config.json"
+      },
+      "failure_reason": null,
+      "interpretation": "Validation AP 0.112533; test not evaluated.",
+      "website_eligible": true
+    },
+    {
+      "experiment_id": "P5_B_FRAUD_AWARE_HYBRID4_QSVC",
+      "stage": "B",
+      "timestamp_utc": "2026-12-12T09:42:17.263947+00:00",
+      "status": "completed",
+      "dataset_id": "Sparkov chronological feature artifact",
+      "split_id": "901225fd0cabf5c9e8a55e8846233961e4d64fcecbf54dd8343e5728ade7e56e",
+      "representation": "fraud_aware_hybrid4",
+      "feature_names": [
+        "hybrid_latent_0",
+        "hybrid_latent_1",
+        "hybrid_latent_2",
+        "hybrid_latent_3"
+      ],
+      "feature_dimension": 4,
+      "model_type": "QSVC",
+      "circuit_configuration": "reupload_2, four qubits",
+      "hyperparameters": {
+        "C": 1,
+        "class_weight": "balanced",
+        "gamma": null,
+        "feature_map": "reupload_2, four qubits",
+        "angle_mapping": "[0,pi] train-fitted scaler if required"
+      },
+      "metrics_validation": {
+        "rows": 10000,
+        "fraud": 57,
+        "fraud_prevalence": 0.0057,
+        "average_precision": 0.13488755032893843,
+        "roc_auc": 0.9823308648771683,
+        "precision": 0.1991701244813278,
+        "recall": 0.8421052631578947,
+        "f1": 0.3221476510067114,
+        "false_positive_rate": 0.019410640651714776,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9750,
+            193
+          ],
+          [
+            9,
+            48
+          ]
+        ],
+        "fraud_detected": 48,
+        "fraud_missed": 9,
+        "false_alerts": 193,
+        "threshold": 1.0110691982679687
+      },
+      "metrics_test": null,
+      "runtime": {
+        "fit_seconds": 0.006688900000881404,
+        "prediction_seconds": 0.11871209993842058,
+        "kernel_seconds": 0.0028663999983109534
+      },
+      "memory_bytes": 209891328,
+      "reproducibility": {
+        "seed": 20261212,
+        "training_ids_sha256": "1aa6e69cee5fc0617e0745838be2c682194b3473f80e3ff55eede1246e209a69",
+        "validation_ids_sha256": "247bb69d011be0623d36f3c16be1d07a97860e86f66e84687a5d8267475ea64f",
+        "threshold_source": "Phase 5 validation"
+      },
+      "artifact_paths": {
+        "result": "results\\stage_b\\P5_B_FRAUD_AWARE_HYBRID4_QSVC\\result.json",
+        "predictions": "results\\stage_b\\P5_B_FRAUD_AWARE_HYBRID4_QSVC\\predictions.npz",
+        "config": "results\\stage_b\\P5_B_FRAUD_AWARE_HYBRID4_QSVC\\config.json"
+      },
+      "failure_reason": null,
+      "interpretation": "Validation AP 0.134888; test not evaluated.",
+      "website_eligible": true
+    },
+    {
+      "experiment_id": "P5_B_FEATURE_SELECTION_TOP2_RBF",
+      "stage": "B",
+      "timestamp_utc": "2026-12-12T09:42:17.626266+00:00",
+      "status": "completed",
+      "dataset_id": "Sparkov chronological feature artifact",
+      "split_id": "901225fd0cabf5c9e8a55e8846233961e4d64fcecbf54dd8343e5728ade7e56e",
+      "representation": "feature_selection_top2",
+      "feature_names": [
+        "avg_amount_24h",
+        "log_amount"
+      ],
+      "feature_dimension": 2,
+      "model_type": "RBF",
+      "circuit_configuration": null,
+      "hyperparameters": {
+        "C": 1,
+        "class_weight": "balanced",
+        "gamma": "scale",
+        "feature_map": null,
+        "angle_mapping": "[0,pi] train-fitted scaler if required"
+      },
+      "metrics_validation": {
+        "rows": 10000,
+        "fraud": 57,
+        "fraud_prevalence": 0.0057,
+        "average_precision": 0.17225676080883326,
+        "roc_auc": 0.9840273771021136,
+        "precision": 0.20444444444444446,
+        "recall": 0.8070175438596491,
+        "f1": 0.3262411347517731,
+        "false_positive_rate": 0.01800261490495826,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9764,
+            179
+          ],
+          [
+            11,
+            46
+          ]
+        ],
+        "fraud_detected": 46,
+        "fraud_missed": 11,
+        "false_alerts": 179,
+        "threshold": 1.061935189101913
+      },
+      "metrics_test": null,
+      "runtime": {
+        "fit_seconds": 0.002142999990610406,
+        "prediction_seconds": 0.07068609999259934,
+        "kernel_seconds": null
+      },
+      "memory_bytes": 213340160,
+      "reproducibility": {
+        "seed": 20261212,
+        "training_ids_sha256": "1aa6e69cee5fc0617e0745838be2c682194b3473f80e3ff55eede1246e209a69",
+        "validation_ids_sha256": "247bb69d011be0623d36f3c16be1d07a97860e86f66e84687a5d8267475ea64f",
+        "threshold_source": "Phase 5 validation"
+      },
+      "artifact_paths": {
+        "result": "results\\stage_b\\P5_B_FEATURE_SELECTION_TOP2_RBF\\result.json",
+        "predictions": "results\\stage_b\\P5_B_FEATURE_SELECTION_TOP2_RBF\\predictions.npz",
+        "config": "results\\stage_b\\P5_B_FEATURE_SELECTION_TOP2_RBF\\config.json"
+      },
+      "failure_reason": null,
+      "interpretation": "Validation AP 0.172257; test not evaluated.",
+      "website_eligible": true
+    },
+    {
+      "experiment_id": "P5_B_FEATURE_SELECTION_TOP2_QSVC",
+      "stage": "B",
+      "timestamp_utc": "2026-12-12T09:42:24.069970+00:00",
+      "status": "completed",
+      "dataset_id": "Sparkov chronological feature artifact",
+      "split_id": "901225fd0cabf5c9e8a55e8846233961e4d64fcecbf54dd8343e5728ade7e56e",
+      "representation": "feature_selection_top2",
+      "feature_names": [
+        "avg_amount_24h",
+        "log_amount"
+      ],
+      "feature_dimension": 2,
+      "model_type": "QSVC",
+      "circuit_configuration": "2q ZZFeatureMap reps=1 linear",
+      "hyperparameters": {
+        "C": 1,
+        "class_weight": "balanced",
+        "gamma": null,
+        "feature_map": "2q ZZFeatureMap reps=1 linear",
+        "angle_mapping": "[0,pi] train-fitted scaler if required"
+      },
+      "metrics_validation": {
+        "rows": 10000,
+        "fraud": 57,
+        "fraud_prevalence": 0.0057,
+        "average_precision": 0.10303493108290385,
+        "roc_auc": 0.8708471621576319,
+        "precision": 0.17391304347826086,
+        "recall": 0.42105263157894735,
+        "f1": 0.24615384615384617,
+        "false_positive_rate": 0.011465352509303027,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9829,
+            114
+          ],
+          [
+            33,
+            24
+          ]
+        ],
+        "fraud_detected": 24,
+        "fraud_missed": 33,
+        "false_alerts": 114,
+        "threshold": 1.6365523160409583
+      },
+      "metrics_test": null,
+      "runtime": {
+        "fit_seconds": 0.00786419998621568,
+        "prediction_seconds": 0.11200300004566088,
+        "kernel_seconds": 0.004560899978969246
+      },
+      "memory_bytes": 220041216,
+      "reproducibility": {
+        "seed": 20261212,
+        "training_ids_sha256": "1aa6e69cee5fc0617e0745838be2c682194b3473f80e3ff55eede1246e209a69",
+        "validation_ids_sha256": "247bb69d011be0623d36f3c16be1d07a97860e86f66e84687a5d8267475ea64f",
+        "threshold_source": "Phase 5 validation"
+      },
+      "artifact_paths": {
+        "result": "results\\stage_b\\P5_B_FEATURE_SELECTION_TOP2_QSVC\\result.json",
+        "predictions": "results\\stage_b\\P5_B_FEATURE_SELECTION_TOP2_QSVC\\predictions.npz",
+        "config": "results\\stage_b\\P5_B_FEATURE_SELECTION_TOP2_QSVC\\config.json"
+      },
+      "failure_reason": null,
+      "interpretation": "Validation AP 0.103035; test not evaluated.",
+      "website_eligible": true
+    },
+    {
+      "experiment_id": "P5_C_SELECTED2_PLUS_SUPERVISED_LATENT2_ZZ_FULL_R1",
+      "stage": "C",
+      "timestamp_utc": "2026-12-12T09:43:51.478624+00:00",
+      "status": "completed",
+      "dataset_id": "Sparkov chronological feature artifact",
+      "split_id": "901225fd0cabf5c9e8a55e8846233961e4d64fcecbf54dd8343e5728ade7e56e",
+      "representation": "selected2_plus_supervised_latent2",
+      "feature_names": [],
+      "feature_dimension": 4,
+      "model_type": "QSVC",
+      "circuit_configuration": {
+        "name": "zz_full_r1",
+        "qubits": 4,
+        "depth": 17,
+        "gates": {
+          "cx": 12,
+          "p": 10,
+          "h": 4,
+          "barrier": 1
+        }
+      },
+      "hyperparameters": {
+        "map_id": "phase5_selected2_plus_supervised_latent2_zz_full_r1",
+        "seed": 20261212,
+        "aer_batch_size": 512,
+        "prediction_batch_rows": 512,
+        "max_kernel_bytes": 67108864
+      },
+      "metrics_validation": {
+        "rows": 10000,
+        "fraud": 57,
+        "fraud_prevalence": 0.0057,
+        "average_precision": 0.16410749195939262,
+        "roc_auc": 0.9847940277123464,
+        "precision": 0.24285714285714285,
+        "recall": 0.8947368421052632,
+        "f1": 0.38202247191011235,
+        "false_positive_rate": 0.015991149552448958,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9784,
+            159
+          ],
+          [
+            6,
+            51
+          ]
+        ],
+        "fraud_detected": 51,
+        "fraud_missed": 6,
+        "false_alerts": 159,
+        "threshold": 0.9972081002299873
+      },
+      "metrics_test": null,
+      "runtime": {
+        "state_encoding_seconds": 13.110436999995727,
+        "kernel_seconds": 0.003524300002027303,
+        "fit_seconds": 0.008228400023654103,
+        "validation_prediction_seconds": 0.14769870007876307,
+        "peak_memory_bytes": 232460288,
+        "rss_before_fit_bytes": 214974464
+      },
+      "memory_bytes": 232460288,
+      "reproducibility": {
+        "seed": 20261212,
+        "training_ids_sha256": "1aa6e69cee5fc0617e0745838be2c682194b3473f80e3ff55eede1246e209a69",
+        "validation_ids_sha256": "247bb69d011be0623d36f3c16be1d07a97860e86f66e84687a5d8267475ea64f"
+      },
+      "artifact_paths": {
+        "result": "results\\stage_c\\P5_C_SELECTED2_PLUS_SUPERVISED_LATENT2_ZZ_FULL_R1\\result.json",
+        "predictions": "results\\stage_c\\P5_C_SELECTED2_PLUS_SUPERVISED_LATENT2_ZZ_FULL_R1\\predictions.npz",
+        "config": "results\\stage_c\\P5_C_SELECTED2_PLUS_SUPERVISED_LATENT2_ZZ_FULL_R1\\config.json"
+      },
+      "failure_reason": null,
+      "interpretation": "AP 0.164107; matched RBF AP 0.106080.",
+      "website_eligible": true
+    },
+    {
+      "experiment_id": "P5_C_SELECTED2_PLUS_SUPERVISED_LATENT2_ZZ_LINEAR_R1",
+      "stage": "C",
+      "timestamp_utc": "2026-12-12T09:44:02.310916+00:00",
+      "status": "completed",
+      "dataset_id": "Sparkov chronological feature artifact",
+      "split_id": "901225fd0cabf5c9e8a55e8846233961e4d64fcecbf54dd8343e5728ade7e56e",
+      "representation": "selected2_plus_supervised_latent2",
+      "feature_names": [],
+      "feature_dimension": 4,
+      "model_type": "QSVC",
+      "circuit_configuration": {
+        "name": "zz_linear_r1",
+        "qubits": 4,
+        "depth": 11,
+        "gates": {
+          "p": 7,
+          "cx": 6,
+          "h": 4,
+          "barrier": 1
+        }
+      },
+      "hyperparameters": {
+        "map_id": "phase5_selected2_plus_supervised_latent2_zz_linear_r1",
+        "seed": 20261212,
+        "aer_batch_size": 512,
+        "prediction_batch_rows": 512,
+        "max_kernel_bytes": 67108864
+      },
+      "metrics_validation": {
+        "rows": 10000,
+        "fraud": 57,
+        "fraud_prevalence": 0.0057,
+        "average_precision": 0.13614878310200634,
+        "roc_auc": 0.9810992834595792,
+        "precision": 0.18518518518518517,
+        "recall": 0.6140350877192983,
+        "f1": 0.2845528455284553,
+        "false_positive_rate": 0.015488283214321634,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9789,
+            154
+          ],
+          [
+            22,
+            35
+          ]
+        ],
+        "fraud_detected": 35,
+        "fraud_missed": 22,
+        "false_alerts": 154,
+        "threshold": 1.2372495217711323
+      },
+      "metrics_test": null,
+      "runtime": {
+        "state_encoding_seconds": 10.140345800027717,
+        "kernel_seconds": 0.0036416999937500805,
+        "fit_seconds": 0.010931700002402067,
+        "validation_prediction_seconds": 0.2095308998832479,
+        "peak_memory_bytes": 243240960,
+        "rss_before_fit_bytes": 217743360
+      },
+      "memory_bytes": 243240960,
+      "reproducibility": {
+        "seed": 20261212,
+        "training_ids_sha256": "1aa6e69cee5fc0617e0745838be2c682194b3473f80e3ff55eede1246e209a69",
+        "validation_ids_sha256": "247bb69d011be0623d36f3c16be1d07a97860e86f66e84687a5d8267475ea64f"
+      },
+      "artifact_paths": {
+        "result": "results\\stage_c\\P5_C_SELECTED2_PLUS_SUPERVISED_LATENT2_ZZ_LINEAR_R1\\result.json",
+        "predictions": "results\\stage_c\\P5_C_SELECTED2_PLUS_SUPERVISED_LATENT2_ZZ_LINEAR_R1\\predictions.npz",
+        "config": "results\\stage_c\\P5_C_SELECTED2_PLUS_SUPERVISED_LATENT2_ZZ_LINEAR_R1\\config.json"
+      },
+      "failure_reason": null,
+      "interpretation": "AP 0.136149; matched RBF AP 0.106080.",
+      "website_eligible": true
+    },
+    {
+      "experiment_id": "P5_C_SELECTED2_PLUS_SUPERVISED_LATENT2_RY_RZ_RING",
+      "stage": "C",
+      "timestamp_utc": "2026-12-12T09:44:10.526517+00:00",
+      "status": "completed",
+      "dataset_id": "Sparkov chronological feature artifact",
+      "split_id": "901225fd0cabf5c9e8a55e8846233961e4d64fcecbf54dd8343e5728ade7e56e",
+      "representation": "selected2_plus_supervised_latent2",
+      "feature_names": [],
+      "feature_dimension": 4,
+      "model_type": "QSVC",
+      "circuit_configuration": {
+        "name": "ry_rz_ring",
+        "qubits": 4,
+        "depth": 6,
+        "gates": {
+          "ry": 4,
+          "rz": 4,
+          "cz": 4
+        }
+      },
+      "hyperparameters": {
+        "map_id": "phase5_selected2_plus_supervised_latent2_ry_rz_ring",
+        "seed": 20261212,
+        "aer_batch_size": 512,
+        "prediction_batch_rows": 512,
+        "max_kernel_bytes": 67108864
+      },
+      "metrics_validation": {
+        "rows": 10000,
+        "fraud": 57,
+        "fraud_prevalence": 0.0057,
+        "average_precision": 0.40579103417598,
+        "roc_auc": 0.9933233465843024,
+        "precision": 0.5079365079365079,
+        "recall": 0.5614035087719298,
+        "f1": 0.5333333333333333,
+        "false_positive_rate": 0.0031177712963894196,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9912,
+            31
+          ],
+          [
+            25,
+            32
+          ]
+        ],
+        "fraud_detected": 32,
+        "fraud_missed": 25,
+        "false_alerts": 31,
+        "threshold": 1.2480875505317042
+      },
+      "metrics_test": null,
+      "runtime": {
+        "state_encoding_seconds": 7.752693199960049,
+        "kernel_seconds": 0.0029109000170137733,
+        "fit_seconds": 0.008055299986153841,
+        "validation_prediction_seconds": 0.118047399999341,
+        "peak_memory_bytes": 243240960,
+        "rss_before_fit_bytes": 224686080
+      },
+      "memory_bytes": 243240960,
+      "reproducibility": {
+        "seed": 20261212,
+        "training_ids_sha256": "1aa6e69cee5fc0617e0745838be2c682194b3473f80e3ff55eede1246e209a69",
+        "validation_ids_sha256": "247bb69d011be0623d36f3c16be1d07a97860e86f66e84687a5d8267475ea64f"
+      },
+      "artifact_paths": {
+        "result": "results\\stage_c\\P5_C_SELECTED2_PLUS_SUPERVISED_LATENT2_RY_RZ_RING\\result.json",
+        "predictions": "results\\stage_c\\P5_C_SELECTED2_PLUS_SUPERVISED_LATENT2_RY_RZ_RING\\predictions.npz",
+        "config": "results\\stage_c\\P5_C_SELECTED2_PLUS_SUPERVISED_LATENT2_RY_RZ_RING\\config.json"
+      },
+      "failure_reason": null,
+      "interpretation": "AP 0.405791; matched RBF AP 0.106080.",
+      "website_eligible": true
+    },
+    {
+      "experiment_id": "P5_C_ORIGINAL_4_ZZ_FULL_R1",
+      "stage": "C",
+      "timestamp_utc": "2026-12-12T09:44:24.477487+00:00",
+      "status": "completed",
+      "dataset_id": "Sparkov chronological feature artifact",
+      "split_id": "901225fd0cabf5c9e8a55e8846233961e4d64fcecbf54dd8343e5728ade7e56e",
+      "representation": "original_4",
+      "feature_names": [],
+      "feature_dimension": 4,
+      "model_type": "QSVC",
+      "circuit_configuration": {
+        "name": "zz_full_r1",
+        "qubits": 4,
+        "depth": 17,
+        "gates": {
+          "cx": 12,
+          "p": 10,
+          "h": 4,
+          "barrier": 1
+        }
+      },
+      "hyperparameters": {
+        "map_id": "phase5_original_4_zz_full_r1",
+        "seed": 20261212,
+        "aer_batch_size": 512,
+        "prediction_batch_rows": 512,
+        "max_kernel_bytes": 67108864
+      },
+      "metrics_validation": {
+        "rows": 10000,
+        "fraud": 57,
+        "fraud_prevalence": 0.0057,
+        "average_precision": 0.2775226383162454,
+        "roc_auc": 0.9893092380957422,
+        "precision": 0.2573099415204678,
+        "recall": 0.7719298245614035,
+        "f1": 0.38596491228070173,
+        "false_positive_rate": 0.012772804988434075,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9816,
+            127
+          ],
+          [
+            13,
+            44
+          ]
+        ],
+        "fraud_detected": 44,
+        "fraud_missed": 13,
+        "false_alerts": 127,
+        "threshold": 1.0124890906432484
+      },
+      "metrics_test": null,
+      "runtime": {
+        "state_encoding_seconds": 13.449189400009345,
+        "kernel_seconds": 0.003718399995705113,
+        "fit_seconds": 0.008615300001110882,
+        "validation_prediction_seconds": 0.12117220007348806,
+        "peak_memory_bytes": 248283136,
+        "rss_before_fit_bytes": 228896768
+      },
+      "memory_bytes": 248283136,
+      "reproducibility": {
+        "seed": 20261212,
+        "training_ids_sha256": "1aa6e69cee5fc0617e0745838be2c682194b3473f80e3ff55eede1246e209a69",
+        "validation_ids_sha256": "247bb69d011be0623d36f3c16be1d07a97860e86f66e84687a5d8267475ea64f"
+      },
+      "artifact_paths": {
+        "result": "results\\stage_c\\P5_C_ORIGINAL_4_ZZ_FULL_R1\\result.json",
+        "predictions": "results\\stage_c\\P5_C_ORIGINAL_4_ZZ_FULL_R1\\predictions.npz",
+        "config": "results\\stage_c\\P5_C_ORIGINAL_4_ZZ_FULL_R1\\config.json"
+      },
+      "failure_reason": null,
+      "interpretation": "AP 0.277523; matched RBF AP 0.247666.",
+      "website_eligible": true
+    },
+    {
+      "experiment_id": "P5_C_ORIGINAL_4_ZZ_LINEAR_R1",
+      "stage": "C",
+      "timestamp_utc": "2026-12-12T09:44:34.874720+00:00",
+      "status": "completed",
+      "dataset_id": "Sparkov chronological feature artifact",
+      "split_id": "901225fd0cabf5c9e8a55e8846233961e4d64fcecbf54dd8343e5728ade7e56e",
+      "representation": "original_4",
+      "feature_names": [],
+      "feature_dimension": 4,
+      "model_type": "QSVC",
+      "circuit_configuration": {
+        "name": "zz_linear_r1",
+        "qubits": 4,
+        "depth": 11,
+        "gates": {
+          "p": 7,
+          "cx": 6,
+          "h": 4,
+          "barrier": 1
+        }
+      },
+      "hyperparameters": {
+        "map_id": "phase5_original_4_zz_linear_r1",
+        "seed": 20261212,
+        "aer_batch_size": 512,
+        "prediction_batch_rows": 512,
+        "max_kernel_bytes": 67108864
+      },
+      "metrics_validation": {
+        "rows": 10000,
+        "fraud": 57,
+        "fraud_prevalence": 0.0057,
+        "average_precision": 0.21021075359507288,
+        "roc_auc": 0.9830207622042131,
+        "precision": 0.23243243243243245,
+        "recall": 0.7543859649122807,
+        "f1": 0.35537190082644626,
+        "false_positive_rate": 0.014281404002816052,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9801,
+            142
+          ],
+          [
+            14,
+            43
+          ]
+        ],
+        "fraud_detected": 43,
+        "fraud_missed": 14,
+        "false_alerts": 142,
+        "threshold": 1.0323101540813862
+      },
+      "metrics_test": null,
+      "runtime": {
+        "state_encoding_seconds": 9.942312100029085,
+        "kernel_seconds": 0.0031024999916553497,
+        "fit_seconds": 0.007267800014233217,
+        "validation_prediction_seconds": 0.12336180004058406,
+        "peak_memory_bytes": 248283136,
+        "rss_before_fit_bytes": 230391808
+      },
+      "memory_bytes": 248283136,
+      "reproducibility": {
+        "seed": 20261212,
+        "training_ids_sha256": "1aa6e69cee5fc0617e0745838be2c682194b3473f80e3ff55eede1246e209a69",
+        "validation_ids_sha256": "247bb69d011be0623d36f3c16be1d07a97860e86f66e84687a5d8267475ea64f"
+      },
+      "artifact_paths": {
+        "result": "results\\stage_c\\P5_C_ORIGINAL_4_ZZ_LINEAR_R1\\result.json",
+        "predictions": "results\\stage_c\\P5_C_ORIGINAL_4_ZZ_LINEAR_R1\\predictions.npz",
+        "config": "results\\stage_c\\P5_C_ORIGINAL_4_ZZ_LINEAR_R1\\config.json"
+      },
+      "failure_reason": null,
+      "interpretation": "AP 0.210211; matched RBF AP 0.247666.",
+      "website_eligible": true
+    },
+    {
+      "experiment_id": "P5_C_ORIGINAL_4_RY_RZ_RING",
+      "stage": "C",
+      "timestamp_utc": "2026-12-12T09:44:42.937488+00:00",
+      "status": "completed",
+      "dataset_id": "Sparkov chronological feature artifact",
+      "split_id": "901225fd0cabf5c9e8a55e8846233961e4d64fcecbf54dd8343e5728ade7e56e",
+      "representation": "original_4",
+      "feature_names": [],
+      "feature_dimension": 4,
+      "model_type": "QSVC",
+      "circuit_configuration": {
+        "name": "ry_rz_ring",
+        "qubits": 4,
+        "depth": 6,
+        "gates": {
+          "ry": 4,
+          "rz": 4,
+          "cz": 4
+        }
+      },
+      "hyperparameters": {
+        "map_id": "phase5_original_4_ry_rz_ring",
+        "seed": 20261212,
+        "aer_batch_size": 512,
+        "prediction_batch_rows": 512,
+        "max_kernel_bytes": 67108864
+      },
+      "metrics_validation": {
+        "rows": 10000,
+        "fraud": 57,
+        "fraud_prevalence": 0.0057,
+        "average_precision": 0.13600048551139937,
+        "roc_auc": 0.982570829164836,
+        "precision": 0.19011406844106463,
+        "recall": 0.8771929824561403,
+        "f1": 0.3125,
+        "false_positive_rate": 0.021422106004224076,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9730,
+            213
+          ],
+          [
+            7,
+            50
+          ]
+        ],
+        "fraud_detected": 50,
+        "fraud_missed": 7,
+        "false_alerts": 213,
+        "threshold": 1.000760113751375
+      },
+      "metrics_test": null,
+      "runtime": {
+        "state_encoding_seconds": 7.596054900001036,
+        "kernel_seconds": 0.004231499973684549,
+        "fit_seconds": 0.006551300000865012,
+        "validation_prediction_seconds": 0.11419130003196187,
+        "peak_memory_bytes": 248283136,
+        "rss_before_fit_bytes": 225579008
+      },
+      "memory_bytes": 248283136,
+      "reproducibility": {
+        "seed": 20261212,
+        "training_ids_sha256": "1aa6e69cee5fc0617e0745838be2c682194b3473f80e3ff55eede1246e209a69",
+        "validation_ids_sha256": "247bb69d011be0623d36f3c16be1d07a97860e86f66e84687a5d8267475ea64f"
+      },
+      "artifact_paths": {
+        "result": "results\\stage_c\\P5_C_ORIGINAL_4_RY_RZ_RING\\result.json",
+        "predictions": "results\\stage_c\\P5_C_ORIGINAL_4_RY_RZ_RING\\predictions.npz",
+        "config": "results\\stage_c\\P5_C_ORIGINAL_4_RY_RZ_RING\\config.json"
+      },
+      "failure_reason": null,
+      "interpretation": "AP 0.136000; matched RBF AP 0.247666.",
+      "website_eligible": true
+    },
+    {
+      "experiment_id": "P5_E_LOCK_6DF2F1DA07",
+      "stage": "E",
+      "timestamp_utc": "2026-12-12T09:45:57.544380+00:00",
+      "status": "blocked",
+      "dataset_id": "Sparkov chronological feature artifact",
+      "split_id": "247bb69d011be0623d36f3c16be1d07a97860e86f66e84687a5d8267475ea64f",
+      "representation": "selected2_plus_supervised_latent2",
+      "feature_names": [],
+      "feature_dimension": 4,
+      "model_type": "QSVC finalist",
+      "circuit_configuration": "ry_rz_ring",
+      "hyperparameters": {
+        "threshold": 1.2480875505317042
+      },
+      "metrics_validation": {
+        "rows": 10000,
+        "fraud": 57,
+        "fraud_prevalence": 0.0057,
+        "average_precision": 0.40579103417598,
+        "roc_auc": 0.9933233465843024,
+        "precision": 0.5079365079365079,
+        "recall": 0.5614035087719298,
+        "f1": 0.5333333333333333,
+        "false_positive_rate": 0.0031177712963894196,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9912,
+            31
+          ],
+          [
+            25,
+            32
+          ]
+        ],
+        "fraud_detected": 32,
+        "fraud_missed": 25,
+        "false_alerts": 31,
+        "threshold": 1.2480875505317042
+      },
+      "metrics_test": null,
+      "runtime": {
+        "state_encoding_seconds": 7.752693199960049,
+        "kernel_seconds": 0.0029109000170137733,
+        "fit_seconds": 0.008055299986153841,
+        "validation_prediction_seconds": 0.118047399999341,
+        "peak_memory_bytes": 243240960,
+        "rss_before_fit_bytes": 224686080
+      },
+      "memory_bytes": 243240960,
+      "reproducibility": {
+        "seed": 20261212,
+        "candidate_config_sha256": "26da2c2e1dd3c420390d93a3e42e910b57f56e2d200782015e11ec753b6fc90e"
+      },
+      "artifact_paths": {
+        "lock": "final_model_lock.json",
+        "config": "finalists\\finalist_1.json"
+      },
+      "failure_reason": "Final future evaluation blocked: no new untouched future window is available.",
+      "interpretation": "Validation-selected finalist frozen; no test result claimed.",
+      "website_eligible": true
+    },
+    {
+      "experiment_id": "P5_E_LOCK_5343FBB3ED",
+      "stage": "E",
+      "timestamp_utc": "2026-12-12T09:45:57.553625+00:00",
+      "status": "blocked",
+      "dataset_id": "Sparkov chronological feature artifact",
+      "split_id": "247bb69d011be0623d36f3c16be1d07a97860e86f66e84687a5d8267475ea64f",
+      "representation": "selected2_plus_supervised_latent2",
+      "feature_names": [],
+      "feature_dimension": 4,
+      "model_type": "QSVC finalist",
+      "circuit_configuration": "zz_full_r1",
+      "hyperparameters": {
+        "threshold": 0.9972081002299873
+      },
+      "metrics_validation": {
+        "rows": 10000,
+        "fraud": 57,
+        "fraud_prevalence": 0.0057,
+        "average_precision": 0.16410749195939262,
+        "roc_auc": 0.9847940277123464,
+        "precision": 0.24285714285714285,
+        "recall": 0.8947368421052632,
+        "f1": 0.38202247191011235,
+        "false_positive_rate": 0.015991149552448958,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9784,
+            159
+          ],
+          [
+            6,
+            51
+          ]
+        ],
+        "fraud_detected": 51,
+        "fraud_missed": 6,
+        "false_alerts": 159,
+        "threshold": 0.9972081002299873
+      },
+      "metrics_test": null,
+      "runtime": {
+        "state_encoding_seconds": 13.110436999995727,
+        "kernel_seconds": 0.003524300002027303,
+        "fit_seconds": 0.008228400023654103,
+        "validation_prediction_seconds": 0.14769870007876307,
+        "peak_memory_bytes": 232460288,
+        "rss_before_fit_bytes": 214974464
+      },
+      "memory_bytes": 232460288,
+      "reproducibility": {
+        "seed": 20261212,
+        "candidate_config_sha256": "4c5ba5456a2bb1bd544dd82d5a22a284c0caed353aa07e08add632e563ad3c9a"
+      },
+      "artifact_paths": {
+        "lock": "final_model_lock.json",
+        "config": "finalists\\finalist_2.json"
+      },
+      "failure_reason": "Final future evaluation blocked: no new untouched future window is available.",
+      "interpretation": "Validation-selected finalist frozen; no test result claimed.",
+      "website_eligible": true
+    },
+    {
+      "experiment_id": "P5_E_LOCK_99C7DCF7A2",
+      "stage": "E",
+      "timestamp_utc": "2026-12-12T09:45:57.564494+00:00",
+      "status": "blocked",
+      "dataset_id": "Sparkov chronological feature artifact",
+      "split_id": "247bb69d011be0623d36f3c16be1d07a97860e86f66e84687a5d8267475ea64f",
+      "representation": "selected2_plus_pca2_of_remaining_original_and_latent",
+      "feature_names": [
+        "avg_amount_24h",
+        "log_amount",
+        "PCA0",
+        "PCA1"
+      ],
+      "feature_dimension": 4,
+      "model_type": "QSVC finalist",
+      "circuit_configuration": "reupload_2, four qubits",
+      "hyperparameters": {
+        "threshold": 0.9880169333723838
+      },
+      "metrics_validation": {
+        "rows": 10000,
+        "fraud": 57,
+        "fraud_prevalence": 0.0057,
+        "average_precision": 0.1390306036905466,
+        "roc_auc": 0.9829166600500043,
+        "precision": 0.18181818181818182,
+        "recall": 0.8771929824561403,
+        "f1": 0.30120481927710846,
+        "false_positive_rate": 0.02262898521572966,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9718,
+            225
+          ],
+          [
+            7,
+            50
+          ]
+        ],
+        "fraud_detected": 50,
+        "fraud_missed": 7,
+        "false_alerts": 225,
+        "threshold": 0.9880169333723838
+      },
+      "metrics_test": null,
+      "runtime": {
+        "fit_seconds": 0.006254699983401224,
+        "prediction_seconds": 0.11839449999388307,
+        "kernel_seconds": 0.0040250000020023435
+      },
+      "memory_bytes": 237371392,
+      "reproducibility": {
+        "seed": 20261212,
+        "candidate_config_sha256": "e11f79dadfdb6a1729a909527410da87a2c9a0f8c22825f70cf962bce0fbce47"
+      },
+      "artifact_paths": {
+        "lock": "final_model_lock.json",
+        "config": "finalists\\finalist_3.json"
+      },
+      "failure_reason": "Final future evaluation blocked: no new untouched future window is available.",
+      "interpretation": "Validation-selected finalist frozen; no test result claimed.",
+      "website_eligible": true
+    },
+    {
+      "experiment_id": "P5_A_FEATURE_INFORMATION",
+      "stage": "A",
+      "timestamp_utc": "2026-12-12T09:49:05.675699+00:00",
+      "status": "completed",
+      "dataset_id": "Sparkov chronological features; fit partition only",
+      "split_id": "ca2d818a2ab2b4e57df56d03ae3fc82b3b1bd447f40c3dfa0022eac7449bc935",
+      "representation": "original features and Phase5-refit supervised latent8",
+      "feature_names": [
+        "log_amount",
+        "amount_deviation",
+        "avg_amount_24h",
+        "txn_count_1h"
+      ],
+      "feature_dimension": 4,
+      "model_type": "RBF permutation audit and mutual information",
+      "circuit_configuration": null,
+      "hyperparameters": {
+        "permutation_repeats": 3,
+        "audit_rows": 10000,
+        "seed": 20261212
+      },
+      "metrics_validation": null,
+      "metrics_test": null,
+      "runtime": {},
+      "memory_bytes": null,
+      "reproducibility": {
+        "core_ids_sha256": "42e1f03783dd2f7f3fce5850c206d45454a8379cba5b9202a3ed1211cb57a319",
+        "audit_ids_sha256": "35d33d982ddd3efd8cbca9c9d926f5f99ba2a04bbdb6c25023ed823e36424a1f"
+      },
+      "artifact_paths": {
+        "result": "results/feature_information_audit.json",
+        "config": "configs/feature_information_audit.json"
+      },
+      "failure_reason": null,
+      "interpretation": "avg_amount_24h and log_amount had the largest positive permutation drops; negative drops indicate possible noise/redundancy, not causality.",
+      "website_eligible": true
+    },
+    {
+      "experiment_id": "P5_C_SELECTED2_PLUS_SUPERVISED_LATENT2_REUPLOAD_2",
+      "stage": "C",
+      "timestamp_utc": "2026-12-12T09:49:05.675699+00:00",
+      "status": "completed",
+      "dataset_id": "Sparkov chronological features; fit partition only",
+      "split_id": "ca2d818a2ab2b4e57df56d03ae3fc82b3b1bd447f40c3dfa0022eac7449bc935",
+      "representation": "selected2_plus_supervised_latent2",
+      "feature_names": [
+        "avg_amount_24h",
+        "log_amount",
+        "latent_0",
+        "latent_1"
+      ],
+      "feature_dimension": 4,
+      "model_type": "QSVC (reused completed Stage B run)",
+      "circuit_configuration": {
+        "map": "RY/RZ two blocks with CX ring",
+        "qubits": 4
+      },
+      "hyperparameters": {
+        "alias_of": "P5_B_SELECTED2_PLUS_SUPERVISED_LATENT2_QSVC"
+      },
+      "metrics_validation": {
+        "rows": 10000,
+        "fraud": 57,
+        "fraud_prevalence": 0.0057,
+        "average_precision": 0.3798083407549373,
+        "roc_auc": 0.9929263468436755,
+        "precision": 0.4852941176470588,
+        "recall": 0.5789473684210527,
+        "f1": 0.528,
+        "false_positive_rate": 0.00352006436689128,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9908,
+            35
+          ],
+          [
+            24,
+            33
+          ]
+        ],
+        "fraud_detected": 33,
+        "fraud_missed": 24,
+        "false_alerts": 35,
+        "threshold": 1.1271168068762287
+      },
+      "metrics_test": null,
+      "runtime": {
+        "fit_seconds": 0.006877300009364262,
+        "prediction_seconds": 0.11639700006344356,
+        "kernel_seconds": 0.002677799988305196
+      },
+      "memory_bytes": 217174016,
+      "reproducibility": {
+        "training_ids_sha256": "1aa6e69cee5fc0617e0745838be2c682194b3473f80e3ff55eede1246e209a69",
+        "validation_ids_sha256": "247bb69d011be0623d36f3c16be1d07a97860e86f66e84687a5d8267475ea64f"
+      },
+      "artifact_paths": {
+        "result": "results/stage_b/P5_B_SELECTED2_PLUS_SUPERVISED_LATENT2_QSVC/result.json",
+        "predictions": "results/stage_b/P5_B_SELECTED2_PLUS_SUPERVISED_LATENT2_QSVC/predictions.npz"
+      },
+      "failure_reason": null,
+      "interpretation": "Exact same representation, IDs, map, and scores as Stage B; no duplicate simulator run.",
+      "website_eligible": true
+    },
+    {
+      "experiment_id": "P5_C_ORIGINAL_4_REUPLOAD_2",
+      "stage": "C",
+      "timestamp_utc": "2026-12-12T09:49:05.687414+00:00",
+      "status": "completed",
+      "dataset_id": "Sparkov chronological features; fit partition only",
+      "split_id": "ca2d818a2ab2b4e57df56d03ae3fc82b3b1bd447f40c3dfa0022eac7449bc935",
+      "representation": "original_4",
+      "feature_names": [
+        "log_amount",
+        "amount_deviation",
+        "avg_amount_24h",
+        "txn_count_1h"
+      ],
+      "feature_dimension": 4,
+      "model_type": "QSVC (reused completed Stage B run)",
+      "circuit_configuration": {
+        "map": "RY/RZ two blocks with CX ring",
+        "qubits": 4
+      },
+      "hyperparameters": {
+        "alias_of": "P5_B_ORIGINAL_4_QSVC"
+      },
+      "metrics_validation": {
+        "rows": 10000,
+        "fraud": 57,
+        "fraud_prevalence": 0.0057,
+        "average_precision": 0.13730294265167278,
+        "roc_auc": 0.9696656909295265,
+        "precision": 0.1553030303030303,
+        "recall": 0.7192982456140351,
+        "f1": 0.2554517133956386,
+        "false_positive_rate": 0.022427838680478727,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9720,
+            223
+          ],
+          [
+            16,
+            41
+          ]
+        ],
+        "fraud_detected": 41,
+        "fraud_missed": 16,
+        "false_alerts": 223,
+        "threshold": 1.0037732704238
+      },
+      "metrics_test": null,
+      "runtime": {
+        "fit_seconds": 0.01502649998292327,
+        "prediction_seconds": 0.3249442999076564,
+        "kernel_seconds": 0.0029353999998420477
+      },
+      "memory_bytes": 213696512,
+      "reproducibility": {
+        "training_ids_sha256": "1aa6e69cee5fc0617e0745838be2c682194b3473f80e3ff55eede1246e209a69",
+        "validation_ids_sha256": "247bb69d011be0623d36f3c16be1d07a97860e86f66e84687a5d8267475ea64f"
+      },
+      "artifact_paths": {
+        "result": "results/stage_b/P5_B_ORIGINAL_4_QSVC/result.json",
+        "predictions": "results/stage_b/P5_B_ORIGINAL_4_QSVC/predictions.npz"
+      },
+      "failure_reason": null,
+      "interpretation": "Exact same representation, IDs, map, and scores as Stage B; no duplicate simulator run.",
+      "website_eligible": true
+    },
+    {
+      "experiment_id": "P5_D_CLASS_WEIGHT_ARM",
+      "stage": "D",
+      "timestamp_utc": "2026-12-12T09:49:05.692449+00:00",
+      "status": "skipped",
+      "dataset_id": "Sparkov chronological features; fit partition only",
+      "split_id": "ca2d818a2ab2b4e57df56d03ae3fc82b3b1bd447f40c3dfa0022eac7449bc935",
+      "representation": "balanced 250/250 classifier subset",
+      "feature_names": [],
+      "feature_dimension": 4,
+      "model_type": "class-weight comparison",
+      "circuit_configuration": null,
+      "hyperparameters": {
+        "planned": "balanced weights versus unweighted fit"
+      },
+      "metrics_validation": null,
+      "metrics_test": null,
+      "runtime": {},
+      "memory_bytes": null,
+      "reproducibility": {},
+      "artifact_paths": {},
+      "failure_reason": "Skipped as mathematically redundant on the 250/250 classifier sample: balanced class weights are equal. Controlled undersampling is already the Phase 5 sampling design; no synthetic oversampling used.",
+      "interpretation": "Natural-prevalence audit/validation retained for operating metrics.",
+      "website_eligible": true
+    },
+    {
+      "experiment_id": "P5_F_NEW_FUTURE_EVALUATION",
+      "stage": "F",
+      "timestamp_utc": "2026-12-12T09:49:05.700714+00:00",
+      "status": "blocked",
+      "dataset_id": "Sparkov chronological features; fit partition only",
+      "split_id": "ca2d818a2ab2b4e57df56d03ae3fc82b3b1bd447f40c3dfa0022eac7449bc935",
+      "representation": "up to three validation-frozen finalists",
+      "feature_names": [],
+      "feature_dimension": null,
+      "model_type": "future evaluation",
+      "circuit_configuration": null,
+      "hyperparameters": {},
+      "metrics_validation": null,
+      "metrics_test": null,
+      "runtime": {},
+      "memory_bytes": null,
+      "reproducibility": {},
+      "artifact_paths": {},
+      "failure_reason": "No new chronological future window is available. The existing supplied test period was already used by Phase 4.1 and is not a valid untouched Phase 5 confirmatory window.",
+      "interpretation": "No Phase 5 test metrics are reported; obtain later transactions for confirmatory evaluation.",
+      "website_eligible": true
+    }
+  ]
+}

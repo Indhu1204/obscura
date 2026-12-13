@@ -1,0 +1,27 @@
+﻿project:
+  name: obscura-phase4
+  seed: 20261212
+  feature_names: [log_amount, amount_deviation, avg_amount_24h, txn_count_1h]
+  source_phase2_5: ../artifacts/chronological_features.npz
+  preprocessing: ../artifacts/feature_preprocessor.joblib
+  historical_baseline_scores: ../phase3/artifacts/phase3_final/predictions.npz
+  split_reference: ../phase3/artifacts/phase3_final/results.json
+  original_feature_map: {type: ZZFeatureMap, qubits: 4, reps: 1, entanglement: full}
+  original_rbf: {kernel: rbf, C: 1.0, gamma: scale, class_weight: balanced}
+  original_qsvc: {C: 1.0, class_weight: balanced, kernel: exact_aer_statevector_fidelity}
+evaluation:
+  validation_window_rows: 10000
+  test_window_rows: 100000
+  minimum_validation_precision: 0.85
+  precision_targets: [0.80, 0.85, 0.90]
+  threshold_fallback: max_validation_f1
+training:
+  classifier_rows: 200
+  nested_rows: [200, 500, 1000, 2000]
+quantum:
+  simulator: AerSimulator_statevector
+  aer_batch_size: 512
+  score_batch_rows: 512
+  cache_dir: results/cache
+  per_experiment_budget_seconds: 1800
+  total_budget_seconds: 14400

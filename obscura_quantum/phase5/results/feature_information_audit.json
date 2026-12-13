@@ -1,0 +1,198 @@
+{
+  "scope": "development-only core train for MI/correlation and subsequent development audit block for permutation; outer validation excluded",
+  "original_feature_importance": [
+    {
+      "feature": "log_amount",
+      "baseline_audit_ap": 0.21524851257775235,
+      "permutation_ap_drop": 0.040523556150806606,
+      "permutation_std": 0.005989068937860539
+    },
+    {
+      "feature": "amount_deviation",
+      "baseline_audit_ap": 0.21524851257775235,
+      "permutation_ap_drop": -0.04392807152997657,
+      "permutation_std": 0.010283289276427658
+    },
+    {
+      "feature": "avg_amount_24h",
+      "baseline_audit_ap": 0.21524851257775235,
+      "permutation_ap_drop": 0.08449354532393531,
+      "permutation_std": 0.015088614403276012
+    },
+    {
+      "feature": "txn_count_1h",
+      "baseline_audit_ap": 0.21524851257775235,
+      "permutation_ap_drop": 0.021022681559675443,
+      "permutation_std": 0.004693738787625527
+    }
+  ],
+  "latent_dimension_importance": [
+    {
+      "feature": "latent_0",
+      "baseline_audit_ap": 0.11967766083080861,
+      "permutation_ap_drop": 0.014373322802964906,
+      "permutation_std": 0.0004528429056715524
+    },
+    {
+      "feature": "latent_1",
+      "baseline_audit_ap": 0.11967766083080861,
+      "permutation_ap_drop": 0.004967146240431125,
+      "permutation_std": 0.0007290242694249204
+    },
+    {
+      "feature": "latent_2",
+      "baseline_audit_ap": 0.11967766083080861,
+      "permutation_ap_drop": 0.02871080713998181,
+      "permutation_std": 0.0004212273862895904
+    },
+    {
+      "feature": "latent_3",
+      "baseline_audit_ap": 0.11967766083080861,
+      "permutation_ap_drop": -0.047405067150361184,
+      "permutation_std": 0.006942921618873783
+    },
+    {
+      "feature": "latent_4",
+      "baseline_audit_ap": 0.11967766083080861,
+      "permutation_ap_drop": 0.026275762195410324,
+      "permutation_std": 0.0006009490300343336
+    },
+    {
+      "feature": "latent_5",
+      "baseline_audit_ap": 0.11967766083080861,
+      "permutation_ap_drop": -0.007931706241005023,
+      "permutation_std": 0.0009264861803665044
+    },
+    {
+      "feature": "latent_6",
+      "baseline_audit_ap": 0.11967766083080861,
+      "permutation_ap_drop": -0.03579485536488842,
+      "permutation_std": 0.003915922572362914
+    },
+    {
+      "feature": "latent_7",
+      "baseline_audit_ap": 0.11967766083080861,
+      "permutation_ap_drop": 0.002503867620871699,
+      "permutation_std": 0.006468961005119035
+    }
+  ],
+  "mutual_information_core_only": {
+    "original": {
+      "log_amount": 0.01693603645618824,
+      "amount_deviation": 0.010498357755010068,
+      "avg_amount_24h": 0.016382285185797762,
+      "txn_count_1h": 0.001694707172239407
+    },
+    "latent": {
+      "latent_0": 0.022326120650217107,
+      "latent_1": 0.021962071044616782,
+      "latent_2": 0.020544932267412608,
+      "latent_3": 0.022608696784082172,
+      "latent_4": 0.021456704242875935,
+      "latent_5": 0.02172101896464329,
+      "latent_6": 0.022551664332024268,
+      "latent_7": 0.020608360602565323
+    }
+  },
+  "high_correlation_pairs_abs_ge_0_90": [
+    {
+      "feature_a": "latent_0",
+      "feature_b": "latent_1",
+      "correlation": -0.979750329537602
+    },
+    {
+      "feature_a": "latent_0",
+      "feature_b": "latent_3",
+      "correlation": -0.9863462691675395
+    },
+    {
+      "feature_a": "latent_0",
+      "feature_b": "latent_4",
+      "correlation": 0.970239434301516
+    },
+    {
+      "feature_a": "latent_0",
+      "feature_b": "latent_5",
+      "correlation": -0.9698233744146963
+    },
+    {
+      "feature_a": "latent_0",
+      "feature_b": "latent_6",
+      "correlation": -0.9821228666588938
+    },
+    {
+      "feature_a": "latent_0",
+      "feature_b": "latent_7",
+      "correlation": 0.9022791357177032
+    },
+    {
+      "feature_a": "latent_1",
+      "feature_b": "latent_3",
+      "correlation": 0.9677376288808839
+    },
+    {
+      "feature_a": "latent_1",
+      "feature_b": "latent_4",
+      "correlation": -0.9307200596479981
+    },
+    {
+      "feature_a": "latent_1",
+      "feature_b": "latent_5",
+      "correlation": 0.989849942319537
+    },
+    {
+      "feature_a": "latent_1",
+      "feature_b": "latent_6",
+      "correlation": 0.9508293199076249
+    },
+    {
+      "feature_a": "latent_3",
+      "feature_b": "latent_4",
+      "correlation": -0.9736098147936141
+    },
+    {
+      "feature_a": "latent_3",
+      "feature_b": "latent_5",
+      "correlation": 0.9646099014696768
+    },
+    {
+      "feature_a": "latent_3",
+      "feature_b": "latent_6",
+      "correlation": 0.995044660153619
+    },
+    {
+      "feature_a": "latent_3",
+      "feature_b": "latent_7",
+      "correlation": -0.9165465623460752
+    },
+    {
+      "feature_a": "latent_4",
+      "feature_b": "latent_5",
+      "correlation": -0.9109822880705093
+    },
+    {
+      "feature_a": "latent_4",
+      "feature_b": "latent_6",
+      "correlation": -0.968200693154541
+    },
+    {
+      "feature_a": "latent_4",
+      "feature_b": "latent_7",
+      "correlation": 0.9090824657374429
+    },
+    {
+      "feature_a": "latent_5",
+      "feature_b": "latent_6",
+      "correlation": 0.9533908075228553
+    },
+    {
+      "feature_a": "latent_6",
+      "feature_b": "latent_7",
+      "correlation": -0.9443600811731422
+    }
+  ],
+  "limitations": [
+    "Permutation importance is model- and sample-dependent, not causal. The latent feature model was trained on 500 classifier rows drawn from core train.",
+    "Phase 4.1 saved encoder cannot be evaluated out of sample here: its balanced training IDs span the prior full fit period and overlap this Phase 5 split. A Phase 5 encoder with same architecture was retrained using core-train-only data."
+  ]
+}

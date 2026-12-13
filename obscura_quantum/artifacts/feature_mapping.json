@@ -1,0 +1,46 @@
+{
+  "feature_names_order": [
+    "log_amount",
+    "amount_deviation",
+    "avg_amount_24h",
+    "txn_count_1h"
+  ],
+  "fit_partition": "chronological training window only",
+  "imputer": "SimpleImputer(strategy=median, keep_empty_features=True)",
+  "clip_quantiles": [
+    0.01,
+    0.99
+  ],
+  "clip_lower": [
+    0.8153648132841945,
+    -0.9386056786709868,
+    0.0,
+    0.0
+  ],
+  "clip_upper": [
+    6.30309285356858,
+    4.594328197220457,
+    385.59406666666655,
+    2.0
+  ],
+  "angle_range": [
+    0.0,
+    3.141592653589793
+  ],
+  "pca": false,
+  "training_rows_used_to_fit": 1037340,
+  "training_fraud_rows": 5968,
+  "mapped_training_min": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "mapped_training_max": [
+    3.141592653589793,
+    3.141592653589793,
+    3.141592653589793,
+    3.141592653589793
+  ],
+  "mapped_training_nan_count": 0
+}

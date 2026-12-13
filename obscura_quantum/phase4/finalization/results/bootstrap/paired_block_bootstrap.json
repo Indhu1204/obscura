@@ -1,0 +1,34 @@
+{
+  "method": "paired chronological moving-block bootstrap over contiguous 3-calendar-day blocks",
+  "block_length_days": 3,
+  "rationale": "Preserves short-range temporal dependence across adjacent calendar days; blocks are sampled in circular chronological order and concatenated to original test-day count.",
+  "replicates_requested": 2000,
+  "replicates_used": 2000,
+  "replicates_skipped_no_class_variation": 0,
+  "seed": 20261213,
+  "test_rows": 100000,
+  "test_fraud": 402,
+  "test_id_sha256": "022db186d8bb9cab7a31712d86e764ea506af8cd53b62a2dcdc613d91f0c1186",
+  "comparisons": {
+    "optimized_qsvc_minus_original_rbf": {
+      "mean_ap_difference": -0.0746628402435912,
+      "percentile_95_ci": [
+        -0.11225207482303123,
+        -0.034954420781663505
+      ],
+      "fraction_qsvc_better": 0.0005,
+      "fraction_tied": 0.0,
+      "fraction_qsvc_worse": 0.9995
+    },
+    "optimized_qsvc_minus_matched_rbf": {
+      "mean_ap_difference": 0.08443707287744112,
+      "percentile_95_ci": [
+        0.0340559372514955,
+        0.13607998724928938
+      ],
+      "fraction_qsvc_better": 1.0,
+      "fraction_tied": 0.0,
+      "fraction_qsvc_worse": 0.0
+    }
+  }
+}

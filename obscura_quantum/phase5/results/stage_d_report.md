@@ -1,0 +1,3 @@
+﻿# Stage D report — imbalance and operating points
+
+Classifier fitting used deterministic controlled undersampling to 250 fraud and 250 genuine transactions. The 20k representation sample retained natural prevalence, as did development audit and validation. No synthetic oversampling was used. Validation thresholds target precision >=.85 when estimable, otherwise the recorded maximum-F1 fallback. Class weighting is balanced, but a separate unweighted comparison on the balanced subset is skipped because balanced class weights are equal; the registry records this reason. All per-run confusion matrices, false alerts/misses, and recall at 0.80/0.85/0.90 precision are available in result JSON.

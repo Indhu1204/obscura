@@ -1,0 +1,201 @@
+{
+  "experiment_id": "B_HYBRID_D4_N200_QSVC",
+  "stage": "B",
+  "status": "completed",
+  "evaluation_split": "validation_only",
+  "representation": "Hybrid encoder d=4",
+  "representation_kind": "hybrid",
+  "latent_dim": 4,
+  "training_rows": 200,
+  "training_fraud": 100,
+  "training_id_sha256": "2e4a4ba69abce0be2b228abbbecb99f3e69db155dcdaab6cba50479a0590b7e9",
+  "validation_rows": 10000,
+  "validation_fraud": 132,
+  "validation_id_sha256": "8279866edf1a1647e171f88fdb33211ee8bedf991f8f723b8362a2f22ffec513",
+  "transformed_feature_count": 4,
+  "validation_metrics": {
+    "rows": 10000,
+    "fraud": 132,
+    "fraud_prevalence": 0.0132,
+    "average_precision": 0.1266692673431033,
+    "roc_auc": 0.9382016865042807,
+    "precision": 0.18200408997955012,
+    "recall": 0.6742424242424242,
+    "f1": 0.286634460547504,
+    "false_positive_rate": 0.040535062829347386,
+    "confusion_matrix_tn_fp_fn_tp": [
+      [
+        9468,
+        400
+      ],
+      [
+        43,
+        89
+      ]
+    ],
+    "fraud_detected": 89,
+    "fraud_missed": 43,
+    "false_alerts": 400,
+    "threshold": 0.9661532098333836
+  },
+  "validation_recall_at_precision_targets": {
+    "0.8": {
+      "selection": {
+        "threshold": null,
+        "validation_recall": null,
+        "validation_precision": null,
+        "estimable_on_validation": false
+      },
+      "validation_metrics": null
+    },
+    "0.85": {
+      "selection": {
+        "threshold": null,
+        "validation_recall": null,
+        "validation_precision": null,
+        "estimable_on_validation": false
+      },
+      "validation_metrics": null
+    },
+    "0.9": {
+      "selection": {
+        "threshold": null,
+        "validation_recall": null,
+        "validation_precision": null,
+        "estimable_on_validation": false
+      },
+      "validation_metrics": null
+    }
+  },
+  "threshold_selection": {
+    "threshold": 0.9661532098333836,
+    "rule": "fallback: maximum validation F1; precision target unavailable",
+    "validation_precision": 0.18200408997955012,
+    "validation_recall": 0.6742424242424242
+  },
+  "test_metrics": null,
+  "test_evaluation_status": "not_evaluated",
+  "timing": {
+    "state_encoding_seconds": 11.856822000001557,
+    "kernel_seconds": 0.0004852999991271645,
+    "fit_seconds": 0.0020292000262998044,
+    "validation_prediction_seconds": 0.05076610003015958,
+    "peak_memory_bytes": 827191296,
+    "rss_before_fit_bytes": 546660352
+  },
+  "kernel_diagnostics": {
+    "shape": [
+      200,
+      200
+    ],
+    "finite": true,
+    "symmetric": true,
+    "symmetry_max_abs": 6.661338147750939e-16,
+    "diagonal_max_abs_from_one": 1.7763568394002505e-15,
+    "min_eigenvalue": -1.032234555191119e-15,
+    "negative_eigenvalues_below_tolerance": 0,
+    "positive_semidefinite_within_tolerance": true,
+    "tolerance": 1e-08,
+    "matrix_bytes": 320000,
+    "repair_applied": false
+  },
+  "cache": {
+    "training_states_key": "04454b603212ab7a962a86882be41160aa0237fdb69b5994682d04868a8698ac",
+    "validation_states_key": "51bf23ccd746e3faae058c6343bad7c1c21e9e1e1fe7fe202f23b39a28e4a684",
+    "kernel_key": "658198492b18916aa462fb6d57c180b720f3913c1c45e4842ce9d2b15f5365f3",
+    "training_states_hit": false,
+    "validation_states_hit": false,
+    "kernel_hit": false
+  },
+  "config": {
+    "stage": "B",
+    "seed": 20261212,
+    "training_size_source": "stage_a_validation_selection",
+    "representations": [
+      {
+        "name": "original",
+        "kind": "original",
+        "latent_dim": null
+      },
+      {
+        "name": "pca4",
+        "kind": "pca",
+        "latent_dim": 4
+      },
+      {
+        "name": "pca8",
+        "kind": "pca",
+        "latent_dim": 8,
+        "status": "skipped_if_input_dim_below_8"
+      },
+      {
+        "name": "supervised_d4",
+        "kind": "supervised",
+        "latent_dim": 4
+      },
+      {
+        "name": "supervised_d8",
+        "kind": "supervised",
+        "latent_dim": 8
+      },
+      {
+        "name": "hybrid_d4",
+        "kind": "hybrid",
+        "latent_dim": 4
+      },
+      {
+        "name": "hybrid_d8",
+        "kind": "hybrid",
+        "latent_dim": 8
+      }
+    ],
+    "hidden_dim": 16,
+    "internal_validation_fraction": 0.2,
+    "max_epochs": 80,
+    "batch_size": 64,
+    "learning_rate": 0.005,
+    "l2": 0.0001,
+    "patience": 8,
+    "hybrid_reconstruction_weight": 0.5,
+    "quantum_projection": "contiguous_group_mean",
+    "rbf_c": 1.0,
+    "qsvc_c": 1.0,
+    "minimum_validation_precision": 0.85,
+    "representation": "Hybrid encoder d=4",
+    "representation_kind": "hybrid",
+    "latent_dim": 4,
+    "training_rows": 200,
+    "training_id_sha256": "2e4a4ba69abce0be2b228abbbecb99f3e69db155dcdaab6cba50479a0590b7e9",
+    "validation_id_sha256": "8279866edf1a1647e171f88fdb33211ee8bedf991f8f723b8362a2f22ffec513",
+    "mapped_dim": 4,
+    "map": {
+      "family": "ZZFeatureMap",
+      "qubits": 4,
+      "reps": 1,
+      "entanglement": "full pairwise ZZ",
+      "features": "one angle per qubit; ZZ pair interactions"
+    },
+    "group_pool": null
+  },
+  "limitations": [
+    "Validation only; no Phase 4 test arrays or labels loaded."
+  ],
+  "summary_row": {
+    "experiment_id": "B_HYBRID_D4_N200_QSVC",
+    "representation": "Hybrid encoder d=4",
+    "kind": "hybrid",
+    "latent_dim": 4,
+    "model": "qsvc",
+    "training_rows": 200,
+    "validation_ap": 0.1266692673431033,
+    "precision": 0.18200408997955012,
+    "recall": 0.6742424242424242,
+    "f1": 0.286634460547504,
+    "roc_auc": 0.9382016865042807,
+    "training_seconds": 0.0020292000262998044,
+    "prediction_seconds": 0.05076610003015958,
+    "kernel_seconds": 0.0004852999991271645,
+    "peak_memory_bytes": 827191296,
+    "threshold": 0.9661532098333836
+  }
+}

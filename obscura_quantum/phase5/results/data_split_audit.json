@@ -1,0 +1,77 @@
+{
+  "phase5_protocol": "fit partition only; no prior validation/test rows loaded",
+  "source_fit_rows": 1037340,
+  "source_fit_fraud": 5968,
+  "core_train_rows": 829872,
+  "core_train_fraud": 4797,
+  "development_audit_rows": 103734,
+  "development_audit_fraud": 478,
+  "validation_block_rows": 103734,
+  "validation_block_fraud": 693,
+  "outer_validation_rows": 10000,
+  "outer_validation_fraud": 57,
+  "time_ranges": {
+    "core_train": [
+      "2019-01-01 00:00:18",
+      "2019-12-10 17:40:09"
+    ],
+    "development_audit": [
+      "2019-12-10 17:40:35",
+      "2020-01-06 02:51:53"
+    ],
+    "validation_block": [
+      "2020-01-06 02:52:10",
+      "2020-03-06 07:15:17"
+    ],
+    "outer_validation": [
+      "2020-03-01 22:25:13",
+      "2020-03-06 07:15:17"
+    ]
+  },
+  "feature_names": [
+    "log_amount",
+    "amount_deviation",
+    "avg_amount_24h",
+    "txn_count_1h"
+  ],
+  "preprocessor": {
+    "feature_names_order": [
+      "log_amount",
+      "amount_deviation",
+      "avg_amount_24h",
+      "txn_count_1h"
+    ],
+    "fit_partition": "chronological training window only",
+    "imputer": "SimpleImputer(strategy=median, keep_empty_features=True)",
+    "clip_quantiles": [
+      0.01,
+      0.99
+    ],
+    "clip_lower": [
+      0.8153648132841945,
+      -0.9652026589211757,
+      0.0,
+      0.0
+    ],
+    "clip_upper": [
+      6.299799804112432,
+      4.6889214422025995,
+      387.96223333333586,
+      2.0
+    ],
+    "angle_range": [
+      0.0,
+      3.141592653589793
+    ],
+    "pca": false
+  },
+  "classifier_train_rows": 500,
+  "classifier_train_fraud": 250,
+  "training_ids_sha256": "1aa6e69cee5fc0617e0745838be2c682194b3473f80e3ff55eede1246e209a69",
+  "core_ids_sha256": "42e1f03783dd2f7f3fce5850c206d45454a8379cba5b9202a3ed1211cb57a319",
+  "audit_ids_sha256": "35d33d982ddd3efd8cbca9c9d926f5f99ba2a04bbdb6c25023ed823e36424a1f",
+  "validation_ids_sha256": "247bb69d011be0623d36f3c16be1d07a97860e86f66e84687a5d8267475ea64f",
+  "representation_learning_rows": 20000,
+  "representation_learning_fraud": 125,
+  "test_gate": "blocked: no new chronological future data beyond existing Phase 4.1 test period"
+}

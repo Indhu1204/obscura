@@ -1,0 +1,68 @@
+{
+  "status": "selected",
+  "selection_split": "validation",
+  "selection_rule": "verified continuous-score AP >= 0.34275, exceeds exact matched RBF AP, and validation-selected threshold recall >= 0.20; one candidate only; all IDs, labels, transformations and hashes independently checked",
+  "selected_candidate_id": "F41_COMBINED_SUP_D8_REUPLOAD2",
+  "candidate_count": 1,
+  "combined_validation": {
+    "qsvc": {
+      "rows": 10000,
+      "fraud": 132,
+      "fraud_prevalence": 0.0132,
+      "average_precision": 0.4319395116548564,
+      "roc_auc": 0.9566013806488066,
+      "precision": 0.875,
+      "recall": 0.26515151515151514,
+      "f1": 0.4069767441860465,
+      "false_positive_rate": 0.0005066882853668423,
+      "confusion_matrix_tn_fp_fn_tp": [
+        [
+          9863,
+          5
+        ],
+        [
+          97,
+          35
+        ]
+      ],
+      "fraud_detected": 35,
+      "fraud_missed": 97,
+      "false_alerts": 5,
+      "threshold": 1.7842961929981787
+    },
+    "matched_rbf": {
+      "rows": 10000,
+      "fraud": 132,
+      "fraud_prevalence": 0.0132,
+      "average_precision": 0.36677556658899046,
+      "roc_auc": 0.9612437201360996,
+      "precision": 1.0,
+      "recall": 0.007575757575757576,
+      "f1": 0.015037593984962405,
+      "false_positive_rate": 0.0,
+      "confusion_matrix_tn_fp_fn_tp": [
+        [
+          9868,
+          0
+        ],
+        [
+          131,
+          1
+        ]
+      ],
+      "fraud_detected": 1,
+      "fraud_missed": 131,
+      "false_alerts": 0,
+      "threshold": 2.0706687298567545
+    }
+  },
+  "encoder_transform_reproduction_max_abs_error": {
+    "training": 4.440892098500626e-16,
+    "validation": 8.881784197001252e-16
+  },
+  "training_ids_sha256": "2e4a4ba69abce0be2b228abbbecb99f3e69db155dcdaab6cba50479a0590b7e9",
+  "validation_ids_sha256": "8279866edf1a1647e171f88fdb33211ee8bedf991f8f723b8362a2f22ffec513",
+  "limitations": [
+    "One predeclared combined candidate; single seed; simulator-only study. No test information used."
+  ]
+}

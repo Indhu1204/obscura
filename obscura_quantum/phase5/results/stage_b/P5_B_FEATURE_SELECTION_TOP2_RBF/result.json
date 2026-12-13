@@ -1,0 +1,84 @@
+{
+  "experiment_id": "P5_B_FEATURE_SELECTION_TOP2_RBF",
+  "status": "completed",
+  "split": "phase5_validation_only",
+  "representation": "feature_selection_top2",
+  "feature_dimension": 2,
+  "feature_names": [
+    "avg_amount_24h",
+    "log_amount"
+  ],
+  "training_ids_sha256": "1aa6e69cee5fc0617e0745838be2c682194b3473f80e3ff55eede1246e209a69",
+  "validation_ids_sha256": "247bb69d011be0623d36f3c16be1d07a97860e86f66e84687a5d8267475ea64f",
+  "validation_metrics": {
+    "rows": 10000,
+    "fraud": 57,
+    "fraud_prevalence": 0.0057,
+    "average_precision": 0.17225676080883326,
+    "roc_auc": 0.9840273771021136,
+    "precision": 0.20444444444444446,
+    "recall": 0.8070175438596491,
+    "f1": 0.3262411347517731,
+    "false_positive_rate": 0.01800261490495826,
+    "confusion_matrix_tn_fp_fn_tp": [
+      [
+        9764,
+        179
+      ],
+      [
+        11,
+        46
+      ]
+    ],
+    "fraud_detected": 46,
+    "fraud_missed": 11,
+    "false_alerts": 179,
+    "threshold": 1.061935189101913
+  },
+  "recall_at_precision": {
+    "0.8": {
+      "threshold": null,
+      "validation_recall": null,
+      "validation_precision": null,
+      "estimable_on_validation": false
+    },
+    "0.85": {
+      "threshold": null,
+      "validation_recall": null,
+      "validation_precision": null,
+      "estimable_on_validation": false
+    },
+    "0.9": {
+      "threshold": null,
+      "validation_recall": null,
+      "validation_precision": null,
+      "estimable_on_validation": false
+    }
+  },
+  "threshold_selection": {
+    "threshold": 1.061935189101913,
+    "rule": "fallback: maximum validation F1; precision target unavailable",
+    "validation_precision": 0.20444444444444446,
+    "validation_recall": 0.8070175438596491
+  },
+  "matched_pair_id": "P5_B_FEATURE_SELECTION_TOP2_QSVC",
+  "kernel_diagnostics": null,
+  "runtime": {
+    "fit_seconds": 0.002142999990610406,
+    "prediction_seconds": 0.07068609999259934,
+    "kernel_seconds": null
+  },
+  "memory_bytes": 213340160,
+  "test_metrics": null,
+  "test_evaluation_status": "not_evaluated",
+  "configuration": {
+    "C": 1,
+    "class_weight": "balanced",
+    "gamma": "scale",
+    "feature_map": null,
+    "angle_mapping": "[0,pi] train-fitted scaler if required"
+  },
+  "limitations": [
+    "Only core-train data and Phase 5 outer validation; no old validation/test partition accessed."
+  ]
+}

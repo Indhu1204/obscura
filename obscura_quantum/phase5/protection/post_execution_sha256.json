@@ -1,0 +1,3035 @@
+{
+  "manifest_version": "1.0",
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "02b9a3d190f5a5f8bfc143b1fd3129f0c5acd447ccebaa2a879237499e6b873b",
+      "size_bytes": 240,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "README.md",
+      "sha256": "c9d6cd38a40606f8b36d6e9fd52b623049cb5e08d5be6d8cd475761485e5cfbc",
+      "size_bytes": 1379,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/.gitignore",
+      "sha256": "6c93f23fd1495b97731017a7734cefd10e7fee07109c8f2cbb4527e58d6c5fae",
+      "size_bytes": 120,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/README.md",
+      "sha256": "b6be6f148488fa0a379bcfe0da27d7d2370d974590c1f48019ed5f64e9793b60",
+      "size_bytes": 4700,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/artifacts/README.md",
+      "sha256": "3f000ce9ea8573b8e2d685b9afe99bba2620d0a7cc900a8a3198a92ac3a06c47",
+      "size_bytes": 345,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/artifacts/aer_feature_states.npz",
+      "sha256": "713c13ab76da5bf3f489b11bfc43255325a739e179aa772aad24a475732e575e",
+      "size_bytes": 4498067,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/artifacts/aer_kernel_benchmarks.json",
+      "sha256": "c44a0990b70f7cb6b52f15be559293f615bc98f7db7473d5f4dc8af48f8ae452",
+      "size_bytes": 4782,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/artifacts/aer_kernel_benchmarks.npz",
+      "sha256": "d3ef164bfd6c975790a33bd20d29b73bca86001370a516c137c80cd963087b01",
+      "size_bytes": 441041,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/artifacts/aer_kernel_runtime.png",
+      "sha256": "8b43e9bb7fdb499ecf4a409c19845f3904d6aa289ff16939144426e0a49a4150",
+      "size_bytes": 77490,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/artifacts/chronological_features.npz",
+      "sha256": "cc7c09eedfd7c597f0e11d21a653ec31c4f625091ccc823fe51d83ed63ad02d9",
+      "size_bytes": 91975788,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/artifacts/classical_rbf_svm.joblib",
+      "sha256": "b85e68f1e76fa52185f71c31a415b3e3aeea525b3d735a8d6de61846264bb1c6",
+      "size_bytes": 4379,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/artifacts/dataset_manifest.json",
+      "sha256": "6ef82732304d628805dfed99b328ccdc986dd029ccd621f550763af938be5c86",
+      "size_bytes": 1279,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/artifacts/experiment_results.json",
+      "sha256": "5fbc65dbfebd335bea35d6957560efa5c3eb98b92c573416fb47e1eeefda61d4",
+      "size_bytes": 10070,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/artifacts/experiment_samples.npz",
+      "sha256": "12c24f4a3f6e93d9b4affdb564161c3f128b96c7695f100e9e644efa8357a1e7",
+      "size_bytes": 1028844,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/artifacts/feature_mapping.json",
+      "sha256": "fc94df82e4c70e7467eda40de43ebb329f301f28e210986f320c7d15a3d8d8c4",
+      "size_bytes": 893,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/artifacts/feature_preprocessor.joblib",
+      "sha256": "aac48ffe00aaee644507e987a2c2966e99c6bebcd5dce3338bc357e1c66fe2a8",
+      "size_bytes": 1459,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/artifacts/inference_benchmark.npz",
+      "sha256": "49e41e84c8394742db81819d83cb09b92ff4deb20be8dfff6edc50c373529c6b",
+      "size_bytes": 1318440,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/artifacts/kernel_benchmarks.json",
+      "sha256": "0b6331ebe91e7df5326e872594f0b1a2038edb2b075ff143a4260ce519b4256a",
+      "size_bytes": 1758,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/artifacts/kernel_benchmarks.npz",
+      "sha256": "472d726f983ca4fe8350b8373d20bb6074c9b6d4e5b59357c2b8ca9730e3afa9",
+      "size_bytes": 6942,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/artifacts/model_scores.npz",
+      "sha256": "fdb0b00b631e575cfae3dcddc06b6fe4990633066ebdcff1dff1836cadf3d60f",
+      "size_bytes": 301915,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/artifacts/phase2_5_confusion_matrices_100k.png",
+      "sha256": "b44adf0b51d705dbc5cd71dc64ace9dd487070a471acaf2a43216692cdd6c721",
+      "size_bytes": 90066,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/artifacts/phase2_5_kernel_heatmap_1000.png",
+      "sha256": "f961fe46ab40d8cdc18accda2daaf3bc65098199fd9adb8e592c381d87a24b46",
+      "size_bytes": 2036219,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/artifacts/phase2_5_pr_roc_100k.png",
+      "sha256": "270aac42604359664f887cea89121ed8502ee9cea468fb496d5261283d60cc7c",
+      "size_bytes": 240660,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/artifacts/phase2_5_training_size.png",
+      "sha256": "5c869525482e882c03f2d2c6372c14c85deff834b5699aad4cf58984941691c7",
+      "size_bytes": 119294,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/artifacts/phase2_5_validation_pr.png",
+      "sha256": "d64e5691ddd30fb12b0546804ed0f8e4001b1fd7b34b13d59105f9c4a4e42937",
+      "size_bytes": 67964,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/artifacts/qsvc_aer.joblib",
+      "sha256": "9597f0f16b937f0624857f4ebc17fdcc15b2178f2bc11bfa5e8883008568c45a",
+      "size_bytes": 7752503,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/artifacts/quantum_diagnostics.json",
+      "sha256": "7ef59574f4005c88dbc644bc3b0fb24eba8d372f815f98ea39052b3d40cfa910",
+      "size_bytes": 1514,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/artifacts/sampling_manifest.json",
+      "sha256": "a07c0ea02a1c879aae5417750c4d1a29f3042e43f0d3bd5525851644fb181083",
+      "size_bytes": 1541,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/artifacts/test_precision_recall.png",
+      "sha256": "e40dcbe3cdba5c3a2d1a7c7c2125b0b1bdb628b3a35d79467c1b92810e53b973",
+      "size_bytes": 95259,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/artifacts/test_window_benchmarks.json",
+      "sha256": "6af75887c2c4132691274d7f5a2383c43fd5ed4efd368908e45394935b15a896",
+      "size_bytes": 8943,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/artifacts/training_kernel.npy",
+      "sha256": "4dc8efeaea33c5ade29641f19ab0757966684eaca2d6c2a9fc072bdd6df8953e",
+      "size_bytes": 320128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/artifacts/training_kernel_1000.npy",
+      "sha256": "34c188359e47658d9fd92259591efe9a578a46af4577ab30b1a0bb7c1b18c512",
+      "size_bytes": 8000128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/artifacts/training_kernel_eigenvalues.png",
+      "sha256": "35180451af6e2fd7fceb6d114e4d0a7886ac6e9c9c34f9f36113ad82a3832a53",
+      "size_bytes": 51283,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/artifacts/training_kernel_heatmap.png",
+      "sha256": "15d320507ef41969cda30322687469ccf15c3b5aa3b68f75e90f61f5e71fa784",
+      "size_bytes": 262453,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/artifacts/training_size_predictions.npz",
+      "sha256": "39236c811351272fae3888100b7dfa8cd8576429d58f7b53a5e696e606e51653",
+      "size_bytes": 56495246,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/artifacts/training_size_sweep.json",
+      "sha256": "0468ffd71d47784b74de226bdae6093aaaf6546fd126e39ae0cb0369bbd8c568",
+      "size_bytes": 80176,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/artifacts/zz_feature_map.qpy",
+      "sha256": "d06852763b6eaa625c66510b5aec54448db45cf6890b55192baecabb8b169c9a",
+      "size_bytes": 3980,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/artifacts/zz_feature_map_decomposed.png",
+      "sha256": "cb5765e0ad8c7f252f8572543159ca09b8856bc960397ced4ef414ae1dbb4852",
+      "size_bytes": 85109,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/artifacts/zz_feature_map_source.png",
+      "sha256": "7c55df4b3dd9ae9e7849515e85e4d24d9abb4b342ec9df7a7fcc44756bef604a",
+      "size_bytes": 78236,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/artifacts/zz_feature_map_transpiled.png",
+      "sha256": "3c78b5a677a33c4ee8b7ea069dc468bbb340c5dad31da8cc88f96fa22eb6498c",
+      "size_bytes": 77051,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/artifacts/zz_feature_map_transpiled.qpy",
+      "sha256": "e63a8ceb7d0b610936624358b628302640846c50277fb43719f30cd3dd314efb",
+      "size_bytes": 3980,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/artifacts/zz_overlap_example.png",
+      "sha256": "e89a24c0e5f72fcbb91fc5a2b006f49b62039f9a836b35c9f0a78b50670c0ba9",
+      "size_bytes": 157250,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/artifacts/zz_overlap_example.qpy",
+      "sha256": "db02ff348df66c9784f7fa90dd1af9cade5605739a562a3acf38fe41d46f53a6",
+      "size_bytes": 4384,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/config/experiment.yaml",
+      "sha256": "20bd77520fcf99b2fde0bbca23325d0a77cded5a198720a4b472c083e1702c76",
+      "size_bytes": 1780,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/README.md",
+      "sha256": "0250211fc05722c4f6309a241cd6ad95383a47be62f68439198286cd7729115a",
+      "size_bytes": 3104,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/initial/autoencoder_history.json",
+      "sha256": "ad067ff658b78c80114ebade40c928a408e69c6d3c62876b41957e0e76a080c9",
+      "size_bytes": 3345,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/initial/fraud_aware_autoencoder_history.json",
+      "sha256": "5ae0c2a3be0c408dd9b3fd64495e644ee3c97d5a393a555a20f3cf96d098e571",
+      "size_bytes": 1969,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/initial/status.json",
+      "sha256": "f16018245de992dbcc1245a4d8d0af6229b79535e6269e52c93f57ba4fc84a30",
+      "size_bytes": 234,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/initial_retry1/autoencoder_history.json",
+      "sha256": "ad067ff658b78c80114ebade40c928a408e69c6d3c62876b41957e0e76a080c9",
+      "size_bytes": 3345,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/initial_retry1/autoencoder_plus_qsvc_training_kernel.npy",
+      "sha256": "847bd488ce234fa8c0c6e612f8462b4a096f4842b6a6b2acf4067e0d860092d7",
+      "size_bytes": 320128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/initial_retry1/cache/states_232bb0b465afec71a4c1de25a4ca18b5fc7882c139bb8d3e1b6b47b7482787b7_q4_zz_reps1_full_aer_statevector.npy",
+      "sha256": "fb96fff13e9104cae60bd428f89a4ef07ebaca51836886bd7448352be8846586",
+      "size_bytes": 2560128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/initial_retry1/cache/states_2e069277089a8282d1b53d46b375a0eef02afb5b57271f200deac97f506f2a37_q4_zz_reps1_full_aer_statevector.npy",
+      "sha256": "42528619d936eda158c0e2d0f59718743c32317fe8921e4eea227e679cae2c43",
+      "size_bytes": 51328,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/initial_retry1/cache/states_3e04ef854c4a785d2d1cb1d2a75f4a259831b144f675de9f21a2853c276ea49d_q4_zz_reps1_full_aer_statevector.npy",
+      "sha256": "fc828632173c9fa33f4c96b0b37a9afa385d356e28eb7e056bfaaef4fcbdf6a4",
+      "size_bytes": 25600128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/initial_retry1/cache/states_3ec25c5cecd53ecc98b911d73b6c097366be1cc817f2fef1a6c03b5bc1bdc577_q4_zz_reps1_full_aer_statevector.npy",
+      "sha256": "91f49adbdc4a937ccade00eacd8cf463309321ea8bb18eed9c407576aecff68e",
+      "size_bytes": 51328,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/initial_retry1/cache/states_7a546e082d9c327bb732294c96f742191459d4ff58632a910d099a9c69ff4c84_q4_zz_reps1_full_aer_statevector.npy",
+      "sha256": "cbc286df5dc9c8a9cf2410d49caab3dac9ae909f54d994388797eeb53dd42b33",
+      "size_bytes": 25600128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/initial_retry1/cache/states_9de361192efaa1eb4bf56ca139b11825cf4061f7cb5cc46c9d801d670f68b11c_q4_zz_reps1_full_aer_statevector.npy",
+      "sha256": "d6ba8112249804a6c7d453f4e5c628bb874aeda78f96d4004aa7604d56d5732b",
+      "size_bytes": 51328,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/initial_retry1/cache/states_bf2c37b370c8563d136c81ca89e77b18b74f032fb626bc4c1a90d33596645976_q4_zz_reps1_full_aer_statevector.npy",
+      "sha256": "ab40a06eb293ddfadb137d3369dcb2fd6c204b7a763295b1d4531c6b870c7394",
+      "size_bytes": 25600128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/initial_retry1/cache/states_de0107a2581b54293121a30cc8f7a24bff336d1259b9621965f504a101cad12e_q4_zz_reps1_full_aer_statevector.npy",
+      "sha256": "f2a7e3d7944be6fbdca2bee810bd0d35a568ef681d4db9ea0a7092c5c8d21587",
+      "size_bytes": 2560128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/initial_retry1/cache/states_f32aa8470aa2f94da5ca85aed00955c2748ab274e0feaa5ab13a6161ba5485e3_q4_zz_reps1_full_aer_statevector.npy",
+      "sha256": "e41f87dd8fd5778f977f8b0c927f6cbfac2897dc10123f894babf51b00093f97",
+      "size_bytes": 2560128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/initial_retry1/fraud-aware_autoencoder_plus_qsvc_training_kernel.npy",
+      "sha256": "80a63f970e63eb725f7e42d3c2bb6ac8ba056ac8154adc108871d8e4a72f7f65",
+      "size_bytes": 320128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/initial_retry1/fraud_aware_autoencoder_history.json",
+      "sha256": "5ae0c2a3be0c408dd9b3fd64495e644ee3c97d5a393a555a20f3cf96d098e571",
+      "size_bytes": 1969,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/initial_retry1/fraud_aware_representation_diagnostics.npz",
+      "sha256": "4a5fb6a0a712e8c540bf68f33a7106d95b691b02f0b57b36d6920b332d009be8",
+      "size_bytes": 4192276,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/initial_retry1/latent_plus_reconstruction_error_plus_qsvc_training_kernel.npy",
+      "sha256": "3acb28a06d1720765193ae320255f50f0ee5e67f4f6feaafa7b3d80db9e9d21a",
+      "size_bytes": 320128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/initial_retry1/model_comparison.csv",
+      "sha256": "6fc0223c96837e91852229c2011d0da6e0e65bcdcb3c08457b3583f67a5f5948",
+      "size_bytes": 1814,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/initial_retry1/plain_representation_diagnostics.npz",
+      "sha256": "57da21c75a946efc1353e3c750d2d5f41a1e438e6c91f214733c43906b82f4d1",
+      "size_bytes": 4208692,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/initial_retry1/plots/average_precision_comparison.png",
+      "sha256": "c47dc4503f8803ad4d3648b163b4f1320dd44e81c671401f2e0545c4ef563cdc",
+      "size_bytes": 100828,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/initial_retry1/plots/confusion_matrices.png",
+      "sha256": "3155361e2959f9b1be277acdfbea75ee4b32996a843aaf112d1ea9c5af1849b3",
+      "size_bytes": 105708,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/initial_retry1/plots/latent_pca_validation.png",
+      "sha256": "6f54fe50873d9b3a20e534664e05bdbcef523a406d0c7a2c78788c8135906b1e",
+      "size_bytes": 206647,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/initial_retry1/plots/pr_roc_all_models.png",
+      "sha256": "ac0b26527d6dc2e261155d2dd4f0d17f356bba4601e8ffe59b2c18985f660b55",
+      "size_bytes": 272475,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/initial_retry1/plots/quantum_kernel_heatmaps.png",
+      "sha256": "50ee67962a7722996e59ed642f6fc927989eee48032b89f8146fe8f37909543d",
+      "size_bytes": 482131,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/initial_retry1/plots/reconstruction_error_test.png",
+      "sha256": "9612601c878a2c7aee985bf0732ebb9e494a9e54b998029e4f0ce96228b234fd",
+      "size_bytes": 66864,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/initial_retry1/plots/runtime_memory.png",
+      "sha256": "4ed72ee1ab91f07ec2e28fcc82c2e75e2f6beb5a8b128c559036a1b01621c990",
+      "size_bytes": 111865,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/initial_retry1/plots/validation_thresholds.png",
+      "sha256": "cc0ccc0daaae1bac69523c2b47a2668bfc918b838e26624f3c7a3a7ee65ef0a8",
+      "size_bytes": 203581,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/initial_retry1/predictions.npz",
+      "sha256": "7de43fb6507bc7956218c690106364e784841e1e5445e9b7cce5e59a436fb100",
+      "size_bytes": 9221663,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/initial_retry1/predictions_checkpoint.npz",
+      "sha256": "7de43fb6507bc7956218c690106364e784841e1e5445e9b7cce5e59a436fb100",
+      "size_bytes": 9221663,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/initial_retry1/progress.json",
+      "sha256": "9703486f180a1fd9bb7887b50e23434b20ffd9f928c2bdf9be96b56e18d4f24e",
+      "size_bytes": 383,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/initial_retry1/quantum_benchmark.json",
+      "sha256": "8d6b85634e7e4decf9967c54f96bcc2b514ab5f568bbfe47922515e8d22f2373",
+      "size_bytes": 542,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/initial_retry1/reproducibility_audit.json",
+      "sha256": "640001db10f431a7bf861c6a54e9d029083ce2a4c388a9dd21598b4254d64675",
+      "size_bytes": 2063,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/initial_retry1/results.json",
+      "sha256": "96ae37c3c8abb961f503a6b10735f071714a583e0fb410af7609b4bf01b505ab",
+      "size_bytes": 29503,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/initial_retry1/status.json",
+      "sha256": "4d13b0d22ab7102144b4ea63930818db6cdcc6d39e682dc054f2e27944dda523",
+      "size_bytes": 59,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase2_5_protection_manifest.json",
+      "sha256": "c3f5694c92551834c32e6cbe0dd40e7a89a963f10629bc44a1773a8043cf9b03",
+      "size_bytes": 13438,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/autoencoder_history.json",
+      "sha256": "ad067ff658b78c80114ebade40c928a408e69c6d3c62876b41957e0e76a080c9",
+      "size_bytes": 3345,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/autoencoder_plus_qsvc_training_kernel.npy",
+      "sha256": "847bd488ce234fa8c0c6e612f8462b4a096f4842b6a6b2acf4067e0d860092d7",
+      "size_bytes": 320128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/cache/states_232bb0b465afec71a4c1de25a4ca18b5fc7882c139bb8d3e1b6b47b7482787b7_q4_zz_reps1_full_aer_statevector.npy",
+      "sha256": "fb96fff13e9104cae60bd428f89a4ef07ebaca51836886bd7448352be8846586",
+      "size_bytes": 2560128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/cache/states_232bb0b465afec71a4c1de25a4ca18b5fc7882c139bb8d3e1b6b47b7482787b7_q4_zz_reps1_full_aer_statevector.partial.json",
+      "sha256": "decd9dd8a5dda90b8abc3bb0e12311d94b6ed8c1a28c5f849676f715e4e2aad9",
+      "size_bytes": 216,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/cache/states_2e069277089a8282d1b53d46b375a0eef02afb5b57271f200deac97f506f2a37_q4_zz_reps1_full_aer_statevector.npy",
+      "sha256": "42528619d936eda158c0e2d0f59718743c32317fe8921e4eea227e679cae2c43",
+      "size_bytes": 51328,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/cache/states_2e069277089a8282d1b53d46b375a0eef02afb5b57271f200deac97f506f2a37_q4_zz_reps1_full_aer_statevector.partial.json",
+      "sha256": "2a50b1d4deff9cba38e2a20e2be5e110e3c3ad119480d5fc49ade620894379ce",
+      "size_bytes": 202,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/cache/states_3e04ef854c4a785d2d1cb1d2a75f4a259831b144f675de9f21a2853c276ea49d_q4_zz_reps1_full_aer_statevector.npy",
+      "sha256": "fc828632173c9fa33f4c96b0b37a9afa385d356e28eb7e056bfaaef4fcbdf6a4",
+      "size_bytes": 25600128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/cache/states_3e04ef854c4a785d2d1cb1d2a75f4a259831b144f675de9f21a2853c276ea49d_q4_zz_reps1_full_aer_statevector.partial.json",
+      "sha256": "2ce7f9606815552f98089b81abad34b29966cd6bf127075cef00b95c9845ab3a",
+      "size_bytes": 219,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/cache/states_3ec25c5cecd53ecc98b911d73b6c097366be1cc817f2fef1a6c03b5bc1bdc577_q4_zz_reps1_full_aer_statevector.npy",
+      "sha256": "91f49adbdc4a937ccade00eacd8cf463309321ea8bb18eed9c407576aecff68e",
+      "size_bytes": 51328,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/cache/states_3ec25c5cecd53ecc98b911d73b6c097366be1cc817f2fef1a6c03b5bc1bdc577_q4_zz_reps1_full_aer_statevector.partial.json",
+      "sha256": "f5c4f5d14dc3924929669b754d58361bb4f215250721608b92120f6668346adc",
+      "size_bytes": 214,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/cache/states_7a546e082d9c327bb732294c96f742191459d4ff58632a910d099a9c69ff4c84_q4_zz_reps1_full_aer_statevector.npy",
+      "sha256": "cbc286df5dc9c8a9cf2410d49caab3dac9ae909f54d994388797eeb53dd42b33",
+      "size_bytes": 25600128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/cache/states_7a546e082d9c327bb732294c96f742191459d4ff58632a910d099a9c69ff4c84_q4_zz_reps1_full_aer_statevector.partial.json",
+      "sha256": "ce8710475d227cfa7bf2d3b75bc7c673366b757412d8cb8dbf56cdc389eaa13b",
+      "size_bytes": 225,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/cache/states_9de361192efaa1eb4bf56ca139b11825cf4061f7cb5cc46c9d801d670f68b11c_q4_zz_reps1_full_aer_statevector.npy",
+      "sha256": "d6ba8112249804a6c7d453f4e5c628bb874aeda78f96d4004aa7604d56d5732b",
+      "size_bytes": 51328,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/cache/states_9de361192efaa1eb4bf56ca139b11825cf4061f7cb5cc46c9d801d670f68b11c_q4_zz_reps1_full_aer_statevector.partial.json",
+      "sha256": "08fe3c640cb2946cf29d7c21b66098c6f620ac12b7b72fba473c7c455cc79c5f",
+      "size_bytes": 220,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/cache/states_bf2c37b370c8563d136c81ca89e77b18b74f032fb626bc4c1a90d33596645976_q4_zz_reps1_full_aer_statevector.npy",
+      "sha256": "ab40a06eb293ddfadb137d3369dcb2fd6c204b7a763295b1d4531c6b870c7394",
+      "size_bytes": 25600128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/cache/states_bf2c37b370c8563d136c81ca89e77b18b74f032fb626bc4c1a90d33596645976_q4_zz_reps1_full_aer_statevector.partial.json",
+      "sha256": "da8b24fe92f55f5f5c58ab7ddaa35339a94d027c9249c2639f5aab4bdd059b4a",
+      "size_bytes": 207,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/cache/states_de0107a2581b54293121a30cc8f7a24bff336d1259b9621965f504a101cad12e_q4_zz_reps1_full_aer_statevector.npy",
+      "sha256": "f2a7e3d7944be6fbdca2bee810bd0d35a568ef681d4db9ea0a7092c5c8d21587",
+      "size_bytes": 2560128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/cache/states_de0107a2581b54293121a30cc8f7a24bff336d1259b9621965f504a101cad12e_q4_zz_reps1_full_aer_statevector.partial.json",
+      "sha256": "7800e2ffc6b80c93fdce2892c3b7fab9fb90c9fff1a9be02e95ffbd62a8f54be",
+      "size_bytes": 222,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/cache/states_f32aa8470aa2f94da5ca85aed00955c2748ab274e0feaa5ab13a6161ba5485e3_q4_zz_reps1_full_aer_statevector.npy",
+      "sha256": "e41f87dd8fd5778f977f8b0c927f6cbfac2897dc10123f894babf51b00093f97",
+      "size_bytes": 2560128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/cache/states_f32aa8470aa2f94da5ca85aed00955c2748ab274e0feaa5ab13a6161ba5485e3_q4_zz_reps1_full_aer_statevector.partial.json",
+      "sha256": "46b0a2ad8800cca4be0755336a18f9a4a7570e01d3d9a4f1ea9b67342f4a9471",
+      "size_bytes": 204,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/experiment_config.yaml",
+      "sha256": "f4c1bb7a9ed388958dc203238c388b7a56207cb3cfaf95b1e680cb022dadae7b",
+      "size_bytes": 1793,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/fraud-aware_autoencoder_plus_qsvc_training_kernel.npy",
+      "sha256": "80a63f970e63eb725f7e42d3c2bb6ac8ba056ac8154adc108871d8e4a72f7f65",
+      "size_bytes": 320128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/fraud_aware_autoencoder_history.json",
+      "sha256": "5ae0c2a3be0c408dd9b3fd64495e644ee3c97d5a393a555a20f3cf96d098e571",
+      "size_bytes": 1969,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/fraud_aware_representation_diagnostics.npz",
+      "sha256": "4a5fb6a0a712e8c540bf68f33a7106d95b691b02f0b57b36d6920b332d009be8",
+      "size_bytes": 4192276,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/latent_plus_reconstruction_error_plus_qsvc_training_kernel.npy",
+      "sha256": "3acb28a06d1720765193ae320255f50f0ee5e67f4f6feaafa7b3d80db9e9d21a",
+      "size_bytes": 320128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/model_comparison.csv",
+      "sha256": "6fc0223c96837e91852229c2011d0da6e0e65bcdcb3c08457b3583f67a5f5948",
+      "size_bytes": 1814,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/plain_representation_diagnostics.npz",
+      "sha256": "57da21c75a946efc1353e3c750d2d5f41a1e438e6c91f214733c43906b82f4d1",
+      "size_bytes": 4208692,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/plots/average_precision_comparison.png",
+      "sha256": "c47dc4503f8803ad4d3648b163b4f1320dd44e81c671401f2e0545c4ef563cdc",
+      "size_bytes": 100828,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/plots/confusion_matrices.png",
+      "sha256": "3155361e2959f9b1be277acdfbea75ee4b32996a843aaf112d1ea9c5af1849b3",
+      "size_bytes": 105708,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/plots/latent_pca_validation.png",
+      "sha256": "6f54fe50873d9b3a20e534664e05bdbcef523a406d0c7a2c78788c8135906b1e",
+      "size_bytes": 206647,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/plots/paired_quantum_vs_rbf_ap.png",
+      "sha256": "3a9917c9e4d170601e81cb253b2b3370564fcd09a42d9349d176c19265911a52",
+      "size_bytes": 52292,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/plots/pr_roc_all_models.png",
+      "sha256": "ac0b26527d6dc2e261155d2dd4f0d17f356bba4601e8ffe59b2c18985f660b55",
+      "size_bytes": 272475,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/plots/quantum_kernel_heatmaps.png",
+      "sha256": "50ee67962a7722996e59ed642f6fc927989eee48032b89f8146fe8f37909543d",
+      "size_bytes": 482131,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/plots/reconstruction_error_test.png",
+      "sha256": "9612601c878a2c7aee985bf0732ebb9e494a9e54b998029e4f0ce96228b234fd",
+      "size_bytes": 66864,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/plots/runtime_memory.png",
+      "sha256": "60c1515589b4d176abf8e359778f0fa2908b90d15e33610c68783958279ebf8f",
+      "size_bytes": 112885,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/plots/validation_thresholds.png",
+      "sha256": "cc0ccc0daaae1bac69523c2b47a2668bfc918b838e26624f3c7a3a7ee65ef0a8",
+      "size_bytes": 203581,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/predictions.npz",
+      "sha256": "7de43fb6507bc7956218c690106364e784841e1e5445e9b7cce5e59a436fb100",
+      "size_bytes": 9221663,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/predictions_checkpoint.npz",
+      "sha256": "7de43fb6507bc7956218c690106364e784841e1e5445e9b7cce5e59a436fb100",
+      "size_bytes": 9221663,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/progress.json",
+      "sha256": "9703486f180a1fd9bb7887b50e23434b20ffd9f928c2bdf9be96b56e18d4f24e",
+      "size_bytes": 383,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/quantum_benchmark.json",
+      "sha256": "b3c869fa6b5138ff3d1a11b27acb4d35db2429632d21007e09c95b925b983d6a",
+      "size_bytes": 542,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/reproducibility_audit.json",
+      "sha256": "699bf02e5203d5524aaa47d504bd61ccba4a98500a6b572496809375da4cf72a",
+      "size_bytes": 2139,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/results.json",
+      "sha256": "30ac96cfaa07dbb20154828a996a834bed303067d4cca929bd1cf70e07fa56e5",
+      "size_bytes": 32036,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/run_history.json",
+      "sha256": "b3c0711799b84cf52ade999b34734a2279ff309188e924094baef10e5421ce3f",
+      "size_bytes": 547,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/status.json",
+      "sha256": "3cab004b351e7baabfa84632c9c1b56631f61d3781581895a1d2c2622672edcc",
+      "size_bytes": 57,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/preflight_benchmark.json",
+      "sha256": "1958e46f796c7c3cb15d20ff7a326dcf4a922484bb80bc3547c0167c1d203c63",
+      "size_bytes": 535,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/config/experiment.yaml",
+      "sha256": "579ddc5000905c49634277ed0c55b8b82f683109a33cf35a786a40b12ad5fe20",
+      "size_bytes": 1736,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/models/initial/autoencoder_best.npz",
+      "sha256": "22951e7d2168343c4f37e6ff03fd9375f420a4a40fbf8f5bbcff71e3a6511779",
+      "size_bytes": 4808,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/models/initial/fraud_aware_autoencoder_best.npz",
+      "sha256": "4d02620638e8a64bb114074669f65fb799df9490756a7697c81e588686300e8b",
+      "size_bytes": 5320,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/models/initial_retry1/autoencoder_best.npz",
+      "sha256": "22951e7d2168343c4f37e6ff03fd9375f420a4a40fbf8f5bbcff71e3a6511779",
+      "size_bytes": 4808,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/models/initial_retry1/fraud_aware_autoencoder_best.npz",
+      "sha256": "4d02620638e8a64bb114074669f65fb799df9490756a7697c81e588686300e8b",
+      "size_bytes": 5320,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/models/phase3_final/autoencoder_best.npz",
+      "sha256": "22951e7d2168343c4f37e6ff03fd9375f420a4a40fbf8f5bbcff71e3a6511779",
+      "size_bytes": 4808,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/models/phase3_final/fraud_aware_autoencoder_best.npz",
+      "sha256": "4d02620638e8a64bb114074669f65fb799df9490756a7697c81e588686300e8b",
+      "size_bytes": 5320,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/reports/implementation_plan.md",
+      "sha256": "c29993034a3c8608f45e7c8d1f46a402dd3e7e86f5329416fbe991bfc1e7a993",
+      "size_bytes": 5343,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/reports/phase3_report.md",
+      "sha256": "97ca337ab0f7946fdec4ff4101411d11dfb69c15e9efc61fbe44edca8d947ac0",
+      "size_bytes": 11743,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/scripts/analyze_pairs.py",
+      "sha256": "3b00d7b4147431731192db0639707a6bedea53d9076bdab467dd3a6c7af7a088",
+      "size_bytes": 1971,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/scripts/audit_preservation.py",
+      "sha256": "808758fe40663683934dce549fe19f782d694d4fbb4aa0d0c27da75414b9c06a",
+      "size_bytes": 1642,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/scripts/audit_run.py",
+      "sha256": "993d26ff1c6aa079a367c9038f6a6cdaec059dbf81ec392634437cab2ce4675d",
+      "size_bytes": 4575,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/scripts/benchmark_quantum.py",
+      "sha256": "6588850eb382725b7ed2b7816facaf3699e254d7b0305483229cacdf8dcf5a28",
+      "size_bytes": 1582,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/scripts/plot_results.py",
+      "sha256": "5d51def0b5520b305d08be3f5746647a059b3badbea0f24efcd0b2281fa006f9",
+      "size_bytes": 10117,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/scripts/run_experiment.py",
+      "sha256": "53b6f3638afeba0611eafa394756f9aea72ac4eff821160b3bd3c6c381d3c58f",
+      "size_bytes": 29922,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/src/obscura_phase3/__init__.py",
+      "sha256": "3c20a3f001dc45844d2b1abca4c7b4f165b5626e3a50f76ed8ec6cbe15988481",
+      "size_bytes": 191,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/src/obscura_phase3/autoencoder.py",
+      "sha256": "39414867500770ae5e0451512b5488f5c2065e994f28d55e342fce77c366b0f8",
+      "size_bytes": 9668,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/src/obscura_phase3/encoding.py",
+      "sha256": "6a7e25d43866b220526418e6907fdb1def2fd10779f751ac8432f6495b018bb9",
+      "size_bytes": 3123,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/tests/conftest.py",
+      "sha256": "68565a893f73ec05730333dcd24795f782f1f65a6564d67ea77a15eeccc5412a",
+      "size_bytes": 168,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase3/tests/test_phase3_models.py",
+      "sha256": "356a54b35f5ff72888b309badbd1e83e4018feea544a028d98d2de5875d8dac6",
+      "size_bytes": 4597,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/README.md",
+      "sha256": "ad62c257459de0ca8a89100ce969efc3286daeb5b1a58ad4c0d63b2c16a27318",
+      "size_bytes": 648,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/configs/baseline.yaml",
+      "sha256": "79f360b9afb13f4c197a5749189c228aafa7baa9d5bbfebdeb2a21fabbfdd003",
+      "size_bytes": 1090,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/configs/combined_experiment.yaml",
+      "sha256": "9645078ff047c44f0089544615a130228dfc6122c8ed6a543ab332597fe4337e",
+      "size_bytes": 427,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/configs/data_sweep.yaml",
+      "sha256": "d9f5afa522d5fab6bc37b72f61e9890afc827e5b53ad00a5d42adf334885472e",
+      "size_bytes": 430,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/configs/quantum_circuit_sweep.yaml",
+      "sha256": "bc63b7df3d85d5e980ed7fb637ff89816b526b6e7cd90a0eec97574eab719ecf",
+      "size_bytes": 770,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/configs/representation_sweep.yaml",
+      "sha256": "00b99be71d0b6c8b95fab83ccba3fa85813cd3baa5c5db44172220117af4a711",
+      "size_bytes": 811,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/evaluation/__init__.py",
+      "sha256": "1f1031fcb0700a6c9c03d6ae6915a90a4a2603a3ed2c24d5998bbd4161db3d3b",
+      "size_bytes": 38,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/evaluation/data.py",
+      "sha256": "b4aed2c8fe9e34916cbfdf010bfe8df19ef355ed75930de9b5ca378b06c9af45",
+      "size_bytes": 3390,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/evaluation/kernel_diagnostics.py",
+      "sha256": "39cbc41726238688049c3138ae08e3e4511dfd2fbd5eee18660159836e1ef40c",
+      "size_bytes": 980,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/evaluation/leakage_checks.py",
+      "sha256": "b20fcaab809328f91a4ccd4bd389266e4d5f5217e40dbd6ab87291403c2808b9",
+      "size_bytes": 1388,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/evaluation/metrics.py",
+      "sha256": "cf57b16e92d56907d0ab75f42cbf1e13e543c490e141f32538bf5ffb2ee841b2",
+      "size_bytes": 2752,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/evaluation/quantum_cache.py",
+      "sha256": "816214f586998a25003770c4b091a65701904f73d6f7e8ac0da275ca81f384c7",
+      "size_bytes": 5700,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/experiments/common.py",
+      "sha256": "21a0eab5668df0182570e85f57277eb756785be31a25c3b7b05317bd57dc4db0",
+      "size_bytes": 3096,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/experiments/quantum_circuit_sweep.py",
+      "sha256": "e27af24fa49e8cd317503c5bb3abcc73ef43debaef8df20449a3c6719e0cb7c4",
+      "size_bytes": 12664,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/experiments/representation_sweep.py",
+      "sha256": "5cd79e33f9fcc6a153913206dc816d609e8a26d83cf41c41674df4dab0f28510",
+      "size_bytes": 16997,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/experiments/reproduce_baselines.py",
+      "sha256": "f81ea24a7dea485929a425efb579b889bdf338570209a595dd265662ae534f50",
+      "size_bytes": 4035,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/experiments/training_size_sweep.py",
+      "sha256": "1aebe261b9f955583df8cd60ce9321dd2cb2992e0dfc2497c223044407358c3b",
+      "size_bytes": 11562,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/README.md",
+      "sha256": "217b6c0d05ed7b47cca92da7c05af43e6957e8deef6907cce16885b1a427121f",
+      "size_bytes": 324,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/audit/candidate_audit.csv",
+      "sha256": "94f60f712cb769dfb913f58f4658e5dbcc87e86b6218e870e2bca670738312fe",
+      "size_bytes": 7225,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/audit/candidate_audit.md",
+      "sha256": "5570baff042f8694ec8872435619d2324b2d203f865ff9b7e47b7d6a9f0772fd",
+      "size_bytes": 1268,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/audit/qsvc_d8_recalculation.json",
+      "sha256": "4b03fe6123439a03902efe06a3a9db460853e75b87e9ae881369237969537d58",
+      "size_bytes": 7088,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/audit/rbf_d8_recalculation.json",
+      "sha256": "84b48a73a4dc7af0c81e1baaba8437ae9be03659ee27e473dd04452f06bc7135",
+      "size_bytes": 7834,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/audit/selection.json",
+      "sha256": "86c31ca2392915a5b2e33c4c8f0a51f89a397f0bdb7ad3abc58e322f64502fe2",
+      "size_bytes": 2093,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/audit/stage_b_audit.md",
+      "sha256": "6757c166946b1d93a11681af28a23541d6afb0d615df12fc2349e423e807db8d",
+      "size_bytes": 3057,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/evaluation/final_metrics.py",
+      "sha256": "5d1cbd0b410548df26b1a6d3c59af3c7ec9eef56b624fb5b5db8e6604c96b45f",
+      "size_bytes": 747,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/evaluation/statistical_comparison.py",
+      "sha256": "bba1d0f19f33fe50840cbfdabd321933f598030f1fb12212a446849a74e94fbe",
+      "size_bytes": 2961,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/experiments/audit_candidates.py",
+      "sha256": "e2d8566c9c1c968eadcc2c6b3fdd2943f0bf92225c96b593a2423ad624698800",
+      "size_bytes": 6513,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/experiments/candidate_selection.py",
+      "sha256": "2bb2b336a3b5f880881521f8e10594ca083c1a0c0677aef28fa163008dd7af68",
+      "size_bytes": 10347,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/experiments/combined_experiment.py",
+      "sha256": "6429fdb199e8ed689f9b7b6bfeb1457a584ac270fba76d7127dfb8c3d28c2661",
+      "size_bytes": 7190,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/experiments/create_plots.py",
+      "sha256": "50e9e4b6ff8ce1313d83f16eba58ec0e1486c29078d72d44c0be837eaf632a33",
+      "size_bytes": 2659,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/experiments/final_test_evaluation.py",
+      "sha256": "a38975b6379a04dd9f80860951f1dd29e827ca9d70fb33bc773fa03d8d083a7b",
+      "size_bytes": 10086,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/experiments/lock_config_metadata.py",
+      "sha256": "0ca08f4e48025bb26f64c00275867fa59215c8c39758e168e4b88490590ca7cd",
+      "size_bytes": 3029,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/experiments/plot_validation.py",
+      "sha256": "eb0b4ae92f14f92a6bb3c4b1ef01a6b732f788d8b9def04d67985c894320eb86",
+      "size_bytes": 800,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/final_model_lock.json",
+      "sha256": "b2061bb9590fd1499bf557a69492d1416119d1fd3d84d26357431b561026b087",
+      "size_bytes": 1598,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/finalization_report.md",
+      "sha256": "cea5d5780d6bdd83963b96bcd0349813efc7db22bbdcb30a30b50abc4c095f5d",
+      "size_bytes": 6371,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/frozen_candidates/candidate_1.json",
+      "sha256": "8c43558cf953826b99c0e67df805542b809d4a070c8c8aaabddff38352e6b737",
+      "size_bytes": 3759,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/logs/matplotlib/fontlist-v390.json",
+      "sha256": "61648e2d762dbc885c0a69be967ea65536c0aad67be27c22f4a783b658d7a7a5",
+      "size_bytes": 112276,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/plots/bootstrap_ap_differences.png",
+      "sha256": "6ca047db3a0f9141411161a6e7bdac739820bb66eec5b3f8f92c2a86ac4fb9f3",
+      "size_bytes": 56380,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/plots/confusion_matrices.png",
+      "sha256": "a022989517ee9308a3167705ae5fdb3bc353c37227c04a5137b23fbfbb84e399",
+      "size_bytes": 62856,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/plots/final_test_comparison.png",
+      "sha256": "d82e614f71ed505bfc58221923c2074506f3e6220695f0a4a3ca61f8417008c9",
+      "size_bytes": 47114,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/plots/precision_recall_curves.png",
+      "sha256": "517ca7d89876c7b219fc7a33c42f68c92835781a5a1f83e300701f8eb8667f7e",
+      "size_bytes": 114875,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/plots/validation_comparison.png",
+      "sha256": "8b445de0d844fe0cf23bab99e67efac0ca98f0cdb9616f6934e7033d77808fbf",
+      "size_bytes": 41706,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/results/bootstrap/paired_ap_differences.npz",
+      "sha256": "67dae44d28261e0c52d84f7cbcea041f800e61b288a0eed4ee36a5f9d6ce4321",
+      "size_bytes": 30440,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/results/bootstrap/paired_block_bootstrap.json",
+      "sha256": "acbd34cb4f9656d979e9e9c658b04439fcc1210b70b2a9d005fbb01a5f9d5496",
+      "size_bytes": 1210,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/results/combined/CANDIDATE_SUPERVISED_D8_REUPLOAD2/config.json",
+      "sha256": "4eb79c88e33b746638b75f63a68574b81819409c9738132d9f58874035f0cc95",
+      "size_bytes": 943,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/results/combined/CANDIDATE_SUPERVISED_D8_REUPLOAD2/result.json",
+      "sha256": "66696cde8fa91c0fe54dc10032ad107572eb65031c0ca6b382837af21d468548",
+      "size_bytes": 5057,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/results/combined/CANDIDATE_SUPERVISED_D8_REUPLOAD2/validation_predictions.npz",
+      "sha256": "5916a01cb6b15026dad93213a02947c5805ad0dcdaa46b29853d7738bea3c893",
+      "size_bytes": 697516,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/results/combined/cache/kernel_595463d2c68818186c3b7e8ccd21d47079d47ab37d34230b1f22056fce4e97e3.json",
+      "sha256": "42a5cc826ec3f8c273a40ab608e74ba8b2d813353a5a0ae10550aa853743ee66",
+      "size_bytes": 319,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/results/combined/cache/kernel_595463d2c68818186c3b7e8ccd21d47079d47ab37d34230b1f22056fce4e97e3.npy",
+      "sha256": "76dfb9e3ef1edf44beb0f9930fce21228b92d157e6ab098a557e310b5a8ab56e",
+      "size_bytes": 320128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/results/combined/cache/states_6647f2ee052fdaacf3c4a93fd5c3391b69c01a7c4aae8a4a35ec036f51b66e24.json",
+      "sha256": "b522d8ad99158e2d1cba8064913c264422711d1d30dc4c6afc61749b85cf7334",
+      "size_bytes": 567,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/results/combined/cache/states_6647f2ee052fdaacf3c4a93fd5c3391b69c01a7c4aae8a4a35ec036f51b66e24.npy",
+      "sha256": "e0b41c2d7abaa4f2a1e58708a5e4dfa1167e08d01dc90845ea84deca0c65226d",
+      "size_bytes": 2560128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/results/combined/cache/states_6647f2ee052fdaacf3c4a93fd5c3391b69c01a7c4aae8a4a35ec036f51b66e24.partial.json",
+      "sha256": "c78a944a405eb92663d6aa3da343f14d25be37831e9753a4b5082001404afb4b",
+      "size_bytes": 134,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/results/combined/cache/states_ec80d981af6cb202b1678c67fa331bf96cb022ad1e786e70082412dda507537b.json",
+      "sha256": "51d8c327990315125f88107cdd7a3937c8fb5d64dd935b53774b18bcbfef56b5",
+      "size_bytes": 563,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/results/combined/cache/states_ec80d981af6cb202b1678c67fa331bf96cb022ad1e786e70082412dda507537b.npy",
+      "sha256": "436feff76b85dbc6a7d603b4a59a0f4111934554f3b67292e13afc9fa9469a13",
+      "size_bytes": 51328,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/results/combined/cache/states_ec80d981af6cb202b1678c67fa331bf96cb022ad1e786e70082412dda507537b.partial.json",
+      "sha256": "44b1a7a1cb1ad60ff0701c306db380207adb21e1eebb72c8ad01f18c1ea54876",
+      "size_bytes": 125,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/results/final_test/cache/kernel_595463d2c68818186c3b7e8ccd21d47079d47ab37d34230b1f22056fce4e97e3.json",
+      "sha256": "42a5cc826ec3f8c273a40ab608e74ba8b2d813353a5a0ae10550aa853743ee66",
+      "size_bytes": 319,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/results/final_test/cache/kernel_595463d2c68818186c3b7e8ccd21d47079d47ab37d34230b1f22056fce4e97e3.npy",
+      "sha256": "76dfb9e3ef1edf44beb0f9930fce21228b92d157e6ab098a557e310b5a8ab56e",
+      "size_bytes": 320128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/results/final_test/cache/states_2bc38d10234705e4de856013ed5e92ec388fc06d75df32a81e7e7a7ad9f31fe6.json",
+      "sha256": "fdbf73595923a621188ca81bca261de87cc4879b87af20455153832e4a24bba6",
+      "size_bytes": 567,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/results/final_test/cache/states_2bc38d10234705e4de856013ed5e92ec388fc06d75df32a81e7e7a7ad9f31fe6.npy",
+      "sha256": "e0b41c2d7abaa4f2a1e58708a5e4dfa1167e08d01dc90845ea84deca0c65226d",
+      "size_bytes": 2560128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/results/final_test/cache/states_2bc38d10234705e4de856013ed5e92ec388fc06d75df32a81e7e7a7ad9f31fe6.partial.json",
+      "sha256": "cfc65c769bdd730abff2335028bb5effbf5d59416c5545d55658b23d3f0b8643",
+      "size_bytes": 141,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/results/final_test/cache/states_d51d39b90d623c25680f1409f7cb77bf150486958c40d6d8eaefd33eb0f8a268.json",
+      "sha256": "64e9b7a04ac2b185797c929bc213ccf744046aa88497061b706e11a7185d920e",
+      "size_bytes": 563,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/results/final_test/cache/states_d51d39b90d623c25680f1409f7cb77bf150486958c40d6d8eaefd33eb0f8a268.npy",
+      "sha256": "436feff76b85dbc6a7d603b4a59a0f4111934554f3b67292e13afc9fa9469a13",
+      "size_bytes": 51328,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/results/final_test/cache/states_d51d39b90d623c25680f1409f7cb77bf150486958c40d6d8eaefd33eb0f8a268.partial.json",
+      "sha256": "9238c9ead54f89800a59fa756780237c954ab48d414d2fc67cdf20482468682e",
+      "size_bytes": 132,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/results/final_test/frozen_candidate/test_metrics.json",
+      "sha256": "ee5a2d147cc7f3decf4736160fdd55512d11bebf9e43ea62dc906ce95b4e9e1e",
+      "size_bytes": 3631,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/results/final_test/frozen_candidate/test_predictions.npz",
+      "sha256": "e15c09b84b18f675248cef89489a1848c22b87298642bc7d4d7905f0d52d0805",
+      "size_bytes": 5393269,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/tests/test_finalization.py",
+      "sha256": "d2c52b61076299de1303dbb9c929a73ec4d3c623216430b0c76c1eea56dee0f3",
+      "size_bytes": 2730,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/implementation_plan.md",
+      "sha256": "5994de33bf3061ef24dac73c6d7064473f6c0c6ffe0fc6906d0375988512df7d",
+      "size_bytes": 6254,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/logs/matplotlib/fontlist-v390.json",
+      "sha256": "68467e9b627aa7243fb56ee7cf6e1b1029b4891c2807a9727ff48f4b1aff0a7a",
+      "size_bytes": 112276,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/models/B_HYBRID_D4_N200_ENCODER.npz",
+      "sha256": "18cf5755d9cfe00c30914a4810f919e5886a6060cb6cc9b4b453637b37ccb991",
+      "size_bytes": 9324,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/models/B_HYBRID_D4_N200_ENCODER_transform.npz",
+      "sha256": "e993f2149b127e867693f7a4d2949775159e2a1f4bc767170634fd051a260957",
+      "size_bytes": 26950,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/models/B_HYBRID_D8_N200_ENCODER.npz",
+      "sha256": "b9d581da018832e222f6e837acbf9535bf672ddb1fa4fe3ffdd63bacf0a26f2e",
+      "size_bytes": 10412,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/models/B_HYBRID_D8_N200_ENCODER_transform.npz",
+      "sha256": "92623e3e35fc470fbf321f35c16263741dfa724e965863ce0ca995a07fa402e8",
+      "size_bytes": 27014,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/models/B_PCA_D4_N200.joblib",
+      "sha256": "ae853619551d3b403992a1387d0671183881705c3b28051ae02e3a1b9a0bce88",
+      "size_bytes": 1777,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/models/B_SUPERVISED_D4_N200_ENCODER.npz",
+      "sha256": "0e31bf0c8f77919aec2fa7c00815b5a6031b7b9fe7b2d2beb9654e888020a2e3",
+      "size_bytes": 7228,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/models/B_SUPERVISED_D4_N200_ENCODER_transform.npz",
+      "sha256": "ad2814cab39ffb4ffa19bc0dfde4e79f81df49e59f5c1e8382a940c00ca68d0e",
+      "size_bytes": 26950,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/models/B_SUPERVISED_D8_N200_ENCODER.npz",
+      "sha256": "a0fc47c2ee0d84d18a381b9c3793ed8d7def5d7b05b0f5909879ff1b597e30e1",
+      "size_bytes": 7804,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/models/B_SUPERVISED_D8_N200_ENCODER_transform.npz",
+      "sha256": "0a8f540252dc958fece8b0364cabd51d2dfc2032ea43c693a5bb34e9ffece1fa",
+      "size_bytes": 27014,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/models/__init__.py",
+      "sha256": "5305a290820c92086da36be1eb8cd0a3a76354d2ea10a233565305e1ef21eabb",
+      "size_bytes": 33,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/models/classical_baselines.py",
+      "sha256": "c6c2974f6d3ce9fdd095ec410957cdc0b3361ac6d926b8a368be8d704b2d85d1",
+      "size_bytes": 760,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/models/encoders.py",
+      "sha256": "fe06ee6d1ba65578c57687065af143be7fddccf4b168ef997d5eff857323d330",
+      "size_bytes": 5899,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/models/quantum_feature_maps.py",
+      "sha256": "336ffd0708f2b62654190be87c6c854f21591688b18b5f81ddab42600d359fba",
+      "size_bytes": 1892,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/models/representations.py",
+      "sha256": "02c0332eef713ff26e260db133d24e6a2e1ce7e53aae5b6fc84ba53283740a99",
+      "size_bytes": 479,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/phase4_report.md",
+      "sha256": "7a9aa85d6d353613f1a52ccc2a5b48435f008992c40d6877a7c56a9d2ef2ba76",
+      "size_bytes": 5821,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/plots/circuit_c1_zz_original_full_r1.png",
+      "sha256": "c36c1e5e648aa778fd6d8152d0dcb4c2027cf9fd77c27d5048f3ae294db23f85",
+      "size_bytes": 57408,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/plots/circuit_c2_zz_linear_r1.png",
+      "sha256": "5458bb142773c7d97bdc6e4b98c2efab3d36695a53179c28f06e3190c5e10c97",
+      "size_bytes": 40834,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/plots/circuit_c4_zz_full_r2.png",
+      "sha256": "e5e99b8520bb74c8394e4ba27cc94555579fda2bd9748d5490f7737d053fd559",
+      "size_bytes": 93986,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/plots/circuit_c5_ry_rz_ring.png",
+      "sha256": "4cbe18ae0fca0770cc3c04b87722060148391a64a3dad1f282419a56bafdf3aa",
+      "size_bytes": 30581,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/plots/circuit_c6_reupload_2.png",
+      "sha256": "eb1483fe694a5d2f2122b54d9eba0fc05e10fb669e4986890ecc55b0f0217c9c",
+      "size_bytes": 46462,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/plots/stage_a_ap_vs_training_size.png",
+      "sha256": "236b0892c6d584f52fe14faccd6afe664546ebd08512620b9cb5c0caab159d7b",
+      "size_bytes": 91576,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/plots/stage_a_runtime_vs_training_size.png",
+      "sha256": "8bf8e88caf0e90a2933589a05bc088b047f72fffc9fe386805d62cafb9d6f6b3",
+      "size_bytes": 75340,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/plots/stage_b_representation_ap.png",
+      "sha256": "3b2e3754669b4a92f3dece230b868f5b9af67de3f163fc2ab5667192c0ea281c",
+      "size_bytes": 71077,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/plots/stage_c_circuit_ap.png",
+      "sha256": "78b60c90776b92b3a3ecb72f07c9d6b45c6980e851dc5909bac3ee84519e6b89",
+      "size_bytes": 45951,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/plots/stage_c_runtime.png",
+      "sha256": "869a74857e6da5d0ddeaa4c57353dfbf2c653f9550b5e2c2c2408ad3c71e8fc0",
+      "size_bytes": 45799,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/protection/integrity_report.json",
+      "sha256": "da493ec4a31fc465308c230ac2d0a0a2aa8de4d019131be1d4be1c56f31b0f20",
+      "size_bytes": 116,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/protection/post_execution_sha256.json",
+      "sha256": "bdb5458caf4365736268408b93a2e55852b070bdbf5a36096e2a9e4e4338e927",
+      "size_bytes": 47931,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/protection/pre_execution_sha256.json",
+      "sha256": "cbab1262603fe30b1ab0d4bcacfaf83a8e0d945e41a7be3e49e02fa6df4bd85c",
+      "size_bytes": 40825,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/baseline/baseline_reproduction.json",
+      "sha256": "a2d9873b18597c0d8e9bb53439297c356a0940a2f2b76e18aa9245971221c375",
+      "size_bytes": 288,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/kernel_3309b63c0d8a5dc058c03390c9a4d7fef00a737b1775f1bb186778998a16aacc.json",
+      "sha256": "d2b633ab45bd64d801250b9679dc63f9cddc687dbe0c65d10cd3101a70061509",
+      "size_bytes": 345,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/kernel_3309b63c0d8a5dc058c03390c9a4d7fef00a737b1775f1bb186778998a16aacc.npy",
+      "sha256": "1aaa0ad5350ef42692e36e6a615e9d841455fe393f5b389e48b9ca8826252986",
+      "size_bytes": 320128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/kernel_36ab6ff3242dc5c230f483907565423e4bb9773d2812e9418e15dfe2c54fbdf7.json",
+      "sha256": "4a31c66372dd508e28f7f32611bbf75d497a5fa8a032ac04c48d54c3cb643876",
+      "size_bytes": 338,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/kernel_36ab6ff3242dc5c230f483907565423e4bb9773d2812e9418e15dfe2c54fbdf7.npy",
+      "sha256": "34c188359e47658d9fd92259591efe9a578a46af4577ab30b1a0bb7c1b18c512",
+      "size_bytes": 8000128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/kernel_3c866f1d8441246c0052d5cbf8715e3de55b0d43fe84419cacaacdd44dca273a.json",
+      "sha256": "c7d85f1d34bd90ee1ce04b0e34e99ec396da6efb6e64de67dcc0e33f0ae877d9",
+      "size_bytes": 337,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/kernel_3c866f1d8441246c0052d5cbf8715e3de55b0d43fe84419cacaacdd44dca273a.npy",
+      "sha256": "56ee198c1d0fcdd3ac808637dbe0e306bf717975367858802ef533235fae6819",
+      "size_bytes": 2000128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/kernel_658198492b18916aa462fb6d57c180b720f3913c1c45e4842ce9d2b15f5365f3.json",
+      "sha256": "dace8b855650d3f3b97c8e30218e1c530524ab30969682c80d6b721279356572",
+      "size_bytes": 1531,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/kernel_658198492b18916aa462fb6d57c180b720f3913c1c45e4842ce9d2b15f5365f3.npy",
+      "sha256": "83ee6f8f4efdabf74e7830e693d4504b336f78c599b046678657f13b8234cf7f",
+      "size_bytes": 320128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/kernel_668382f4dd7c19f412a364da04bea3dffde72d16b2ad4ceb7cd21a5258419841.json",
+      "sha256": "c590383f5c3359fc4866d22f732e59e1e5aae256c89d2bde7a563bd67abbc377",
+      "size_bytes": 1531,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/kernel_668382f4dd7c19f412a364da04bea3dffde72d16b2ad4ceb7cd21a5258419841.npy",
+      "sha256": "1b378a7cd71afec4800ec49177ab7d564d9967480fae487a23cc4d925e081129",
+      "size_bytes": 320128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/kernel_766415cdfe186cb4e655c196041e17b96878bef5674ff85196fbbbd0ae332fac.json",
+      "sha256": "955fe014c9d7eba5c970aedca2f7717514b57d8287455c4266ffed6d1a7fd2f4",
+      "size_bytes": 345,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/kernel_766415cdfe186cb4e655c196041e17b96878bef5674ff85196fbbbd0ae332fac.npy",
+      "sha256": "9ab8e5c44cc33adf77f91d9544d83f95c16ff69c118135c878eb921ada461f5d",
+      "size_bytes": 320128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/kernel_7d49fe0c2f8b5d09687b133a6e636c352438546597547a37cdd18faf7f93ce84.json",
+      "sha256": "fc4a3f0f06cd409d4edfe57872029a649e87eeb9687fd7848ef22b1b83bd9b9f",
+      "size_bytes": 337,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/kernel_7d49fe0c2f8b5d09687b133a6e636c352438546597547a37cdd18faf7f93ce84.npy",
+      "sha256": "4dc8efeaea33c5ade29641f19ab0757966684eaca2d6c2a9fc072bdd6df8953e",
+      "size_bytes": 320128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/kernel_998bf430d821a8313aa4866f81add52bb9bf79d25a05e1bbe4055b9780f36daa.json",
+      "sha256": "e6418ce077f04c9364c1a7d89f1324a595c16cc659a0339190e50433163fd4dc",
+      "size_bytes": 1531,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/kernel_998bf430d821a8313aa4866f81add52bb9bf79d25a05e1bbe4055b9780f36daa.npy",
+      "sha256": "9f7ed35d2ef498e167e3d2b69c074aefa57586275cf8af3a3da3459389ae3d14",
+      "size_bytes": 320128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/kernel_a134177bc8e0792dc0859d06121b7c1f856d7d25c0545dc16d6745b2bcfcc735.json",
+      "sha256": "5e7c9c6aa6c15a5a37a91fe5ae903b7017deb9266991a90fc80931717b7410d9",
+      "size_bytes": 1531,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/kernel_a134177bc8e0792dc0859d06121b7c1f856d7d25c0545dc16d6745b2bcfcc735.npy",
+      "sha256": "f7534db652d3525f21a4df52716034c5f9f0b7c67562c611ff1f2e5fe5d85be6",
+      "size_bytes": 320128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/kernel_a83a956db241c5bf5cc8649758d32b6fa377a8c74bc2d1561f75023e0585d98a.json",
+      "sha256": "b9820b3cdc1c7b1334dc5489696d5d4da6e1bf89fb9ee8f6572d85efbab9eaea",
+      "size_bytes": 349,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/kernel_a83a956db241c5bf5cc8649758d32b6fa377a8c74bc2d1561f75023e0585d98a.npy",
+      "sha256": "6c6a9946459b42b2221209dd9aee7745f7c5b8fd82b5d6bbc897c73b40e6f02b",
+      "size_bytes": 320128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/kernel_ac2917de841f878e5eeeaa2e9cd5dd8a7b711d8125074176e9d176c6ca17417b.json",
+      "sha256": "268b6ab963e16cc31491721aaf8d31ecf7094715f3a6cd95b722f7a5d6e2a4a6",
+      "size_bytes": 1531,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/kernel_ac2917de841f878e5eeeaa2e9cd5dd8a7b711d8125074176e9d176c6ca17417b.npy",
+      "sha256": "a4f59d485f5783e63c45eb130242ec845429a109f390fb4ff4241ca8e22090bf",
+      "size_bytes": 320128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/kernel_e03f35579c870021335e931d5ebe168ab8c6f4597747aa89a5a4d8244c07a149.json",
+      "sha256": "993926a874fca97f58fcf28681ae216056b078ab6b0d36cc0761a3ba8c852e1a",
+      "size_bytes": 363,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/kernel_e03f35579c870021335e931d5ebe168ab8c6f4597747aa89a5a4d8244c07a149.npy",
+      "sha256": "4dc8efeaea33c5ade29641f19ab0757966684eaca2d6c2a9fc072bdd6df8953e",
+      "size_bytes": 320128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/kernel_f4045a446614908b388b27cd4f7596b23f589be97f605b818d0d92a78455ec46.json",
+      "sha256": "c26b3c18124cd16db1054b136c6ce787790e343ffe4a3e5996a784e710195df2",
+      "size_bytes": 345,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/kernel_f4045a446614908b388b27cd4f7596b23f589be97f605b818d0d92a78455ec46.npy",
+      "sha256": "bc04b11ceb514b346bd4ff1a56a4f9c93b4b89d11acb093762736013a39df879",
+      "size_bytes": 320128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/kernel_f8b831a1b4564fb7e85f558ec7bdcb7949e5def303c60ce08f1cde94f80bcd8c.json",
+      "sha256": "ededd9f21d6f8234b4e23def6b3c60e584fe6a68c539a2c9a5e8b43681330f60",
+      "size_bytes": 338,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/kernel_f8b831a1b4564fb7e85f558ec7bdcb7949e5def303c60ce08f1cde94f80bcd8c.npy",
+      "sha256": "013c8023efacfb5abed431a9e4cde2060325f620cc69b4af95ffbc5a51051cff",
+      "size_bytes": 32000128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_04454b603212ab7a962a86882be41160aa0237fdb69b5994682d04868a8698ac.json",
+      "sha256": "418b584d16ccb88cff78c82ce6d3ead0da8151515d4f42f529684f0b7b1d89ca",
+      "size_bytes": 1784,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_04454b603212ab7a962a86882be41160aa0237fdb69b5994682d04868a8698ac.npy",
+      "sha256": "d313e937ddbbb8ce919487b2ab152995dc670008fe76979b7512ba33895a6d2c",
+      "size_bytes": 51328,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_04454b603212ab7a962a86882be41160aa0237fdb69b5994682d04868a8698ac.partial.json",
+      "sha256": "3fd34a837a3d677de5fd8634db067302214b5ca233c760dbe016144bf66454e3",
+      "size_bytes": 125,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_0cf40665c2c76a827dff4e09c950d27373252fbd44e05dba7ec59d43ab689dd2.json",
+      "sha256": "a59b44415399549843129af2946b6d0bdb15575170b61ea748091e5fcab04a74",
+      "size_bytes": 608,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_0cf40665c2c76a827dff4e09c950d27373252fbd44e05dba7ec59d43ab689dd2.npy",
+      "sha256": "1e94f0e6c661f5592a5330f025c7091acb74d2b795dae1edb2f32948fe1ee700",
+      "size_bytes": 2560128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_0cf40665c2c76a827dff4e09c950d27373252fbd44e05dba7ec59d43ab689dd2.partial.json",
+      "sha256": "599c5eaa69c39f07f475af76b04d4a073aa5faea6bf801157fc25d8132b7489b",
+      "size_bytes": 134,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_0d43337df109646183ebf7b9ba40ec171e845dfcce3c2ef97a014d5ebe0ba81f.json",
+      "sha256": "3021ae97cfc7307761ee3b1c5a349ecb5ad1de82c1baf4e4a988cdc40d6ef02f",
+      "size_bytes": 1784,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_0d43337df109646183ebf7b9ba40ec171e845dfcce3c2ef97a014d5ebe0ba81f.npy",
+      "sha256": "ec276066af8fcb46ca4b1e8b1798e0ebcf7a340178233507a6ae5ea5491e2304",
+      "size_bytes": 51328,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_0d43337df109646183ebf7b9ba40ec171e845dfcce3c2ef97a014d5ebe0ba81f.partial.json",
+      "sha256": "17cd93d6aeb18bbc88d45f1cbe7a59b64404eb0215d76cb76cdb54bd473cced4",
+      "size_bytes": 125,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_1799a15532198b10e6f0b52f678b5d09d6704b42b736835f2c17a9a6ce1702e4.json",
+      "sha256": "bf5905223937140f6d8489b98ddd56ea665137a63d8989ae90f341721b0b4519",
+      "size_bytes": 601,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_1799a15532198b10e6f0b52f678b5d09d6704b42b736835f2c17a9a6ce1702e4.npy",
+      "sha256": "3f162504a4be2af415fc50cb607edc4169000708e864de5f466ec2b6780544cb",
+      "size_bytes": 2560128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_1799a15532198b10e6f0b52f678b5d09d6704b42b736835f2c17a9a6ce1702e4.partial.json",
+      "sha256": "b24a755d101bba500625c0265269c08b0ba8e4bcf357ccef7fdd5efd4260398b",
+      "size_bytes": 134,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_2ca757119371aa7e244e4c6f6ccd6cb302eb4e1ce2fe502a66a5d29be82f8ca8.json",
+      "sha256": "55fe2dadb21edbf675c8e83674e1624fd3c05addcddba7131bd9582e1c6c5d7c",
+      "size_bytes": 1788,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_2ca757119371aa7e244e4c6f6ccd6cb302eb4e1ce2fe502a66a5d29be82f8ca8.npy",
+      "sha256": "e5954b31d60c1987517c4a9d32665e50774eca67628f96efbaa8fc4895d8995e",
+      "size_bytes": 2560128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_2ca757119371aa7e244e4c6f6ccd6cb302eb4e1ce2fe502a66a5d29be82f8ca8.partial.json",
+      "sha256": "717f176d28fa5d3721cf9db99472956dbc23c6e6591e8c5520fbaf85b92532cb",
+      "size_bytes": 134,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_34c882e0eea32efba7e147ba9d050d0d702b0c05ea0de48b61012514cb3ddc2f.json",
+      "sha256": "ca3b4c0d89a3b17dba9bad9ad194e6aedc631829bbd824b13b858698d11b7c3c",
+      "size_bytes": 599,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_34c882e0eea32efba7e147ba9d050d0d702b0c05ea0de48b61012514cb3ddc2f.npy",
+      "sha256": "3a32cadcf4b4c2e4b5898cc0c58b59af78f4349f9534a2e6900b4a9b0a732c4f",
+      "size_bytes": 2560128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_34c882e0eea32efba7e147ba9d050d0d702b0c05ea0de48b61012514cb3ddc2f.partial.json",
+      "sha256": "38d4607b0092a9e7f2f4330b4bc0d06d7f31733a4b639ad26d193e71bfd0c78d",
+      "size_bytes": 134,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_408a62698d072f679ee2a7e5e46ae3b81284536b66547721e4c4bd913d8bac91.json",
+      "sha256": "9a56f849eaf96b7f968623d96490388df3a8982c7f0e8984531321a35dfadf6f",
+      "size_bytes": 1784,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_408a62698d072f679ee2a7e5e46ae3b81284536b66547721e4c4bd913d8bac91.npy",
+      "sha256": "aeedcfad679a8cf13c1e5c5c7e683f02be73b4d424070350d20abd1c38d17f68",
+      "size_bytes": 51328,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_408a62698d072f679ee2a7e5e46ae3b81284536b66547721e4c4bd913d8bac91.partial.json",
+      "sha256": "1162ab95f1d252a2c2894d815868767fbb4cd4d97a64ffb443666c88208b66aa",
+      "size_bytes": 125,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_4493d97dfd1c6614f4ef543cbd98b73abcf7ce38ce466b5386b77854aa5b0e4c.json",
+      "sha256": "7115dc076e502689d7bacf12493178a1da53f3ed66a9b17d45c1330cdeb159a9",
+      "size_bytes": 595,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_4493d97dfd1c6614f4ef543cbd98b73abcf7ce38ce466b5386b77854aa5b0e4c.npy",
+      "sha256": "8c5fd85d0a209f75228f23504cb8bc7310ce442c2fac524d56df572a54793de7",
+      "size_bytes": 51328,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_4493d97dfd1c6614f4ef543cbd98b73abcf7ce38ce466b5386b77854aa5b0e4c.partial.json",
+      "sha256": "85395f7527edfe895e00f42aa7d4781fb191d56f2f58abb9dd8ca68171146080",
+      "size_bytes": 125,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_4b5d6bf56665f60002ed9d9a0198c364ebb7a6c6e191dc8d6ea39c078332de23.json",
+      "sha256": "cea36b7d39cd2995631ca4276c8a02a54f6908930881241daf0ca5aea4ea7489",
+      "size_bytes": 1788,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_4b5d6bf56665f60002ed9d9a0198c364ebb7a6c6e191dc8d6ea39c078332de23.npy",
+      "sha256": "05cf28632856ae5c23d624088e706943aabf3b8e725d39a6e9127a6b02a751ec",
+      "size_bytes": 2560128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_4b5d6bf56665f60002ed9d9a0198c364ebb7a6c6e191dc8d6ea39c078332de23.partial.json",
+      "sha256": "e15a1dc5134fad3454efb471647902d5e363ae995ce88643d32acc964d010963",
+      "size_bytes": 134,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_51bf23ccd746e3faae058c6343bad7c1c21e9e1e1fe7fe202f23b39a28e4a684.json",
+      "sha256": "85351d2c2707cc68c02aec061a2de4f4103dcbfb631e7e75d43a9265f9260c1d",
+      "size_bytes": 1788,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_51bf23ccd746e3faae058c6343bad7c1c21e9e1e1fe7fe202f23b39a28e4a684.npy",
+      "sha256": "2af40e920bc47ed53f84a50565f2f3d3d84d7ff9dd42c4b72e2a06c9fef68bb1",
+      "size_bytes": 2560128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_51bf23ccd746e3faae058c6343bad7c1c21e9e1e1fe7fe202f23b39a28e4a684.partial.json",
+      "sha256": "6982faa1c6fce22852f21cc781ed0fe6a8f109d5595a2ddd767b53efe0fe6a75",
+      "size_bytes": 134,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_8c4a61adb0b06390822cb440a9085b481f112e9a3ec349fb8773e38ec4a15fc9.json",
+      "sha256": "978cf397d9a2c5e5a80705c25dbb9da8b1a26df31b53def58e646d253face38c",
+      "size_bytes": 597,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_8c4a61adb0b06390822cb440a9085b481f112e9a3ec349fb8773e38ec4a15fc9.npy",
+      "sha256": "f1972f8052910dded2c580ccc44d5abd968b1c3678c2407bc0b796fce952ea5f",
+      "size_bytes": 51328,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_8c4a61adb0b06390822cb440a9085b481f112e9a3ec349fb8773e38ec4a15fc9.partial.json",
+      "sha256": "f21df91c1f0e442efea27d778ba5fa7263733e60d8a29bc71e5a9ab305b6aec0",
+      "size_bytes": 125,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_8eb47baa731cdd372a1da0d4f8c10b223072441213bacd331a7bc4a4ab25c12b.json",
+      "sha256": "cd4b0f7687053ac11eadbe5e700c76b934996fbfbf01d0176511076e60e58ee0",
+      "size_bytes": 604,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_8eb47baa731cdd372a1da0d4f8c10b223072441213bacd331a7bc4a4ab25c12b.npy",
+      "sha256": "2b7d8dfea23669c25a8233a68877b6a1c04ad56da3ad93547272c39aa2d87d5d",
+      "size_bytes": 51328,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_8eb47baa731cdd372a1da0d4f8c10b223072441213bacd331a7bc4a4ab25c12b.partial.json",
+      "sha256": "aed2830302f15de57303130b0b039dd73c5df1f7473b333733872a07b00ac83e",
+      "size_bytes": 125,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_907ef279f927361c6ac099da7c15c513c14fce0a1333ed0839276fd97a9143ce.json",
+      "sha256": "210638d5a7429a3cb481493e77ac17d89896c06f5cfa9f976b1c84b0e8eda452",
+      "size_bytes": 590,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_907ef279f927361c6ac099da7c15c513c14fce0a1333ed0839276fd97a9143ce.npy",
+      "sha256": "015d657b12e40f29bcdc0723c950ec7e251b0fd804f2912330b5dedbf8aa5846",
+      "size_bytes": 128128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_907ef279f927361c6ac099da7c15c513c14fce0a1333ed0839276fd97a9143ce.partial.json",
+      "sha256": "17860826825cd1181fcebd74781c404e44a1a9b57ac7c05e6807401c5df204a5",
+      "size_bytes": 125,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_9c1cc72df56d4d850281ea457764797eacc5aea88b4d3bb59a7d269e8ecbce45.json",
+      "sha256": "f648bd6a4e73ec4771e2f6280c5c1632cb33dd4a2c147c8ae9f2a8d32412db1a",
+      "size_bytes": 595,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_9c1cc72df56d4d850281ea457764797eacc5aea88b4d3bb59a7d269e8ecbce45.npy",
+      "sha256": "75796ab25fcfa58af5a4262a0f92f9f2c2a113807dabf3253fb482434c41d1fe",
+      "size_bytes": 51328,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_9c1cc72df56d4d850281ea457764797eacc5aea88b4d3bb59a7d269e8ecbce45.partial.json",
+      "sha256": "1f84ffa0c8a75f75e46ff92defa02b9259c420ea6512b90c4ffbfba16b88850f",
+      "size_bytes": 125,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_9eb7652f1b608f0a49d4bb57f44107292faf8ebf3db32f7cb4a41dc8465ec43b.json",
+      "sha256": "6b5f075fc645d49f958b0c96a72c261ec1898f8f103079fdc82bef6547026a45",
+      "size_bytes": 592,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_9eb7652f1b608f0a49d4bb57f44107292faf8ebf3db32f7cb4a41dc8465ec43b.npy",
+      "sha256": "2b9c31da17921a49dd3ff4508e2b9876d36349b1cd224435c7373fc383045dd5",
+      "size_bytes": 512128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_9eb7652f1b608f0a49d4bb57f44107292faf8ebf3db32f7cb4a41dc8465ec43b.partial.json",
+      "sha256": "2c064645cf8dd2c61f2179001b7829fb2e79a7258af77133cab5aa9dd1ac7078",
+      "size_bytes": 127,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_a149e03d59b64ea25c0a23d79bd5138d6f0bd2f741c46420de495d1cb4fb71c2.json",
+      "sha256": "e0c357648a8acaa0d689e1e8eaf871c812e80bc7380cd6ecc9109a97e390ae70",
+      "size_bytes": 599,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_a149e03d59b64ea25c0a23d79bd5138d6f0bd2f741c46420de495d1cb4fb71c2.npy",
+      "sha256": "7a9afc736b5d1276375e065200f211a70e7d7fcf3bb2498fc36ceab7bc3804a6",
+      "size_bytes": 2560128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_a149e03d59b64ea25c0a23d79bd5138d6f0bd2f741c46420de495d1cb4fb71c2.partial.json",
+      "sha256": "cc5be748e83d1717aafc3a4942e97f872b4e31e19fc2273e42cd3354e76c7023",
+      "size_bytes": 134,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_ac3f8e2ef2193c3982693c7b88549be6acbea1c508d319043ca840573e7f9bb7.json",
+      "sha256": "3e3c6673dc2c79ba34fd54e2ab387b717a469f4bd7a8c73b730d990a8d1a4705",
+      "size_bytes": 1784,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_ac3f8e2ef2193c3982693c7b88549be6acbea1c508d319043ca840573e7f9bb7.npy",
+      "sha256": "c413e0980193dd625940533c459fc9767867a544c55feb8bff521da20203a830",
+      "size_bytes": 51328,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_ac3f8e2ef2193c3982693c7b88549be6acbea1c508d319043ca840573e7f9bb7.partial.json",
+      "sha256": "7a4d5405ac3b72a5c54485b66101a8f873a7d7bc62d34ea845443d24939bcbdd",
+      "size_bytes": 125,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_b9201af6a885ea2a29278ca051f45a2e3d7a0ddacb1fae9e7b10fcaadb61561a.json",
+      "sha256": "b7fabdcfae518759792b62c5f2b49042e3a291f4e20757dacf212d5775164552",
+      "size_bytes": 594,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_b9201af6a885ea2a29278ca051f45a2e3d7a0ddacb1fae9e7b10fcaadb61561a.npy",
+      "sha256": "1e94f0e6c661f5592a5330f025c7091acb74d2b795dae1edb2f32948fe1ee700",
+      "size_bytes": 2560128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_b9201af6a885ea2a29278ca051f45a2e3d7a0ddacb1fae9e7b10fcaadb61561a.partial.json",
+      "sha256": "79dfd461ecff7003ec92f53b03e29ca720c614d352733e24d26c3ae92f5220b6",
+      "size_bytes": 134,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_c2c9350d4bef046056bc9de314d3ee9fc8e7868a88423a68e8ca852e13229629.json",
+      "sha256": "d9927924f7e0c8f196520a448118177a8eb514cf363abda13b28b2a9f8407bf3",
+      "size_bytes": 1788,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_c2c9350d4bef046056bc9de314d3ee9fc8e7868a88423a68e8ca852e13229629.npy",
+      "sha256": "d0493cc60d35556df8abcb8797cb290bae590b583df96d61f0afc4e86ce2c517",
+      "size_bytes": 2560128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_c2c9350d4bef046056bc9de314d3ee9fc8e7868a88423a68e8ca852e13229629.partial.json",
+      "sha256": "b326c50f28e97dde2170075b1aabe3dda1dbb9d9d72d82652ca17c697e11c1e8",
+      "size_bytes": 134,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_c8d6eab0b5bdba4b4d15e0c79925f8c3c66da31c73726e953bc0d3e09ccc2a41.json",
+      "sha256": "104a2b4370223e2354b1c5ca3db874839fde53a121fcbb7a704246f0831ef1ab",
+      "size_bytes": 1784,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_c8d6eab0b5bdba4b4d15e0c79925f8c3c66da31c73726e953bc0d3e09ccc2a41.npy",
+      "sha256": "922daa9ec3c38ba733bb22104b804f9dde37ae6df972293f0b5e14c964534c79",
+      "size_bytes": 51328,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_c8d6eab0b5bdba4b4d15e0c79925f8c3c66da31c73726e953bc0d3e09ccc2a41.partial.json",
+      "sha256": "beaf09c6ed3ca36df448de2db0cbdfae745d6187b4bcf5b0ebcf92723254a96e",
+      "size_bytes": 125,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_cbc6e2339ee2aa7644c136f383ec9717ef23e7da057dacb54f97517b5dd89c75.json",
+      "sha256": "0e43eda35e98a709b10afb467ed16a6de3a50c1c6daadcd784f6c694076ac079",
+      "size_bytes": 599,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_cbc6e2339ee2aa7644c136f383ec9717ef23e7da057dacb54f97517b5dd89c75.npy",
+      "sha256": "f410a7988fa4965ade16068b668626f217f63cbf7f74f7f6d541272ad1a4a1c8",
+      "size_bytes": 2560128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_cbc6e2339ee2aa7644c136f383ec9717ef23e7da057dacb54f97517b5dd89c75.partial.json",
+      "sha256": "6225e7adcafc88762d6bc2d045d5f831d1fd48439529eb6da046adfb331c38fd",
+      "size_bytes": 134,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_d45fdad7047b24fa577f32899e1b29ab7efcb1c348cc87a9ed84db593392ffc3.json",
+      "sha256": "2945592790fb44bdf521ef035aef0279502fedb2a42e6d1ec6cf2fb0cef257a9",
+      "size_bytes": 592,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_d45fdad7047b24fa577f32899e1b29ab7efcb1c348cc87a9ed84db593392ffc3.npy",
+      "sha256": "f5f2ebcc545eb3ef0eedb9176ed9c02bfd403fe71135129f76bf9126b26ee48a",
+      "size_bytes": 256128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_d45fdad7047b24fa577f32899e1b29ab7efcb1c348cc87a9ed84db593392ffc3.partial.json",
+      "sha256": "dadd2a7ef2be1c75fe5bb6e449fee4260c03b4bb3fbaa5a92380281806ae49ba",
+      "size_bytes": 127,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_e8907e4a476e43e731d4973014047e5ae515b372c3b398ee7019507c8efd2b78.json",
+      "sha256": "3348ae704ea2a605c5229d1c580f1c86d3a70e5520b693ec6389602ca9830da5",
+      "size_bytes": 590,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_e8907e4a476e43e731d4973014047e5ae515b372c3b398ee7019507c8efd2b78.npy",
+      "sha256": "2b7d8dfea23669c25a8233a68877b6a1c04ad56da3ad93547272c39aa2d87d5d",
+      "size_bytes": 51328,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_e8907e4a476e43e731d4973014047e5ae515b372c3b398ee7019507c8efd2b78.partial.json",
+      "sha256": "2ba292248acbc567e46b5768db024bac0464a4089a093e34228b784bdca96b00",
+      "size_bytes": 125,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_ec0a5814da474bff1f36e711ec0fb5f31e39528b0d184117ec0dd814683328d4.json",
+      "sha256": "ce26d47d06f11bf995971e98fe6b96d033a4991d46b4388871af3cfc62d79e29",
+      "size_bytes": 595,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_ec0a5814da474bff1f36e711ec0fb5f31e39528b0d184117ec0dd814683328d4.npy",
+      "sha256": "98ad081fd256724213d0bcf4aade8205ad30b8049a9d330b725de85e48b10a5b",
+      "size_bytes": 51328,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_ec0a5814da474bff1f36e711ec0fb5f31e39528b0d184117ec0dd814683328d4.partial.json",
+      "sha256": "01802d5a067667e3d3004d510526274b1eac108eba92145aeae35ab871d4940a",
+      "size_bytes": 125,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_f0352b3add2e3fa7319f6cbc9e8f7c085925e59c32470703668b2e5bb0474b16.json",
+      "sha256": "136ac193aa1c768a1d1e5269aa07a57f8abcc2fe965d5a4a0b3b7eab6c6f8a45",
+      "size_bytes": 1788,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_f0352b3add2e3fa7319f6cbc9e8f7c085925e59c32470703668b2e5bb0474b16.npy",
+      "sha256": "e86ea1e0491172d476ed3165ade42a1d22c14371c4f9d8e39293f5f61335d538",
+      "size_bytes": 2560128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_f0352b3add2e3fa7319f6cbc9e8f7c085925e59c32470703668b2e5bb0474b16.partial.json",
+      "sha256": "9328f2b079f51d5df15378923ca0c2e9fd772ade284c4014c5693ead360a53f0",
+      "size_bytes": 134,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/experiment_catalog.json",
+      "sha256": "47b4041a208cd05d34b48c9c2d1182ea31764b96a835117a18a71cf7e8366a69",
+      "size_bytes": 20203,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/experiment_registry.csv",
+      "sha256": "7843046750eeffed22a33aa7219026200ad5f4711062714db7746c0afe65e14e",
+      "size_bytes": 81821,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/experiment_registry.json",
+      "sha256": "2460272c9d7aca2bb5fffa980d75525fffb872e8bcbe566ca2ac7c7177e62710",
+      "size_bytes": 129808,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/experiment_summary.json",
+      "sha256": "cd54e6776e2fd6bf1486121a5850866d8ee56de22bc6d104e2d552a7d2272e57",
+      "size_bytes": 1699,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_a/A_ORIGINAL_N1000_SEED20261212_QSVC/config.yaml",
+      "sha256": "2d6ae7269cb714a6d648e4737659cd7373954d1c9075572411dad9e66917054e",
+      "size_bytes": 778,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_a/A_ORIGINAL_N1000_SEED20261212_QSVC/predictions.npz",
+      "sha256": "723e43868c0661c955e4b63631f3c6553a51411e05fde9124782fff9fa246450",
+      "size_bytes": 339856,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_a/A_ORIGINAL_N1000_SEED20261212_QSVC/result.json",
+      "sha256": "e3ee314055ea92bea957091fbbf2d2cc16ff212448baff4d6ad5088a97e3f059",
+      "size_bytes": 4476,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_a/A_ORIGINAL_N1000_SEED20261212_QSVC/training_kernel.npy",
+      "sha256": "34c188359e47658d9fd92259591efe9a578a46af4577ab30b1a0bb7c1b18c512",
+      "size_bytes": 8000128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_a/A_ORIGINAL_N1000_SEED20261212_RBF/config.yaml",
+      "sha256": "2d6ae7269cb714a6d648e4737659cd7373954d1c9075572411dad9e66917054e",
+      "size_bytes": 778,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_a/A_ORIGINAL_N1000_SEED20261212_RBF/predictions.npz",
+      "sha256": "521133de9441508f36d37d6c2db65021ba30cdf3a255b491a926a7db0ef197be",
+      "size_bytes": 338925,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_a/A_ORIGINAL_N1000_SEED20261212_RBF/result.json",
+      "sha256": "0c4bc133593d84c05daa1cef5424ae08559a3353f2187b130dd87fd287dcb195",
+      "size_bytes": 5499,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_a/A_ORIGINAL_N2000_SEED20261212_QSVC/config.yaml",
+      "sha256": "71f7534ee2a00d4972c3114498216cd62358b937e652591956563c5084e19b85",
+      "size_bytes": 778,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_a/A_ORIGINAL_N2000_SEED20261212_QSVC/predictions.npz",
+      "sha256": "b866e12f024f93057afe2ca717915b4fc43e6a8181c025bfa809eba179322157",
+      "size_bytes": 363821,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_a/A_ORIGINAL_N2000_SEED20261212_QSVC/result.json",
+      "sha256": "85c79af9106e649d3881cff0f7ea6dcae6c4e34461f9ffea62e934c5aebd49a3",
+      "size_bytes": 4460,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_a/A_ORIGINAL_N2000_SEED20261212_QSVC/training_kernel.npy",
+      "sha256": "013c8023efacfb5abed431a9e4cde2060325f620cc69b4af95ffbc5a51051cff",
+      "size_bytes": 32000128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_a/A_ORIGINAL_N2000_SEED20261212_RBF/config.yaml",
+      "sha256": "71f7534ee2a00d4972c3114498216cd62358b937e652591956563c5084e19b85",
+      "size_bytes": 778,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_a/A_ORIGINAL_N2000_SEED20261212_RBF/predictions.npz",
+      "sha256": "8112497057e5738ed106080fb2f71ef4468f7c765511eab5896136a55da22034",
+      "size_bytes": 362758,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_a/A_ORIGINAL_N2000_SEED20261212_RBF/result.json",
+      "sha256": "4b1493b48535d25a12386603094aea95bb6fbde324ba657db8eda5779876b52d",
+      "size_bytes": 5658,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_a/A_ORIGINAL_N200_SEED20261212_QSVC/config.yaml",
+      "sha256": "a51b267e794b2c31863b43cdbcad8177391c1288ad8f495c7bcfbf3f47589153",
+      "size_bytes": 777,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_a/A_ORIGINAL_N200_SEED20261212_QSVC/predictions.npz",
+      "sha256": "f4e0cc158edbd942d5ae5aa2ca3a11b627a6396a3a54eaf28e0b3d3dfe1c4c13",
+      "size_bytes": 321009,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_a/A_ORIGINAL_N200_SEED20261212_QSVC/result.json",
+      "sha256": "49e29f2005f296a8dca9cca22b649e227b787d79a223e5e48853bdd69d909bcf",
+      "size_bytes": 4485,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_a/A_ORIGINAL_N200_SEED20261212_QSVC/training_kernel.npy",
+      "sha256": "4dc8efeaea33c5ade29641f19ab0757966684eaca2d6c2a9fc072bdd6df8953e",
+      "size_bytes": 320128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_a/A_ORIGINAL_N200_SEED20261212_RBF/config.yaml",
+      "sha256": "a51b267e794b2c31863b43cdbcad8177391c1288ad8f495c7bcfbf3f47589153",
+      "size_bytes": 777,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_a/A_ORIGINAL_N200_SEED20261212_RBF/predictions.npz",
+      "sha256": "4dcf2b96dc098d8e52c740ba6a1427314b064cd8ea8d1f060ce201f398ec43a0",
+      "size_bytes": 319304,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_a/A_ORIGINAL_N200_SEED20261212_RBF/result.json",
+      "sha256": "a2c145689f29781fdeff3efeb11e6f7a7e362c8e744fc575e18b7a641874ee9c",
+      "size_bytes": 5663,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_a/A_ORIGINAL_N500_SEED20261212_QSVC/config.yaml",
+      "sha256": "4769c1480e653b0f00f903d891b337f4003e782e7e9192be9671863a35040cf0",
+      "size_bytes": 777,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_a/A_ORIGINAL_N500_SEED20261212_QSVC/predictions.npz",
+      "sha256": "006c1d701a1faf8ecb74ae9a0ee77a31282c53df0c54a9b3e6206678c04a09d4",
+      "size_bytes": 328174,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_a/A_ORIGINAL_N500_SEED20261212_QSVC/result.json",
+      "sha256": "bdfb8f8ea4145cbcb67256afd36d05cee77c8c9afa4835853f5aaf4d08969489",
+      "size_bytes": 6387,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_a/A_ORIGINAL_N500_SEED20261212_QSVC/training_kernel.npy",
+      "sha256": "56ee198c1d0fcdd3ac808637dbe0e306bf717975367858802ef533235fae6819",
+      "size_bytes": 2000128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_a/A_ORIGINAL_N500_SEED20261212_RBF/config.yaml",
+      "sha256": "4769c1480e653b0f00f903d891b337f4003e782e7e9192be9671863a35040cf0",
+      "size_bytes": 777,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_a/A_ORIGINAL_N500_SEED20261212_RBF/predictions.npz",
+      "sha256": "0a1440de66c7ed0e804ba711f70d71137f293586cc48c709e8c4d517e4988adc",
+      "size_bytes": 326642,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_a/A_ORIGINAL_N500_SEED20261212_RBF/result.json",
+      "sha256": "015fa2457045308dcffbe5701113431dcefe7ca0ce5c93590504ea2a291fdf16",
+      "size_bytes": 5647,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_a/stage_report.md",
+      "sha256": "0d29aaa47e1638fc987265ec919abe9a9bdcf0a3f28251acde45c9ec07430e67",
+      "size_bytes": 255,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_a/training_size_comparison.csv",
+      "sha256": "5d46ef992ec472cbaf5bbf5c76d7def6bb5092508f5c0b626a96b459fbc62d90",
+      "size_bytes": 2101,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_a/training_size_comparison.json",
+      "sha256": "d4f1505b63a261982e7b89ab9602ae645d297ba8c6439676c9cdb6bfff977d0d",
+      "size_bytes": 5447,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_HYBRID_D4_N200_ENCODER/config.yaml",
+      "sha256": "22e8dc5dd4fee22bb47cee2bcdf5c9c1fb54cf5b94dc2fd81f101dc066307f84",
+      "size_bytes": 909,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_HYBRID_D4_N200_ENCODER/result.json",
+      "sha256": "f27f40053c43ca6bd7b47a68b82eaf01b593232fa5a2de530b131ed76bb628ef",
+      "size_bytes": 14464,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_HYBRID_D4_N200_QSVC/config.yaml",
+      "sha256": "2384080046763a0dd8685d835e8b70bb1c3f2b8cab492e505a0796273fead03e",
+      "size_bytes": 1223,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_HYBRID_D4_N200_QSVC/predictions.npz",
+      "sha256": "dc0fda80e9d7eabf48e8dd8f6a47824b881f8c1038fa12b64d8a69373748fefc",
+      "size_bytes": 626101,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_HYBRID_D4_N200_QSVC/result.json",
+      "sha256": "d94ec5bdc197b99751fe4609f6ce6772164038b3660fe8c406a2a3f47b3c91cb",
+      "size_bytes": 5924,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_HYBRID_D4_N200_QSVC/training_kernel.npy",
+      "sha256": "83ee6f8f4efdabf74e7830e693d4504b336f78c599b046678657f13b8234cf7f",
+      "size_bytes": 320128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_HYBRID_D4_N200_RBF/config.yaml",
+      "sha256": "39501d5739fbe4e512d8268472d24ef6b9feea2a1537f7ec7895979fc9462f1b",
+      "size_bytes": 1091,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_HYBRID_D4_N200_RBF/predictions.npz",
+      "sha256": "e300ebe6a1961938682777762f1fd2f0a3935bdd15a4f6366a11a5f12ea65fb9",
+      "size_bytes": 624474,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_HYBRID_D4_N200_RBF/rbf_model.joblib",
+      "sha256": "c067e3a60511df1c9c89c24baaf350779da73fd18eda9ca7365817ae0dbd1676",
+      "size_bytes": 3691,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_HYBRID_D4_N200_RBF/result.json",
+      "sha256": "9c26407e4008527e350d376a2039294882367efbd89e7d537e3d25722f3fe829",
+      "size_bytes": 6677,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_HYBRID_D8_N200_ENCODER/config.yaml",
+      "sha256": "a7e0f799fc0ffaf3b25c5b948919f3e434a6b7e4890da82638a7d77328bc42d0",
+      "size_bytes": 909,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_HYBRID_D8_N200_ENCODER/result.json",
+      "sha256": "8596abaff864f091414cbaef4e502e8ff7a7df1f86bedf30b87fe3a23d4a1545",
+      "size_bytes": 13628,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_HYBRID_D8_N200_QSVC/config.yaml",
+      "sha256": "a3ef2afc32c58edceabe8ec7d37b592d9f5bcf1ae329207830f1fe3f54e89057",
+      "size_bytes": 1238,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_HYBRID_D8_N200_QSVC/predictions.npz",
+      "sha256": "ff4e659f2c50a1c8ac28cd83903b1fa218362d880f5c83f44848f92c8772e929",
+      "size_bytes": 624435,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_HYBRID_D8_N200_QSVC/result.json",
+      "sha256": "70430b086322743f91c2cacb10cbd625318dd48e9d18d096619c22fde3cc6af8",
+      "size_bytes": 5943,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_HYBRID_D8_N200_QSVC/training_kernel.npy",
+      "sha256": "a4f59d485f5783e63c45eb130242ec845429a109f390fb4ff4241ca8e22090bf",
+      "size_bytes": 320128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_HYBRID_D8_N200_RBF/config.yaml",
+      "sha256": "b9de3679752fa1e53fffa9ff3f4ea73bafd0ba55efd846dd7b6d60c7c72105dc",
+      "size_bytes": 1106,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_HYBRID_D8_N200_RBF/predictions.npz",
+      "sha256": "699eb37aaae81bed4640f8cfab44706a7a35eb9914a857c2533ac8966ef08df0",
+      "size_bytes": 623843,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_HYBRID_D8_N200_RBF/rbf_model.joblib",
+      "sha256": "809bd63457ee689557799a6ae251c305d8c360f9cdbffd31c22361851fac10ca",
+      "size_bytes": 3899,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_HYBRID_D8_N200_RBF/result.json",
+      "sha256": "1f2ce598f5c87678dce021d7e6223bfcea3263f488ea2581ec75751606037533",
+      "size_bytes": 6827,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_PCA_D4_N200_QSVC/config.yaml",
+      "sha256": "eb521fb0ba86d7e530858a8a27b38511239f2f59fd8acb5c2994a5545ac00ae7",
+      "size_bytes": 1207,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_PCA_D4_N200_QSVC/predictions.npz",
+      "sha256": "bb500bfed1430a359ba8792a92a1527493ddc9f780211aee43f883d0531a944b",
+      "size_bytes": 628864,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_PCA_D4_N200_QSVC/result.json",
+      "sha256": "e8ea641c4fc4e01044d045c9a5beb95c3e19fd75f6396bd4119dc719cca6d6e2",
+      "size_bytes": 5872,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_PCA_D4_N200_QSVC/training_kernel.npy",
+      "sha256": "1b378a7cd71afec4800ec49177ab7d564d9967480fae487a23cc4d925e081129",
+      "size_bytes": 320128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_PCA_D4_N200_RBF/config.yaml",
+      "sha256": "8e65cde0b0ba62f7527c784022e6439989e193a2f043939f51f4c87047271f7b",
+      "size_bytes": 1075,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_PCA_D4_N200_RBF/predictions.npz",
+      "sha256": "6f779ebcc23b6c0c7f7ad0029217e7a6ced23b14bc736f0273cf8671724764ac",
+      "size_bytes": 627301,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_PCA_D4_N200_RBF/rbf_model.joblib",
+      "sha256": "55aa418ca726280d45148f0313d45ddf0055ebc47cff2173ea7ac5c8bb78d18d",
+      "size_bytes": 4795,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_PCA_D4_N200_RBF/result.json",
+      "sha256": "4f01745ce6c632dc36d1ab9407cb669cc4acc485f729706af5924d9cfe0cfb09",
+      "size_bytes": 6712,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_SUPERVISED_D4_N200_ENCODER/config.yaml",
+      "sha256": "be529507e6c2253f86b8b1e00602584ef40dea4a4459d93525a89a8989e75af7",
+      "size_bytes": 913,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_SUPERVISED_D4_N200_ENCODER/result.json",
+      "sha256": "de5ba62a76413095b634fe6a9db9978cd13b54b3c8dd310aa5a76a4b91b6cf0a",
+      "size_bytes": 13628,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_SUPERVISED_D4_N200_QSVC/config.yaml",
+      "sha256": "3802aee4fb10f128b9efd531505ab49cbaf034d049197b77a59d3d1f97b81293",
+      "size_bytes": 1231,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_SUPERVISED_D4_N200_QSVC/predictions.npz",
+      "sha256": "3e4df363176dc7c144d6415c969dba9f98987a636ca626a8544c80b752f7394a",
+      "size_bytes": 625576,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_SUPERVISED_D4_N200_QSVC/result.json",
+      "sha256": "77ba90770fa8712a3315241392efe19a46ece92e93f0dd0d048b5b6a2aa56ec8",
+      "size_bytes": 5956,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_SUPERVISED_D4_N200_QSVC/training_kernel.npy",
+      "sha256": "9f7ed35d2ef498e167e3d2b69c074aefa57586275cf8af3a3da3459389ae3d14",
+      "size_bytes": 320128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_SUPERVISED_D4_N200_RBF/config.yaml",
+      "sha256": "ff5f7f716b60ad8c3adf783a6bf3b6ab8eddc63e042b56fde111dcbf1bf16ff8",
+      "size_bytes": 1099,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_SUPERVISED_D4_N200_RBF/predictions.npz",
+      "sha256": "cb825205425d1185e004d15c20241933eb93cef7dc64af3b05ad70aad2d30d35",
+      "size_bytes": 623891,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_SUPERVISED_D4_N200_RBF/rbf_model.joblib",
+      "sha256": "f62b41c021cb9124303ac867b0e5d17e1bbe0aff936fe05343148db3ec606108",
+      "size_bytes": 3691,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_SUPERVISED_D4_N200_RBF/result.json",
+      "sha256": "61fedf1febd29b6c87e25c3aef7ffc9e0a03903a5e4097aa6b10b48d9d7722c0",
+      "size_bytes": 4828,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_SUPERVISED_D8_N200_ENCODER/config.yaml",
+      "sha256": "b7cb0aef4f056e2696bd67453f5e8a9862b6197ee0271e39f640fb43cd3dd486",
+      "size_bytes": 913,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_SUPERVISED_D8_N200_ENCODER/result.json",
+      "sha256": "6797af7dff301ddfeb70fc50db91c89935cd39755e13df3df77a08ffca476745",
+      "size_bytes": 13631,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_SUPERVISED_D8_N200_QSVC/config.yaml",
+      "sha256": "73684f5dcab37b90e1b7299cba7d20ab8628026e7b0ae493c220d981e1aafe20",
+      "size_bytes": 1246,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_SUPERVISED_D8_N200_QSVC/predictions.npz",
+      "sha256": "70ab81854a1856e82691e32eea97c38fc025f4e3b212d1c31485d04f70ba7e82",
+      "size_bytes": 621398,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_SUPERVISED_D8_N200_QSVC/result.json",
+      "sha256": "1b3ebfe431430a27aa82c4782544001a9d47a51c68a5e19d4be4248a96ad3583",
+      "size_bytes": 5977,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_SUPERVISED_D8_N200_QSVC/training_kernel.npy",
+      "sha256": "f7534db652d3525f21a4df52716034c5f9f0b7c67562c611ff1f2e5fe5d85be6",
+      "size_bytes": 320128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_SUPERVISED_D8_N200_RBF/config.yaml",
+      "sha256": "717649d98a0246665c233d302f4a5f11b36e2cd644b689417c4e2e236e676e59",
+      "size_bytes": 1114,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_SUPERVISED_D8_N200_RBF/predictions.npz",
+      "sha256": "9b6a7450c359a0c0044356a2aecc2abd6389bfeb1cfa82059cc920676234f43d",
+      "size_bytes": 621619,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_SUPERVISED_D8_N200_RBF/rbf_model.joblib",
+      "sha256": "9e917e004ce6ccda1d8ab1cf03922c7484439b88472426ded53d51807ebe5848",
+      "size_bytes": 4635,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_SUPERVISED_D8_N200_RBF/result.json",
+      "sha256": "b49bf6128c1d808547b9670078ae57a1659663f8735d54dee5ab8adc25e5f733",
+      "size_bytes": 6755,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/representation_comparison.csv",
+      "sha256": "409b87378d7268453ff5ddfa09bbe3152bb8beebc29cc970250a12eaf199385c",
+      "size_bytes": 3030,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/representation_comparison.json",
+      "sha256": "323f4a339eb26ef757e8095946bbbfac91be0005f279822a93e516c4ab6c3281",
+      "size_bytes": 7836,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/stage_report.md",
+      "sha256": "1fb2d1669651e379418ed245cb23f27a55aecc6516c5b6d23a69b151f02c33de",
+      "size_bytes": 257,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_c/C_C1_ZZ_ORIGINAL_FULL_R1/config.yaml",
+      "sha256": "5dcc956048d682792a4f03be3b118ff4697284732cdb500cbb362cf79ca9cd44",
+      "size_bytes": 1260,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_c/C_C1_ZZ_ORIGINAL_FULL_R1/predictions.npz",
+      "sha256": "f4e0cc158edbd942d5ae5aa2ca3a11b627a6396a3a54eaf28e0b3d3dfe1c4c13",
+      "size_bytes": 321009,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_c/C_C1_ZZ_ORIGINAL_FULL_R1/result.json",
+      "sha256": "17b4d480c0a9d7785de321a54a17b3034df55f11f3c8f85dd3460bd76b9ff902",
+      "size_bytes": 6954,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_c/C_C1_ZZ_ORIGINAL_FULL_R1/training_kernel.npy",
+      "sha256": "4dc8efeaea33c5ade29641f19ab0757966684eaca2d6c2a9fc072bdd6df8953e",
+      "size_bytes": 320128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_c/C_C2_ZZ_LINEAR_R1/config.yaml",
+      "sha256": "a630c902c38bfea65a8d30aeb41e68f7680c116bfd6ca0d5fad51d78c5f48932",
+      "size_bytes": 1251,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_c/C_C2_ZZ_LINEAR_R1/predictions.npz",
+      "sha256": "2acdc837501eae7d6d1f687693d8ee32ca950971580e48acec2c2cecb681b7b1",
+      "size_bytes": 320876,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_c/C_C2_ZZ_LINEAR_R1/result.json",
+      "sha256": "e6e95f0574d22a24105157c991b4c4318151d630709e17c196d51d841ff5d15e",
+      "size_bytes": 6905,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_c/C_C2_ZZ_LINEAR_R1/training_kernel.npy",
+      "sha256": "6c6a9946459b42b2221209dd9aee7745f7c5b8fd82b5d6bbc897c73b40e6f02b",
+      "size_bytes": 320128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_c/C_C4_ZZ_FULL_R2/config.yaml",
+      "sha256": "59f3777dafdad07097a3848632d5f7e5393369f68b354dc7e819e29185f6e856",
+      "size_bytes": 1251,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_c/C_C4_ZZ_FULL_R2/predictions.npz",
+      "sha256": "10f6bdb9c41ab0b6a885d6b918d5f5d2dd2e8e979161c6d9567fd600a3365f2f",
+      "size_bytes": 321049,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_c/C_C4_ZZ_FULL_R2/result.json",
+      "sha256": "1388d6e1c91117640a215880605635f1a74d76c41ba192c00c080c82f2bb196a",
+      "size_bytes": 6842,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_c/C_C4_ZZ_FULL_R2/training_kernel.npy",
+      "sha256": "1aaa0ad5350ef42692e36e6a615e9d841455fe393f5b389e48b9ca8826252986",
+      "size_bytes": 320128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_c/C_C5_RY_RZ_RING/config.yaml",
+      "sha256": "fae281e9694d95cccabbc3ad3bd0e7a5171b683b88691de22678a73d11008d66",
+      "size_bytes": 1205,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_c/C_C5_RY_RZ_RING/predictions.npz",
+      "sha256": "530b269fe46cf0faace5f3ce882a078e8cd706daf3b9c117888c115b5e74a439",
+      "size_bytes": 319700,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_c/C_C5_RY_RZ_RING/result.json",
+      "sha256": "ff7ff1ccc189440db065433b8842c4dd2a2ecf3e270f832668ad87541bc1c1a4",
+      "size_bytes": 6758,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_c/C_C5_RY_RZ_RING/training_kernel.npy",
+      "sha256": "bc04b11ceb514b346bd4ff1a56a4f9c93b4b89d11acb093762736013a39df879",
+      "size_bytes": 320128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_c/C_C6_REUPLOAD_2/config.yaml",
+      "sha256": "4e856b0b0c9eaf97888b7aca1647335ed85692f813bb25e02f3c8e419745321e",
+      "size_bytes": 1221,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_c/C_C6_REUPLOAD_2/predictions.npz",
+      "sha256": "1b15499d559e32f4a237c734d3fa6656c2399740e730019543b479fc208cbc70",
+      "size_bytes": 320397,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_c/C_C6_REUPLOAD_2/result.json",
+      "sha256": "588ce688545eb6a63660747559e67706605040ba45d60a488fb9e3ea9f0347dc",
+      "size_bytes": 6799,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_c/C_C6_REUPLOAD_2/training_kernel.npy",
+      "sha256": "9ab8e5c44cc33adf77f91d9544d83f95c16ff69c118135c878eb921ada461f5d",
+      "size_bytes": 320128,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_c/circuit_comparison.csv",
+      "sha256": "94a402608d3c09de62813400058a403105c5e0a54b215d03e74657b241ae866f",
+      "size_bytes": 1931,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_c/circuit_comparison.json",
+      "sha256": "fc7c7fe85e6ee5261b41c6c96eea392527f4ef49effd2debeb3bdd658515a82c",
+      "size_bytes": 4502,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_c/circuits/c1_zz_original_full_r1.qpy",
+      "sha256": "6df503653428b8d8d92ece537334f76897573e0062e8083d0856b8e4b08410be",
+      "size_bytes": 3980,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_c/circuits/c2_zz_linear_r1.qpy",
+      "sha256": "0747d3a6dc9a1abf1a673448b6c885b9bda082cb8b34193656275163d4656428",
+      "size_bytes": 2465,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_c/circuits/c4_zz_full_r2.qpy",
+      "sha256": "25753588cd0f6ff744074802ffbb996a6c0ab0ae9846065331285d73fd5d65de",
+      "size_bytes": 7910,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_c/circuits/c5_ry_rz_ring.qpy",
+      "sha256": "2de5564b0604485e5e99cca9d4443ed4bb323345391b69a47c68d05ebd82a196",
+      "size_bytes": 1294,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_c/circuits/c6_reupload_2.qpy",
+      "sha256": "3e7693c0c74df99b4aa398eef61b7ff7eb5ec9fb1748810172f7be96454786dc",
+      "size_bytes": 2438,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_c/stage_report.md",
+      "sha256": "94cfcc14e4b0a33bdae5bd4eda06e98034cc6c71ba8c1a7c9e003d32224ddd0c",
+      "size_bytes": 275,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/tests/conftest.py",
+      "sha256": "686217a7529d7455355c5c61484fd43f72515d9432dbe43c00095f951e6bf3f0",
+      "size_bytes": 164,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/tests/test_phase4_research.py",
+      "sha256": "91194eee0659e8f50423e1913fa7011227e48ffc5ff42c265882daeeb0a4c332",
+      "size_bytes": 5798,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/tracking/experiment_registry.py",
+      "sha256": "329032ce14cef7f6c52b91092c0d51e514f3f3c44b419b710e3068a88a671911",
+      "size_bytes": 5044,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/tracking/export_website_data.py",
+      "sha256": "87555e86e2458bdb0fe8d95c6e248125a92f3c59eb6a0576d21c052cb62380a2",
+      "size_bytes": 319,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/phase4/website_integration.md",
+      "sha256": "adf326e38422cba16c4689b205f40fd503144b817a2d6822740c96fddbc07c2e",
+      "size_bytes": 1649,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/pyproject.toml",
+      "sha256": "ec9b4cc14e00d70e16f216970db3016ea3d4f797cfeddae78c30e4ca202b47a0",
+      "size_bytes": 84,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/reports/README.md",
+      "sha256": "e2534e86b1641d8a8546f8c9510e6b3e11d6a1e80f946ba13e815f84cf298c01",
+      "size_bytes": 78,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/reports/phase1_5_audit.md",
+      "sha256": "1d3280323ac476b9e65d5240dee8eade380483bb332f8e6679c5c0200a20dd14",
+      "size_bytes": 10171,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/reports/phase2_5_report.md",
+      "sha256": "a053be5ac30397c82b5bdf2a9b6580cf91bc3d8f669d19c1aa0b9587cea0671b",
+      "size_bytes": 11220,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/reports/phase2_report.md",
+      "sha256": "3ca06dd5e5ec5bdfdfd85a2dba3085db367e219744e270ff81ab703307d48125",
+      "size_bytes": 9942,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/reports/reproducibility_audit.json",
+      "sha256": "8b5996d21009c97cd89fefd5185bc106a9972c44a74d17100bba8eb8e5563bc3",
+      "size_bytes": 2680,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/requirements-lock.txt",
+      "sha256": "93630e471c9b262c5cb55ab3a92217c92a7d59066c62132aca3173229508d2a2",
+      "size_bytes": 572,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/requirements.txt",
+      "sha256": "998e5058a354ffea0f8504c3735a2b2162b5d55ab50aceb384b75c611ff8b540",
+      "size_bytes": 363,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/scripts/README.md",
+      "sha256": "77f863e0a1757c37a5326741f9e7452c8bb3915aa806082cafb63220b85bf83d",
+      "size_bytes": 155,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/scripts/audit_reproducibility.py",
+      "sha256": "6e3db5f63a8d76d20fccd4aefa971ae43c041cb6299c1b2a9607283977e1fd3e",
+      "size_bytes": 8710,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/scripts/benchmark_aer_statevector.py",
+      "sha256": "20012974864894064ffc4b652389fa613c0b253a1da06c90ff7389eaaaf9122f",
+      "size_bytes": 2847,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/scripts/benchmark_kernel.py",
+      "sha256": "1238544f9634a619b8418bfb7fe126ea98336e29a7836f8f9e562485a051529e",
+      "size_bytes": 3520,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/scripts/benchmark_test_windows.py",
+      "sha256": "34bd2e7e47b23a651aecd7a927af68b9ed6b77733991cfdee22336c08b953b7b",
+      "size_bytes": 5335,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/scripts/fit_preprocessing.py",
+      "sha256": "f0db4f104fbcb52a5b836e83441c0cfedb12a225d335286d70d6aab2b06a17e0",
+      "size_bytes": 1626,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/scripts/generate_diagnostics.py",
+      "sha256": "ca7f840db46eba6869fdf4e1a6a27830c05bacad584ece2c3fcfa75907d13d8d",
+      "size_bytes": 2420,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/scripts/plan_samples.py",
+      "sha256": "b707bce4133ead1a41c00cf585e88dc002a4a618669a19dd8a7d65e67c13f88d",
+      "size_bytes": 4438,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/scripts/plot_phase2_5.py",
+      "sha256": "71dd56f6640b6d0638bf07376078f225b51afa329bfdfd6da9f561f5b6cc48f2",
+      "size_bytes": 5734,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/scripts/plot_results.py",
+      "sha256": "3949d6e5c06e89036a582c9a552127f3725124ad0195c2d3746a5544f779ed3b",
+      "size_bytes": 639,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/scripts/prepare_dataset.py",
+      "sha256": "b2951e3b581ab1aa67f019e1ed679a472aaf93fa57dbda8ad95c84327554a8aa",
+      "size_bytes": 3933,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/scripts/refresh_score_arrays.py",
+      "sha256": "3c9ce6b17080955d99a1968715ae6e0af4dfa62027ec2be18820d08c7dea20d9",
+      "size_bytes": 1756,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/scripts/run_experiment.py",
+      "sha256": "d1957ec3359aae65c30fba5a2c8abc1d7c2da6ccfd92ca3af17b015616f06f86",
+      "size_bytes": 9371,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/scripts/training_size_sweep.py",
+      "sha256": "ffe2621cf730349649688a07f987358fbb6450ef3a50159b61c9f251862dca4f",
+      "size_bytes": 12090,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/scripts/verify_rf_feature_parity.py",
+      "sha256": "4553ac4d29a15efb8eb673c07c68406fe86e8814a8e29ed80c13fbbc0e090c55",
+      "size_bytes": 2808,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/src/obscura_quantum/__init__.py",
+      "sha256": "72f55be11e1237d70f7ef2b9187f94f8cc34ac4a2368ffb33856a70d2bc28249",
+      "size_bytes": 67,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/src/obscura_quantum/aer_statevectors.py",
+      "sha256": "bdc25f684d00b90dafda93e894b054e80f0ad8725e72d54604121d686d21edbe",
+      "size_bytes": 4046,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/src/obscura_quantum/chronological_features.py",
+      "sha256": "0554e4ca3b7a37b4689df8bbec5d3c8e1e2fbb6b75655935a3bb85c6950e9b25",
+      "size_bytes": 5086,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/src/obscura_quantum/circuit_diagnostics.py",
+      "sha256": "9c0ba6d9108ba778cb1f185b1117001fdaed0fb54df0bc20b917152a33d1f8cf",
+      "size_bytes": 3039,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/src/obscura_quantum/classical_svm.py",
+      "sha256": "3b353535701a559f0f262b19b074f56c0e0039a7f1371bce382a923e69d91d11",
+      "size_bytes": 195,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/src/obscura_quantum/data_loader.py",
+      "sha256": "ad91a5e1672475dc3180a7da265c18da63d551e7154e717d1a9c41c36f27e75f",
+      "size_bytes": 4116,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/src/obscura_quantum/evaluation.py",
+      "sha256": "a2cbce44a6cbe075ec47e5123ad258c52dd8e469cba2c783640f4f500684eef1",
+      "size_bytes": 3132,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/src/obscura_quantum/feature_map.py",
+      "sha256": "adb06e00e6dad2a0477dd3303678ba4a7b3fee2f92504775d84682f5aa666686",
+      "size_bytes": 796,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/src/obscura_quantum/preprocessing.py",
+      "sha256": "f0b3b123faa9693f359f566a79e317c33c72221a3e2957a70e7997f5290db60c",
+      "size_bytes": 2704,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/src/obscura_quantum/qsvc_model.py",
+      "sha256": "8a0e4fbc77afd1b9acf3507ee3b01b3385df1493b2e5fb10285064ea386dcc27",
+      "size_bytes": 229,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/src/obscura_quantum/quantum_kernel.py",
+      "sha256": "a2c645c13b517669b1c8574f15be8bf4a47e006e78e485130f531ab2ef840b5b",
+      "size_bytes": 1909,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/src/obscura_quantum/sampling.py",
+      "sha256": "e1ff0bed3d695192089ac6d876bb231f58502d7162ed407b36844ceb03f941c3",
+      "size_bytes": 3669,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/src/obscura_quantum/visualizations.py",
+      "sha256": "9b516ed0a1f9f631a9ecdaa14788f5ebb24f3f69585c2c94ee6854d6d7213824",
+      "size_bytes": 2747,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/tests/README.md",
+      "sha256": "2f4c497d714936ab01273dbfc6eec26ac241c94ad120d257d01acb69038ec2f4",
+      "size_bytes": 112,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "obscura_quantum/tests/test_chronological_features.py",
+      "sha256": "9d0a1662d7f03722203b8587e9372fb689b2082d58cd681491fb65866eabeb42",
+      "size_bytes": 8321,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "public/favicon.svg",
+      "sha256": "595af833ad3916fd945d6fbfcaf9a434a1742887caad66f86bee8c26e5a3c7b3",
+      "size_bytes": 7979,
+      "matches_pre_execution": true
+    },
+    {
+      "path": "public/index.html",
+      "sha256": "dda66d229c64543f0a00b9c458f9761a5609f169152cb8e711bb4ad043244e0d",
+      "size_bytes": 62832,
+      "matches_pre_execution": true
+    }
+  ]
+}

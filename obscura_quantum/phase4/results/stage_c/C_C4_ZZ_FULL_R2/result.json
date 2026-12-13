@@ -1,0 +1,235 @@
+{
+  "experiment_id": "C_C4_ZZ_FULL_R2",
+  "stage": "C",
+  "status": "completed",
+  "evaluation_split": "validation_only",
+  "circuit": {
+    "family": "ZZFeatureMap",
+    "qubits": 4,
+    "reps": 1,
+    "entanglement": "full pairwise ZZ",
+    "features": "one angle per qubit; ZZ pair interactions",
+    "experiment_id": "c4_zz_full_r2",
+    "depth": 34,
+    "gate_counts": {
+      "cx": 24,
+      "p": 20,
+      "h": 8,
+      "barrier": 3
+    },
+    "qubit_count": 4,
+    "parameter_count": 4,
+    "input_mapping": "each mapped Phase2.5 feature angle is [0,pi]; every map binds all four inputs"
+  },
+  "training_rows": 200,
+  "training_fraud": 100,
+  "training_id_sha256": "2e4a4ba69abce0be2b228abbbecb99f3e69db155dcdaab6cba50479a0590b7e9",
+  "validation_rows": 10000,
+  "validation_fraud": 132,
+  "validation_id_sha256": "8279866edf1a1647e171f88fdb33211ee8bedf991f8f723b8362a2f22ffec513",
+  "validation_metrics": {
+    "rows": 10000,
+    "fraud": 132,
+    "fraud_prevalence": 0.0132,
+    "average_precision": 0.3362072614806103,
+    "roc_auc": 0.9058795801550159,
+    "precision": 0.4342105263157895,
+    "recall": 0.5,
+    "f1": 0.4647887323943662,
+    "false_positive_rate": 0.008715038508309687,
+    "confusion_matrix_tn_fp_fn_tp": [
+      [
+        9782,
+        86
+      ],
+      [
+        66,
+        66
+      ]
+    ],
+    "fraud_detected": 66,
+    "fraud_missed": 66,
+    "false_alerts": 86,
+    "threshold": 0.9007480412197035
+  },
+  "validation_recall_at_precision_targets": {
+    "0.8": {
+      "selection": {
+        "threshold": null,
+        "validation_recall": null,
+        "validation_precision": null,
+        "estimable_on_validation": false
+      },
+      "metrics": null
+    },
+    "0.85": {
+      "selection": {
+        "threshold": null,
+        "validation_recall": null,
+        "validation_precision": null,
+        "estimable_on_validation": false
+      },
+      "metrics": null
+    },
+    "0.9": {
+      "selection": {
+        "threshold": null,
+        "validation_recall": null,
+        "validation_precision": null,
+        "estimable_on_validation": false
+      },
+      "metrics": null
+    }
+  },
+  "threshold_selection": {
+    "threshold": 0.9007480412197035,
+    "rule": "fallback: maximum validation F1; precision target unavailable",
+    "validation_precision": 0.4342105263157895,
+    "validation_recall": 0.5
+  },
+  "matched_rbf_validation": {
+    "validation_ap": 0.5156109873122114,
+    "precision": 0.8648648648648649,
+    "recall": 0.24242424242424243,
+    "f1": 0.378698224852071,
+    "roc_auc": 0.9663850708135265,
+    "threshold": 1.317242592786387
+  },
+  "quantum_minus_rbf_validation_ap": -0.17940372583160114,
+  "kernel_diagnostics": {
+    "shape": [
+      200,
+      200
+    ],
+    "finite": true,
+    "symmetric": true,
+    "symmetry_max_abs": 3.3306690738754696e-16,
+    "diagonal_max_abs_from_one": 3.552713678800501e-15,
+    "min_eigenvalue": -1.059949726805965e-15,
+    "negative_eigenvalues_below_tolerance": 0,
+    "positive_semidefinite_within_tolerance": true,
+    "tolerance": 1e-08,
+    "matrix_bytes": 320000,
+    "repair_applied": false
+  },
+  "timing": {
+    "state_encoding_seconds": 20.403596499993,
+    "kernel_seconds": 0.0019088000117335469,
+    "fit_seconds": 0.003027899976586923,
+    "validation_prediction_seconds": 0.06934989997535013,
+    "peak_memory_bytes": 827420672,
+    "rss_before_fit_bytes": 591769600
+  },
+  "cache": {
+    "training_states_key": "ec0a5814da474bff1f36e711ec0fb5f31e39528b0d184117ec0dd814683328d4",
+    "validation_states_key": "cbc6e2339ee2aa7644c136f383ec9717ef23e7da057dacb54f97517b5dd89c75",
+    "kernel_key": "3309b63c0d8a5dc058c03390c9a4d7fef00a737b1775f1bb186778998a16aacc",
+    "training_states_hit": false,
+    "validation_states_hit": false,
+    "kernel_hit": false
+  },
+  "test_metrics": null,
+  "test_evaluation_status": "not_evaluated",
+  "config": {
+    "stage": "C",
+    "seed": 20261212,
+    "training_rows": 200,
+    "input_representation": "original_phase2_5_four_features",
+    "maps": [
+      {
+        "id": "c1_zz_original_full_r1",
+        "kind": "zz",
+        "reps": 1,
+        "entanglement": "full"
+      },
+      {
+        "id": "c2_zz_linear_r1",
+        "kind": "zz",
+        "reps": 1,
+        "entanglement": "linear"
+      },
+      {
+        "id": "c3_zz_full_r1",
+        "kind": "zz",
+        "reps": 1,
+        "entanglement": "full",
+        "duplicate_of": "c1_zz_original_full_r1"
+      },
+      {
+        "id": "c4_zz_full_r2",
+        "kind": "zz",
+        "reps": 2,
+        "entanglement": "full"
+      },
+      {
+        "id": "c5_ry_rz_ring",
+        "kind": "rotation",
+        "reps": 1,
+        "entanglement": "cz_ring"
+      },
+      {
+        "id": "c6_reupload_2",
+        "kind": "reupload",
+        "reps": 2,
+        "entanglement": "cx_ring"
+      }
+    ],
+    "validation_rows": 10000,
+    "minimum_validation_precision": 0.85,
+    "selected_map": {
+      "id": "c4_zz_full_r2",
+      "kind": "zz",
+      "reps": 2,
+      "entanglement": "full"
+    },
+    "circuit_description": {
+      "family": "ZZFeatureMap",
+      "qubits": 4,
+      "reps": 1,
+      "entanglement": "full pairwise ZZ",
+      "features": "one angle per qubit; ZZ pair interactions",
+      "experiment_id": "c4_zz_full_r2",
+      "depth": 34,
+      "gate_counts": {
+        "cx": 24,
+        "p": 20,
+        "h": 8,
+        "barrier": 3
+      },
+      "qubit_count": 4,
+      "parameter_count": 4,
+      "input_mapping": "each mapped Phase2.5 feature angle is [0,pi]; every map binds all four inputs"
+    },
+    "training_id_sha256": "2e4a4ba69abce0be2b228abbbecb99f3e69db155dcdaab6cba50479a0590b7e9",
+    "validation_id_sha256": "8279866edf1a1647e171f88fdb33211ee8bedf991f8f723b8362a2f22ffec513"
+  },
+  "limitations": [
+    "No test arrays or labels read; Stage C is validation-only."
+  ],
+  "summary_row": {
+    "experiment_id": "C_C4_ZZ_FULL_R2",
+    "circuit_id": "c4_zz_full_r2",
+    "validation_ap": 0.3362072614806103,
+    "matched_rbf_validation_ap": 0.5156109873122114,
+    "ap_delta_vs_rbf": -0.17940372583160114,
+    "precision": 0.4342105263157895,
+    "recall": 0.5,
+    "f1": 0.4647887323943662,
+    "roc_auc": 0.9058795801550159,
+    "kernel_seconds": 0.0019088000117335469,
+    "encoding_seconds": 20.403596499993,
+    "fit_seconds": 0.003027899976586923,
+    "prediction_seconds": 0.06934989997535013,
+    "peak_memory_bytes": 827420672,
+    "min_eigenvalue": -1.059949726805965e-15,
+    "symmetric": true,
+    "psd_within_tolerance": true,
+    "circuit_depth": 34,
+    "gate_counts": {
+      "cx": 24,
+      "p": 20,
+      "h": 8,
+      "barrier": 3
+    }
+  }
+}

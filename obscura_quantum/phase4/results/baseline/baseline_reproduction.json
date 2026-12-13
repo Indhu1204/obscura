@@ -1,0 +1,7 @@
+{
+  "status": "historical_reference_loaded",
+  "fresh_phase4_test_evaluation": false,
+  "training_ids_match_phase3": true,
+  "validation_rows": 10000,
+  "note": "Stage A at n=200 freshly refits both original classifiers and compares validation scores to the saved Phase 3 values."
+}

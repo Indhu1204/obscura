@@ -1,0 +1,473 @@
+{
+  "experiment_id": "B_HYBRID_D4_N200_ENCODER",
+  "stage": "B",
+  "status": "completed",
+  "kind": "hybrid",
+  "latent_dim": 4,
+  "architecture": "4-16-4-fraud-head-decoder4",
+  "training_ids": {
+    "gradient_fit": [
+      "c0d112b7eeb6f3f53b3409c7c6d91112",
+      "d3469bd61948d35ca4e1b39453ed63b5",
+      "ff4e83bc62824e18bfacc23d6ffa5339",
+      "b64dbec92b0c35894b86a14203a4a862",
+      "d7f13c484d6010e95f596aeaae8e1051",
+      "1523454dc7fdc11b4fa255a48c2851b4",
+      "0dc8835b89b73e27719aef4afa4e6e09",
+      "964f098fb908ce176823b8a9906f74ac",
+      "6d9b84966dcf04d05f0e7a2a62ca3a87",
+      "2c0c031c6ae8f8576766092fdad74757",
+      "b0465023d869eebaff0769c1b1496b14",
+      "29fdfcbbc0fd3c18c147d64f159fb411",
+      "53ae3b5b408f343e340183a0aafda28a",
+      "8ae50d8082a1138de7babbb0c1187d96",
+      "0b242abb623afc578575680df30655b9",
+      "71ac69d40d90cad72139f142e19ba54c",
+      "84677c6d034641d3af9709e6bcb44a4e",
+      "ba628763a6f450629dda080a1de402ac",
+      "606c76ed46a454e0beb76730fac8bcbf",
+      "232ceef91496765c6ac80a16b724e0cb",
+      "339411354a874aceefa885faaa09c53a",
+      "6ff10bd8200c1a9ee22e04bc67ab43ac",
+      "cf6fbed8b41294a083addc0fe738c037",
+      "b6a51258c5fe3168c1f1bcc88a350dfd",
+      "983f712ad4c4b2ee23d61e7c12c828ba",
+      "9d712faf23cea5d2690b99e0d6f791ec",
+      "3a3d8cce77fb8f8be872f8d55041da77",
+      "9d1c0931849e99b21e45eee2f12c3960",
+      "51e5bced809075ddb018fdb36183af59",
+      "e3071aca5b8ef8528a11808ec8b4f80f",
+      "d3b0bb3137f3cf58a66493a4dd4d5f27",
+      "91a41f7e5b07216ca75bb798bb1a0a09",
+      "408a69cd781df5546489ecb28a2007ea",
+      "5d3a325a2d4bc8ba08b18781baf39961",
+      "2987d66a92b1768923a465f4d523a6fa",
+      "488894a1af598ab405091290ac818a4c",
+      "30e549dc6d1bce7f67ba79622fa364cd",
+      "6e1d5685be5c3a8a2c0f5fd810bb7987",
+      "8c17022437d24ad83630945938866799",
+      "c5ed0eeb22d06397d54c5852670e0ce2",
+      "7e7212b5512de0b60ea8decb199dee9c",
+      "6060ddd614e678256c00c554ae93f530",
+      "38105a411441419ffcb173067eaf7a6d",
+      "89452deaebc704e93d01c8b75de38b3f",
+      "8b69896abc4ad2f4892eafa9e57ac360",
+      "f99c023ca15624fa5632e3073549514d",
+      "5ae34c86a129b4832762a600df2aca7e",
+      "d1cebe8d96ae59a9d84c971b51e498d0",
+      "29fe838e411bb32127a86713384ba101",
+      "e8a81877ae9a0a7f883e15cb39dc4022",
+      "acd6e9d29299a17d6b903f174dbb37d8",
+      "a654cc09340a8af9985cf005d8942198",
+      "d0ab7a90843c7b7febd4904034901f4b",
+      "81bdf94f016fa10835b9b99c58116b88",
+      "b125fb21eb4c899963d93288d8deec67",
+      "5b6b641559bf97cbb1c68685b7460078",
+      "af839b708367e5ff2f10b0b219446415",
+      "94d769893ac6e210417e72d832510db2",
+      "12db283defb3241fb1ba4aac81fd013e",
+      "995530595ace7013e42261f7a56f5784",
+      "d7fda1a69e07b570e4a6a28bc7a19c65",
+      "608f97d934ed1953cdce930bd702ec15",
+      "1acc037be737eab0f99686286dce3777",
+      "07ac03d094d3fbe918a06712ab28bf87",
+      "7ecd432de098f33e2ba0604d7154473b",
+      "3a6304ad89c79a70b0243c2b45545f4e",
+      "279b0128c7204bda7f91cf1b02e645f7",
+      "5c5670d096083a0bdad6ec2ccdd2ef6f",
+      "05d157b2bc78b5cf6c929b3ea6de1f94",
+      "7523ec03c6cf91168fc5bc5ad87eee0a",
+      "0a3bf52122a584e3d9d7d883d1ce9a87",
+      "e9fd7b7a0f991e5a3c23279cb4c6fcb4",
+      "3ea6b11e412a87151ce7cb4b6d41ad09",
+      "0b0cf9b19fd2181ef331c0ccf2b38411",
+      "d368a41de01a1b2f44eca81fc8d04265",
+      "61c4bffa898c99f4fb0df460259f1b9e",
+      "d5cf7ae1832d63bcaacd6a5705739af8",
+      "32e3765d9ac7eeb793ce988be91776c6",
+      "68428a8451bed8e703f9db30645b4e89",
+      "ae1c31076349ddf6e96bda1a8f5aa8b9",
+      "36c51b9e377f93168a30afc058c9a2a8",
+      "05452c021e5970efdeedcb6c3aa71b53",
+      "7f8d5161f9f336f0bd511f62b2bec1ef",
+      "4d22743f019bb7ce05b488b86b998c02",
+      "bb38247d1251979424309dab09626b29",
+      "695d30c4618a9deaf3a0f07f30d73a4b",
+      "319bb34c0705922a14aaaa81b392d32c",
+      "787c9f7d39244bd8928e93418f1f43d5",
+      "f01a9d32284b8d6c176a9b6b3e99f06e",
+      "05850062e69ca1e23180efbab54fd5fc",
+      "33b6b4a1ac2f29b0580c1e7c8e7a1e86",
+      "576c1620275a1f7025505bd542bb75c2",
+      "1d1dd6485a2241b96a6fb02293780959",
+      "12866c1d6c9d13a1295a7382a34feef4",
+      "de467459aa8b66dc190976dab706d657",
+      "58d5a06623b4be17dde3bc00fbcf8bd9",
+      "5eab7be5f16e5c791edc71ab0ed0a58f",
+      "7fc64e24b9b012994440dea084e8c7a0",
+      "51c82f1310536dcb4cbe5ee2e7f97e3d",
+      "8299ff1229fb9be5577098a31443aa84",
+      "e95d1f4d394c36a2cac0ade925fd8df8",
+      "9f2f4c666054dc396c21e75d821d5e8a",
+      "911ae1f881477ebe32d54cafeb60061b",
+      "e0fd6c8aae7eaa1be2cc248476d5ef06",
+      "ef28e08f64d1f5470af285649d5b6f95",
+      "72eda8f1df48b927bba874ee895eca0d",
+      "07b860b63ea06b527eeb2d7396e7f2b0",
+      "5d9cb2edfc964d0ce9ddea017cdd1176",
+      "635ba4a5f582514e053e96bf3a4376ac",
+      "4bc8866773ce5ad4212063ccd1d112fc",
+      "6cd40bb41c4e39e5e7ff1db78525e365",
+      "6f4e578ee8293cb548c617137ad4f4da",
+      "1a8ce392497a98b0a598d3ce2e9f0099",
+      "6ae8a000539393043b4c9b9d3727a0e5",
+      "417bac1e3f5f762d52b51cfb2757e514",
+      "612a68340ae69f824629c4c422312123",
+      "fda89b13b6b08377c28881e3959650dd",
+      "12b8d1afe02c41660a2173a919c0a7e1",
+      "62d31e9c625e272f45671a7e85a3651c",
+      "e305751409900600009fdd651c3cb52f",
+      "9f77629ecd299142c9f86bf5e6542e0a",
+      "6528be7cae8b07b7bb7d0b6795cca0ae",
+      "73183ec36bd57d3b695626aa2d03eb53",
+      "07222fa68d47ec363b758dd8fd45f444",
+      "741a4b29b93ac62d53775884c691f69e",
+      "a8611d5c2bef276cd3b6963166bada30",
+      "9d863bfbab66c1392d67395a09e341da",
+      "d6262953a3a27486d529c6db2c43c8ed",
+      "ba2ebc05cdb94af457dc23f588413d25",
+      "5275f9824abe27acadfed52b9dd78345",
+      "8c0c28cf14f4e4216deda3220146981c",
+      "da67c0d180ce344e52e6a207d197ce29",
+      "df77737bb3dbe3a5abaeb67d47728839",
+      "047b2e6843ebe379ce98785c11489e1d",
+      "eaab983f87551ab22fd91274f4cc19e7",
+      "0790b75c6856a2bf55623967feeb5c0b",
+      "0ba5872982546983abc2f132401ed972",
+      "0e8b562d8de8e16d0a4f423eb614fd4e",
+      "659aafe59c07617c8ebb022548b89005",
+      "a3e3c481a9ce621530f864096f53d3c4",
+      "4ccc7bd583cd439aa184f2c0fdf1c060",
+      "c47c177b3a4e1a814ebdd68dbd0bfece",
+      "f02c57b1410765304937a1edbd05c80d",
+      "37cf814645218a60bb7cb13371947a6a",
+      "8db70a215700ae7914d565c4ffa77e78",
+      "50e9e5daf9d9eeb2f6c52e8a519e0cf2",
+      "e78cd61adfa43e5b092f554fa4045948",
+      "7ae6f267aa8daea782ffee009b282fcf",
+      "e4a76f71e85a8aab52578029294aaa0d",
+      "688b7accd2f645850341b5c40988765d",
+      "aff59f5f505bfd27dfdea31520a59837",
+      "9642f925dc235a198ad93bacb4855425",
+      "aa7a4c06c800ce55c00dba633f3163da",
+      "4559c102e2b4e4c11d32bad937c3e490",
+      "6b1a1d0c959c102a226d401f62a09078",
+      "79eaeb7c0f7391bb074a848c896daf73",
+      "8928117c81f6d6bbd14d2cbd7efb1c9a",
+      "1b51637e6483efd78378a2be6f09d114",
+      "f5d45a5d4f722d1e563eda4e54232ff5",
+      "8cff25ccdbf0536d3d181fb1927f09a9"
+    ],
+    "early_stop_holdout": [
+      "635b231827920c88e649924d7e449878",
+      "06a241e03aa90d4d30006b27d107cdd3",
+      "c6ef9ea15daf09ac656a4c398f00041d",
+      "5402fd7577c68fa6c495689311d957f0",
+      "3ca29982abf4b8b83cf00388c123cc36",
+      "5c449ff6cf520c412268c81abb5717b4",
+      "6b51487598ecf6a063c66b005608bdd3",
+      "4aa33e41f67f758060078159846a3f23",
+      "cf697dc7bb950449a0f327393683001f",
+      "997712f31b19586187f17449f0521925",
+      "6bf6be91c48a2d7b56650d40d7a05f48",
+      "e45b655c655042d537fbb7981bd31b95",
+      "6fba39db4ee664eed1396551ebd15c83",
+      "bcb92f016682c5fca3b8ff7b7a775142",
+      "30a78021084c9d0bc56c1f5a26ae8f6c",
+      "2f1d409bc4b157456a1e564cc46d08a8",
+      "078953808bc5bf0c36f30d8a1a4f087f",
+      "0dbd6b9fdaa5089257d21820f1278e92",
+      "a6f7bebec2037caa04a5dcb89a742820",
+      "473ca570330ee24fe80901101ffacdb6",
+      "6f2b72592f4b2b1b148fc5168724ca08",
+      "cbfa60c0222250a7c2d727b8584780a1",
+      "553166986adda2b5d62896a23085decb",
+      "edde97e4271adcf014f3866e94779fae",
+      "7607e93540a4cba11e0df2ad7ccb86dc",
+      "9460ad433661b6de1315d82d29651e23",
+      "d2585c654d59a60ec27f27e010b6bdfa",
+      "806247c98341d426ef413d70db0dbc02",
+      "7ade67e24ed2e038986fb7e0218aef91",
+      "a1952848697c2c4235fc5890d7e4cdda",
+      "cb8b75796904898a7722b3fdd984292c",
+      "b0c76b59746405dd6206fea0a25478b9",
+      "a79a07819a20d2119e9bf4ab16f73a13",
+      "3d5dd53b18484ac7e58316c2d32609d3",
+      "6500efcd8f3c05dd38c0242a76f394d0",
+      "910f06d8669e08eb2161abfc1b71a594",
+      "defe32d2a0795f9eba87b356c95d0850",
+      "ca8be7638e3e7a706e22833e8ccc50d5",
+      "99d255afd63b41601573408910421f83",
+      "355e5da80cdb68ad05bcbeb6139b995b"
+    ]
+  },
+  "training_class_counts": {
+    "gradient_fraud": 80,
+    "holdout_fraud": 20
+  },
+  "fit": {
+    "best_epoch": 53,
+    "epochs_run": 61,
+    "best_holdout_loss": 0.2631220529977721,
+    "training_seconds": 0.057497600006172433,
+    "history": [
+      {
+        "epoch": 1,
+        "holdout_loss": 0.8024526525779794
+      },
+      {
+        "epoch": 2,
+        "holdout_loss": 0.7759944120857606
+      },
+      {
+        "epoch": 3,
+        "holdout_loss": 0.7513616444979622
+      },
+      {
+        "epoch": 4,
+        "holdout_loss": 0.7276813300135134
+      },
+      {
+        "epoch": 5,
+        "holdout_loss": 0.7044076390081977
+      },
+      {
+        "epoch": 6,
+        "holdout_loss": 0.6805206217868811
+      },
+      {
+        "epoch": 7,
+        "holdout_loss": 0.6556156545906013
+      },
+      {
+        "epoch": 8,
+        "holdout_loss": 0.6291999990106073
+      },
+      {
+        "epoch": 9,
+        "holdout_loss": 0.601180791793788
+      },
+      {
+        "epoch": 10,
+        "holdout_loss": 0.571254355857756
+      },
+      {
+        "epoch": 11,
+        "holdout_loss": 0.538268474093937
+      },
+      {
+        "epoch": 12,
+        "holdout_loss": 0.5041281903969829
+      },
+      {
+        "epoch": 13,
+        "holdout_loss": 0.47199388235589346
+      },
+      {
+        "epoch": 14,
+        "holdout_loss": 0.44252192365764453
+      },
+      {
+        "epoch": 15,
+        "holdout_loss": 0.4158082851576715
+      },
+      {
+        "epoch": 16,
+        "holdout_loss": 0.3928963169256384
+      },
+      {
+        "epoch": 17,
+        "holdout_loss": 0.37387577997450194
+      },
+      {
+        "epoch": 18,
+        "holdout_loss": 0.3581398239755542
+      },
+      {
+        "epoch": 19,
+        "holdout_loss": 0.34478061492201656
+      },
+      {
+        "epoch": 20,
+        "holdout_loss": 0.3324147302749325
+      },
+      {
+        "epoch": 21,
+        "holdout_loss": 0.322241597684126
+      },
+      {
+        "epoch": 22,
+        "holdout_loss": 0.3136449149572539
+      },
+      {
+        "epoch": 23,
+        "holdout_loss": 0.30665622371648127
+      },
+      {
+        "epoch": 24,
+        "holdout_loss": 0.3014579156047093
+      },
+      {
+        "epoch": 25,
+        "holdout_loss": 0.2968129146052512
+      },
+      {
+        "epoch": 26,
+        "holdout_loss": 0.2935481416458051
+      },
+      {
+        "epoch": 27,
+        "holdout_loss": 0.2910459607829358
+      },
+      {
+        "epoch": 28,
+        "holdout_loss": 0.29047788073679187
+      },
+      {
+        "epoch": 29,
+        "holdout_loss": 0.2886193660558584
+      },
+      {
+        "epoch": 30,
+        "holdout_loss": 0.283506779603658
+      },
+      {
+        "epoch": 31,
+        "holdout_loss": 0.2809787237082416
+      },
+      {
+        "epoch": 32,
+        "holdout_loss": 0.2789036115026153
+      },
+      {
+        "epoch": 33,
+        "holdout_loss": 0.27894838162812496
+      },
+      {
+        "epoch": 34,
+        "holdout_loss": 0.278525192372853
+      },
+      {
+        "epoch": 35,
+        "holdout_loss": 0.2767847176003757
+      },
+      {
+        "epoch": 36,
+        "holdout_loss": 0.27682488984177567
+      },
+      {
+        "epoch": 37,
+        "holdout_loss": 0.2770971028633565
+      },
+      {
+        "epoch": 38,
+        "holdout_loss": 0.27628254729787716
+      },
+      {
+        "epoch": 39,
+        "holdout_loss": 0.27229419264400173
+      },
+      {
+        "epoch": 40,
+        "holdout_loss": 0.2696206356458818
+      },
+      {
+        "epoch": 41,
+        "holdout_loss": 0.2673449326081727
+      },
+      {
+        "epoch": 42,
+        "holdout_loss": 0.2645889007256893
+      },
+      {
+        "epoch": 43,
+        "holdout_loss": 0.26383151806477023
+      },
+      {
+        "epoch": 44,
+        "holdout_loss": 0.2649795266725947
+      },
+      {
+        "epoch": 45,
+        "holdout_loss": 0.2673727342678492
+      },
+      {
+        "epoch": 46,
+        "holdout_loss": 0.2678490587478145
+      },
+      {
+        "epoch": 47,
+        "holdout_loss": 0.2661664118386274
+      },
+      {
+        "epoch": 48,
+        "holdout_loss": 0.26415833547570877
+      },
+      {
+        "epoch": 49,
+        "holdout_loss": 0.26347390827359973
+      },
+      {
+        "epoch": 50,
+        "holdout_loss": 0.26396117727239266
+      },
+      {
+        "epoch": 51,
+        "holdout_loss": 0.26446376381095
+      },
+      {
+        "epoch": 52,
+        "holdout_loss": 0.2642961333225544
+      },
+      {
+        "epoch": 53,
+        "holdout_loss": 0.2631220529977721
+      },
+      {
+        "epoch": 54,
+        "holdout_loss": 0.26424217512871484
+      },
+      {
+        "epoch": 55,
+        "holdout_loss": 0.26382561041694674
+      },
+      {
+        "epoch": 56,
+        "holdout_loss": 0.2661231754331082
+      },
+      {
+        "epoch": 57,
+        "holdout_loss": 0.2682215802134507
+      },
+      {
+        "epoch": 58,
+        "holdout_loss": 0.2668137052986229
+      },
+      {
+        "epoch": 59,
+        "holdout_loss": 0.2658910527581167
+      },
+      {
+        "epoch": 60,
+        "holdout_loss": 0.26356677883290214
+      },
+      {
+        "epoch": 61,
+        "holdout_loss": 0.26316227149169474
+      }
+    ],
+    "positive_weight": 1.0
+  },
+  "test_evaluation_status": "not_evaluated",
+  "weights_path": "models/B_HYBRID_D4_N200_ENCODER.npz"
+}

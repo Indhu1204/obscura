@@ -1,0 +1,73 @@
+{
+  "training_ids_match_deterministic_selection": true,
+  "validation_ids_match_latest_contiguous_window": true,
+  "test_ids_match_earliest_contiguous_window": true,
+  "training_sample_is_chronologically_ordered": true,
+  "classical_and_quantum_use_same_ordered_ids": true,
+  "id_hashes_match_results": {
+    "train": true,
+    "validation": true,
+    "test": true
+  },
+  "cutoff": "2020-03-06 07:16:43",
+  "test_window": {
+    "rows": 10000,
+    "fraud": 22,
+    "legitimate": 9978,
+    "fraud_prevalence": 0.0022,
+    "start": "2020-06-21 12:14:25",
+    "end": "2020-06-23 23:58:10",
+    "id_sha256": "1004b64e44a9b0ef7db53c83d8d54ae4ee1e845d8477eae121f6576e92c859df"
+  },
+  "test_window_preselection": {
+    "selection_rule_is_label_and_model_independent": true,
+    "historical_timing_proven_by_versioned_preregistration": false,
+    "explanation": "The config/script deterministically choose the earliest contiguous test rows without reading labels or model scores, but this workspace has no versioned pre-run record proving when that rule was fixed."
+  },
+  "models": {
+    "qsvc": {
+      "threshold_recomputed_from_validation_only": true,
+      "threshold": 0.982398460839172,
+      "threshold_selection_rule": "fallback: maximum validation F1; precision floor unattainable",
+      "validation_metrics_reproduced": true,
+      "test_metrics_reproduced_from_saved_scores": true
+    },
+    "classical": {
+      "threshold_recomputed_from_validation_only": true,
+      "threshold": 1.317242592786387,
+      "threshold_selection_rule": "highest recall with validation precision >= 0.85",
+      "validation_metrics_reproduced": true,
+      "test_metrics_reproduced_from_saved_scores": true
+    }
+  },
+  "expanded_training_size_sweep": {
+    "test_ids_match_full_chronological_prefix": true,
+    "sample_validation_test_ids_match_across_models": true,
+    "sizes": {
+      "200": {
+        "training_ids": true,
+        "shared_validation_test_ids": true,
+        "thresholds_validation_only": true,
+        "test_metrics_reproduced": true
+      },
+      "400": {
+        "training_ids": true,
+        "shared_validation_test_ids": true,
+        "thresholds_validation_only": true,
+        "test_metrics_reproduced": true
+      },
+      "600": {
+        "training_ids": true,
+        "shared_validation_test_ids": true,
+        "thresholds_validation_only": true,
+        "test_metrics_reproduced": true
+      },
+      "1000": {
+        "training_ids": true,
+        "shared_validation_test_ids": true,
+        "thresholds_validation_only": true,
+        "test_metrics_reproduced": true
+      }
+    }
+  }
+}

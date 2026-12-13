@@ -1,0 +1,13 @@
+{
+  "completed_models": [
+    "Original RBF SVM",
+    "Original QSVC",
+    "Autoencoder + RBF SVM",
+    "Latent + reconstruction error + RBF SVM",
+    "Fraud-aware Autoencoder + RBF SVM",
+    "Autoencoder + QSVC",
+    "Latent + reconstruction error + QSVC",
+    "Fraud-aware Autoencoder + QSVC"
+  ],
+  "current_quantum_model_completed": "Fraud-aware Autoencoder + QSVC"
+}

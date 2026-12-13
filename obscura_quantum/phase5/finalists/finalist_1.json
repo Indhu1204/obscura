@@ -1,0 +1,87 @@
+{
+  "candidate_id": "P5_C_SELECTED2_PLUS_SUPERVISED_LATENT2_RY_RZ_RING",
+  "stage": "C",
+  "representation": "selected2_plus_supervised_latent2",
+  "feature_names": [
+    "avg_amount_24h",
+    "log_amount",
+    "supervised_latent_0",
+    "supervised_latent_1"
+  ],
+  "feature_dimension": 4,
+  "transformation_details": "See stage result and representation_manifest.json; all angle inputs fit-scaled on classifier training only.",
+  "training_ids_sha256": "1aa6e69cee5fc0617e0745838be2c682194b3473f80e3ff55eede1246e209a69",
+  "validation_ids_sha256": "247bb69d011be0623d36f3c16be1d07a97860e86f66e84687a5d8267475ea64f",
+  "preprocessor_sha256": "a641e9cb8ac4b2e62b4736363f3cee537d6abd09e1eec93728bf0c5d50c69eb1",
+  "feature_map": "ry_rz_ring",
+  "qubit_count": 4,
+  "qsvc": {
+    "C": 1,
+    "class_weight": "balanced",
+    "kernel": "exact statevector fidelity"
+  },
+  "matched_rbf": {
+    "C": 1,
+    "class_weight": "balanced",
+    "gamma": "scale"
+  },
+  "threshold": 1.2480875505317042,
+  "threshold_selection": {
+    "threshold": 1.2480875505317042,
+    "rule": "fallback: maximum validation F1; precision target unavailable",
+    "validation_precision": 0.5079365079365079,
+    "validation_recall": 0.5614035087719298
+  },
+  "seed": 20261212,
+  "software": {
+    "python": "3.11.9",
+    "numpy": "2.1.3",
+    "sklearn": "1.6.1",
+    "qiskit": "1.4.2",
+    "qiskit_aer": "0.17.0"
+  },
+  "prediction_artifact": "results\\stage_c\\P5_C_SELECTED2_PLUS_SUPERVISED_LATENT2_RY_RZ_RING\\predictions.npz",
+  "feature_array_sha256": "4880a6b9febcd04b25229e817e3d9e2d117e7ef9cc0ec4780867439244bdbea8",
+  "encoder_weights": [
+    "models/supervised_d2.npz"
+  ],
+  "representation_transform_artifact": "models/supervised_d2_scaler.joblib",
+  "training_sample_count": 500,
+  "training_fraud_count": 250,
+  "training_ids_path": "results/phase5_split_ids.npz",
+  "validation_ids_path": "results/phase5_split_ids.npz",
+  "preprocessing": {
+    "artifact": "results/phase5_preprocessor.joblib",
+    "fit_scope": "core_train only",
+    "median_imputation": true,
+    "clip_quantiles": [
+      0.01,
+      0.99
+    ],
+    "angle_range": [
+      0.0,
+      3.141592653589793
+    ],
+    "sha256": "a641e9cb8ac4b2e62b4736363f3cee537d6abd09e1eec93728bf0c5d50c69eb1"
+  },
+  "feature_scaling": "Representation-specific PCA/latent transformations fit on Phase 5 core development rows only; angle scalers fit on classifier training features and are linked in Stage results/model artifacts.",
+  "encoder": {
+    "architecture": "supervised 4-16-2 MLP fraud encoder",
+    "weights": "models/supervised_d2.npz",
+    "scaler": "models/supervised_d2_scaler.joblib",
+    "seed": 20261212
+  },
+  "quantum_kernel": {
+    "method": "exact statevector fidelity",
+    "simulator": "AerSimulator statevector",
+    "cache_fingerprint": "QPY hash + feature data + ordered IDs + config",
+    "psd_repair": false
+  },
+  "angle_scaler_artifact": null,
+  "feature_order": [
+    "avg_amount_24h",
+    "log_amount",
+    "supervised_latent_0",
+    "supervised_latent_1"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "benchmark_rows": 256,
+  "benchmark_seconds": 0.27335600001970306,
+  "benchmark_seconds_per_row": 0.001067796875076965,
+  "phase2_5_100k_seconds_per_row_reference": 0.00957803587,
+  "budget_rate_used_seconds_per_row": 0.00957803587,
+  "rows_per_quantum_representation": 110200,
+  "estimated_seconds_each": 1055.4995528739998,
+  "estimated_total_for_configured_quantum_models_seconds": 3166.4986586219993,
+  "per_representation_budget_seconds": 7200,
+  "total_encoding_budget_seconds": 14400,
+  "full_test_run_started": false
+}

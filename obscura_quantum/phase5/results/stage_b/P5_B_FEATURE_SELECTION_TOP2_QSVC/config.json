@@ -1,0 +1,29 @@
+{
+  "experiment_id": "P5_B_FEATURE_SELECTION_TOP2_QSVC",
+  "split": "phase5_validation_only",
+  "representation": "feature_selection_top2",
+  "feature_names": [
+    "avg_amount_24h",
+    "log_amount"
+  ],
+  "feature_dimension": 2,
+  "configuration": {
+    "C": 1,
+    "class_weight": "balanced",
+    "gamma": null,
+    "feature_map": "2q ZZFeatureMap reps=1 linear",
+    "angle_mapping": "[0,pi] train-fitted scaler if required"
+  },
+  "feature_map": null,
+  "qubits": null,
+  "hyperparameters": {
+    "C": 1,
+    "class_weight": "balanced",
+    "gamma": null,
+    "feature_map": "2q ZZFeatureMap reps=1 linear",
+    "angle_mapping": "[0,pi] train-fitted scaler if required"
+  },
+  "training_ids_sha256": "1aa6e69cee5fc0617e0745838be2c682194b3473f80e3ff55eede1246e209a69",
+  "validation_ids_sha256": "247bb69d011be0623d36f3c16be1d07a97860e86f66e84687a5d8267475ea64f",
+  "seed": 20261212
+}

@@ -1,0 +1,31 @@
+{
+  "experiment_id": "P5_B_FRAUD_AWARE_HYBRID4_QSVC",
+  "split": "phase5_validation_only",
+  "representation": "fraud_aware_hybrid4",
+  "feature_names": [
+    "hybrid_latent_0",
+    "hybrid_latent_1",
+    "hybrid_latent_2",
+    "hybrid_latent_3"
+  ],
+  "feature_dimension": 4,
+  "configuration": {
+    "C": 1,
+    "class_weight": "balanced",
+    "gamma": null,
+    "feature_map": "reupload_2, four qubits",
+    "angle_mapping": "[0,pi] train-fitted scaler if required"
+  },
+  "feature_map": null,
+  "qubits": null,
+  "hyperparameters": {
+    "C": 1,
+    "class_weight": "balanced",
+    "gamma": null,
+    "feature_map": "reupload_2, four qubits",
+    "angle_mapping": "[0,pi] train-fitted scaler if required"
+  },
+  "training_ids_sha256": "1aa6e69cee5fc0617e0745838be2c682194b3473f80e3ff55eede1246e209a69",
+  "validation_ids_sha256": "247bb69d011be0623d36f3c16be1d07a97860e86f66e84687a5d8267475ea64f",
+  "seed": 20261212
+}

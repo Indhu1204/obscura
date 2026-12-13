@@ -1,0 +1,79 @@
+{
+  "experiment_id": "P5_C_ORIGINAL_4_RY_RZ_RING",
+  "status": "completed",
+  "split": "phase5_validation_only",
+  "representation": "original_4",
+  "feature_dimension": 4,
+  "feature_map": "ry_rz_ring",
+  "qubits": 4,
+  "circuit_depth": 6,
+  "gate_counts": {
+    "ry": 4,
+    "rz": 4,
+    "cz": 4
+  },
+  "training_ids_sha256": "1aa6e69cee5fc0617e0745838be2c682194b3473f80e3ff55eede1246e209a69",
+  "validation_ids_sha256": "247bb69d011be0623d36f3c16be1d07a97860e86f66e84687a5d8267475ea64f",
+  "validation_metrics": {
+    "rows": 10000,
+    "fraud": 57,
+    "fraud_prevalence": 0.0057,
+    "average_precision": 0.13600048551139937,
+    "roc_auc": 0.982570829164836,
+    "precision": 0.19011406844106463,
+    "recall": 0.8771929824561403,
+    "f1": 0.3125,
+    "false_positive_rate": 0.021422106004224076,
+    "confusion_matrix_tn_fp_fn_tp": [
+      [
+        9730,
+        213
+      ],
+      [
+        7,
+        50
+      ]
+    ],
+    "fraud_detected": 50,
+    "fraud_missed": 7,
+    "false_alerts": 213,
+    "threshold": 1.000760113751375
+  },
+  "threshold_selection": {
+    "threshold": 1.000760113751375,
+    "rule": "fallback: maximum validation F1; precision target unavailable",
+    "validation_precision": 0.19011406844106463,
+    "validation_recall": 0.8771929824561403
+  },
+  "matched_rbf_ap": 0.24766582539613902,
+  "ap_delta_vs_matched_rbf": -0.11166533988473965,
+  "kernel_diagnostics": {
+    "shape": [
+      500,
+      500
+    ],
+    "finite": true,
+    "symmetric": true,
+    "symmetry_max_abs": 6.661338147750939e-16,
+    "diagonal_max_abs_from_one": 1.7763568394002505e-15,
+    "min_eigenvalue": -1.5863217738397848e-14,
+    "negative_eigenvalues_below_tolerance": 0,
+    "positive_semidefinite_within_tolerance": true,
+    "tolerance": 1e-08,
+    "matrix_bytes": 2000000,
+    "repair_applied": false
+  },
+  "runtime": {
+    "state_encoding_seconds": 7.596054900001036,
+    "kernel_seconds": 0.004231499973684549,
+    "fit_seconds": 0.006551300000865012,
+    "validation_prediction_seconds": 0.11419130003196187,
+    "peak_memory_bytes": 248283136,
+    "rss_before_fit_bytes": 225579008
+  },
+  "memory_bytes": 248283136,
+  "test_metrics": null,
+  "limitations": [
+    "Only Phase 5 core-train and outer validation were read."
+  ]
+}

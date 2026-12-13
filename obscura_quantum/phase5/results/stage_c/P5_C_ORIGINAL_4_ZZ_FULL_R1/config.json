@@ -1,0 +1,18 @@
+{
+  "experiment_id": "P5_C_ORIGINAL_4_ZZ_FULL_R1",
+  "split": "phase5_validation_only",
+  "representation": "original_4",
+  "feature_names": null,
+  "feature_dimension": 4,
+  "configuration": null,
+  "feature_map": "zz_full_r1",
+  "qubits": 4,
+  "hyperparameters": {
+    "C": 1,
+    "class_weight": "balanced",
+    "gamma": null
+  },
+  "training_ids_sha256": "1aa6e69cee5fc0617e0745838be2c682194b3473f80e3ff55eede1246e209a69",
+  "validation_ids_sha256": "247bb69d011be0623d36f3c16be1d07a97860e86f66e84687a5d8267475ea64f",
+  "seed": 20261212
+}

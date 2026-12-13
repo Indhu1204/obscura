@@ -1,0 +1,305 @@
+{
+  "status": "executed experiment; simulator only; no quantum hardware",
+  "configuration": {
+    "name": "obscura-sparkov-qsvm",
+    "seed": 20261212,
+    "shots": 4096,
+    "method": "qsvc_exact_aer_statevector_fidelity_kernel",
+    "qml_reference_kernel": "FidelityQuantumKernel",
+    "feature_map": "ZZFeatureMap",
+    "feature_map_reps": 1,
+    "entanglement": "full",
+    "simulator": "AerSimulator_statevector",
+    "initial_qubits": 4,
+    "initial_max_rows": 200,
+    "classification_threshold": "validation_only",
+    "preserve_natural_prevalence": true,
+    "pca": false,
+    "angle_range": [
+      0.0,
+      3.141592653589793
+    ],
+    "preprocessor_clip_quantiles": [
+      0.01,
+      0.99
+    ],
+    "minimum_validation_precision": 0.85,
+    "aer_batch_size": 512
+  },
+  "features_order": [
+    "log_amount",
+    "amount_deviation",
+    "avg_amount_24h",
+    "txn_count_1h"
+  ],
+  "preprocessing": "training-only imputer, 1st/99th percentile clipping, and [0, pi] mapping",
+  "sampling_manifest": {
+    "feature_names_order": [
+      "log_amount",
+      "amount_deviation",
+      "avg_amount_24h",
+      "txn_count_1h"
+    ],
+    "mapping": "training-only 1st/99th percentile clipping and MinMax mapping to [0, pi]",
+    "training_sampling": "deterministic class-stratified even temporal spacing within fit period; chronological order restored",
+    "training_population_prevalence": 0.005753176393467908,
+    "training_sample": {
+      "rows": 200,
+      "fraud": 100,
+      "legitimate": 100,
+      "fraud_prevalence": 0.5,
+      "start": "2019-01-01 00:00:18",
+      "end": "2020-03-06 07:15:17",
+      "id_sha256": "2e4a4ba69abce0be2b228abbbecb99f3e69db155dcdaab6cba50479a0590b7e9"
+    },
+    "validation_sampling": "latest contiguous 10,000 rows of the chronological validation period",
+    "validation_sample": {
+      "rows": 10000,
+      "fraud": 132,
+      "legitimate": 9868,
+      "fraud_prevalence": 0.0132,
+      "start": "2020-06-16 23:50:24",
+      "end": "2020-06-21 12:13:37",
+      "id_sha256": "8279866edf1a1647e171f88fdb33211ee8bedf991f8f723b8362a2f22ffec513"
+    },
+    "test_sampling": "earliest contiguous 10,000 rows of supplied later test period",
+    "test_sample": {
+      "rows": 10000,
+      "fraud": 22,
+      "legitimate": 9978,
+      "fraud_prevalence": 0.0022,
+      "start": "2020-06-21 12:14:25",
+      "end": "2020-06-23 23:58:10",
+      "id_sha256": "1004b64e44a9b0ef7db53c83d8d54ae4ee1e845d8477eae121f6576e92c859df"
+    },
+    "transaction_ids_saved_in": "artifacts/experiment_samples.npz",
+    "train_validation_test_ids_disjoint": true
+  },
+  "sample_id_hashes": {
+    "train": "2e4a4ba69abce0be2b228abbbecb99f3e69db155dcdaab6cba50479a0590b7e9",
+    "validation": "8279866edf1a1647e171f88fdb33211ee8bedf991f8f723b8362a2f22ffec513",
+    "test": "1004b64e44a9b0ef7db53c83d8d54ae4ee1e845d8477eae121f6576e92c859df"
+  },
+  "classical_and_quantum_rows_identical": true,
+  "training_kernel": {
+    "shape": [
+      200,
+      200
+    ],
+    "finite": true,
+    "symmetric_within_tolerance": true,
+    "symmetry_max_abs_error": 4.440892098500626e-16,
+    "diagonal_max_abs_error_from_one": 1.7763568394002505e-15,
+    "minimum_eigenvalue": -2.4154490489841156e-15,
+    "negative_eigenvalue_count": 0,
+    "psd_tolerance": 1e-08
+  },
+  "kernel_construction": {
+    "statevector_encoding_seconds": 50.14625890000025,
+    "training_matrix_seconds": 0.0010491999855730683,
+    "unique_training_fidelity_values": 19900,
+    "full_matrix_elements": 40000,
+    "matrix_bytes": 320000,
+    "process_rss_before_bytes": 369926144,
+    "process_rss_after_bytes": 284319744,
+    "process_peak_working_set_bytes": 404049920,
+    "calculation": "exact |<phi(x)|phi(y)>|^2 from Aer statevectors; vectorized overlaps",
+    "qml_reference": "FidelityQuantumKernel benchmark separately uses 4096-shot Aer SamplerV2"
+  },
+  "circuit": {
+    "source_high_level_instruction": {
+      "qubit_count": 4,
+      "circuit_depth": 17,
+      "total_gate_count_excluding_barriers": 26,
+      "gate_counts_by_type": {
+        "cx": 12,
+        "p": 10,
+        "h": 4,
+        "barrier": 1
+      }
+    },
+    "source_feature_map_before_transpilation_decomposed": {
+      "qubit_count": 4,
+      "circuit_depth": 17,
+      "total_gate_count_excluding_barriers": 26,
+      "gate_counts_by_type": {
+        "u": 14,
+        "cx": 12,
+        "barrier": 1
+      }
+    },
+    "transpiled_feature_map": {
+      "qubit_count": 4,
+      "circuit_depth": 17,
+      "total_gate_count_excluding_barriers": 26,
+      "gate_counts_by_type": {
+        "cx": 12,
+        "p": 10,
+        "h": 4,
+        "barrier": 1
+      }
+    },
+    "feature_map_reps": 1,
+    "entanglement": "full pairwise ZZ interactions",
+    "simulator": "AerSimulator(method=statevector)",
+    "source_object": "zz_feature_map.qpy; diagrams show this circuit decomposed to executable operations"
+  },
+  "models": {
+    "QSVC_Aer_fidelity": {
+      "threshold_selection": {
+        "threshold": 0.982398460839172,
+        "rule": "fallback: maximum validation F1; precision floor unattainable",
+        "validation_precision": 0.46308724832214765,
+        "validation_recall": 0.5227272727272727
+      },
+      "fit_seconds_including_kernel_calls": 0.004747800005134195,
+      "validation_decision_seconds": 0.16216399997938424,
+      "test_decision_seconds": 0.10608130000764504,
+      "validation_metrics": {
+        "rows": 10000,
+        "fraud_cases": 132,
+        "fraud_prevalence": 0.0132,
+        "accuracy": 0.9857,
+        "precision": 0.46308724832214765,
+        "recall": 0.5227272727272727,
+        "f1": 0.49110320284697506,
+        "roc_auc": 0.9337512743978087,
+        "average_precision": 0.38064348133651715,
+        "false_positive_rate": 0.008107012565869477,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9788,
+            80
+          ],
+          [
+            63,
+            69
+          ]
+        ],
+        "fraud_detected": 69,
+        "fraud_missed": 63,
+        "false_alerts": 80,
+        "threshold": 0.982398460839172
+      },
+      "test_metrics": {
+        "rows": 10000,
+        "fraud_cases": 22,
+        "fraud_prevalence": 0.0022,
+        "accuracy": 0.9891,
+        "precision": 0.12173913043478261,
+        "recall": 0.6363636363636364,
+        "f1": 0.20437956204379562,
+        "roc_auc": 0.946974252446291,
+        "average_precision": 0.14816287255788732,
+        "false_positive_rate": 0.01012226899178192,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9877,
+            101
+          ],
+          [
+            8,
+            14
+          ]
+        ],
+        "fraud_detected": 14,
+        "fraud_missed": 8,
+        "false_alerts": 101,
+        "threshold": 0.982398460839172
+      },
+      "score_semantics": "SVM decision margin, not calibrated probability"
+    },
+    "classical_RBF_SVM": {
+      "threshold_selection": {
+        "threshold": 1.317242592786387,
+        "rule": "highest recall with validation precision >= 0.85",
+        "validation_precision": 0.8648648648648649,
+        "validation_recall": 0.24242424242424243
+      },
+      "fit_seconds": 0.002444100013235584,
+      "validation_decision_seconds": 0.0810633999935817,
+      "test_decision_seconds": 0.08570289998897351,
+      "validation_metrics": {
+        "rows": 10000,
+        "fraud_cases": 132,
+        "fraud_prevalence": 0.0132,
+        "accuracy": 0.9895,
+        "precision": 0.8648648648648649,
+        "recall": 0.24242424242424243,
+        "f1": 0.378698224852071,
+        "roc_auc": 0.9663850708135265,
+        "average_precision": 0.5156109873122114,
+        "false_positive_rate": 0.0005066882853668423,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9863,
+            5
+          ],
+          [
+            100,
+            32
+          ]
+        ],
+        "fraud_detected": 32,
+        "fraud_missed": 100,
+        "false_alerts": 5,
+        "threshold": 1.317242592786387
+      },
+      "test_metrics": {
+        "rows": 10000,
+        "fraud_cases": 22,
+        "fraud_prevalence": 0.0022,
+        "accuracy": 0.9979,
+        "precision": 0.5454545454545454,
+        "recall": 0.2727272727272727,
+        "f1": 0.36363636363636365,
+        "roc_auc": 0.9779606042384154,
+        "average_precision": 0.2871287185479465,
+        "false_positive_rate": 0.0005011024253357386,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9973,
+            5
+          ],
+          [
+            16,
+            6
+          ]
+        ],
+        "fraud_detected": 6,
+        "fraud_missed": 16,
+        "false_alerts": 5,
+        "threshold": 1.317242592786387
+      },
+      "score_semantics": "SVM decision margin, not calibrated probability"
+    }
+  },
+  "rf_v2_comparison": {
+    "source": "previously supplied 03_MODEL comparison CSV and README",
+    "threshold": 0.44617088202171223,
+    "accuracy": 0.9988879271718261,
+    "f1": 0.8633348076072535,
+    "roc_auc": 0.9950358624456395,
+    "test_pr_auc": 0.9457181207053929,
+    "test_precision": 0.8212031973075306,
+    "test_recall": 0.91002331002331,
+    "test_fpr": 0.0007677383692153172,
+    "confusion_matrix_tn_fp_fn_tp": [
+      [
+        553149,
+        425
+      ],
+      [
+        193,
+        1952
+      ]
+    ],
+    "fraud_cases": 2145,
+    "test_population": "all 555,719 supplied test transactions",
+    "feature_set": "27 numerical + 2 categorical source features, transformed to 43 columns",
+    "same_population_as_qsvc": false,
+    "independently_reproduced": false,
+    "reason": "RF V2 used its 43 transformed features and all test rows; original validation split and evaluation state replay are unavailable"
+  },
+  "interpretation": "Small-window prototype comparison only. No quantum advantage claim."
+}

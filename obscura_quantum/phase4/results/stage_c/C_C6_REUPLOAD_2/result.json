@@ -1,0 +1,230 @@
+{
+  "experiment_id": "C_C6_REUPLOAD_2",
+  "stage": "C",
+  "status": "completed",
+  "evaluation_split": "validation_only",
+  "circuit": {
+    "family": "data re-uploading",
+    "qubits": 4,
+    "reps": 2,
+    "gates": "two RY(x_i), RZ(2*x_i) blocks with CX ring after each block",
+    "experiment_id": "c6_reupload_2",
+    "depth": 12,
+    "gate_counts": {
+      "ry": 8,
+      "rz": 8,
+      "cx": 8
+    },
+    "qubit_count": 4,
+    "parameter_count": 4,
+    "input_mapping": "each mapped Phase2.5 feature angle is [0,pi]; every map binds all four inputs"
+  },
+  "training_rows": 200,
+  "training_fraud": 100,
+  "training_id_sha256": "2e4a4ba69abce0be2b228abbbecb99f3e69db155dcdaab6cba50479a0590b7e9",
+  "validation_rows": 10000,
+  "validation_fraud": 132,
+  "validation_id_sha256": "8279866edf1a1647e171f88fdb33211ee8bedf991f8f723b8362a2f22ffec513",
+  "validation_metrics": {
+    "rows": 10000,
+    "fraud": 132,
+    "fraud_prevalence": 0.0132,
+    "average_precision": 0.42331454689527587,
+    "roc_auc": 0.9678598408077533,
+    "precision": 0.44329896907216493,
+    "recall": 0.6515151515151515,
+    "f1": 0.5276073619631901,
+    "false_positive_rate": 0.010944466963923795,
+    "confusion_matrix_tn_fp_fn_tp": [
+      [
+        9760,
+        108
+      ],
+      [
+        46,
+        86
+      ]
+    ],
+    "fraud_detected": 86,
+    "fraud_missed": 46,
+    "false_alerts": 108,
+    "threshold": 1.0247436495853468
+  },
+  "validation_recall_at_precision_targets": {
+    "0.8": {
+      "selection": {
+        "threshold": null,
+        "validation_recall": null,
+        "validation_precision": null,
+        "estimable_on_validation": false
+      },
+      "metrics": null
+    },
+    "0.85": {
+      "selection": {
+        "threshold": null,
+        "validation_recall": null,
+        "validation_precision": null,
+        "estimable_on_validation": false
+      },
+      "metrics": null
+    },
+    "0.9": {
+      "selection": {
+        "threshold": null,
+        "validation_recall": null,
+        "validation_precision": null,
+        "estimable_on_validation": false
+      },
+      "metrics": null
+    }
+  },
+  "threshold_selection": {
+    "threshold": 1.0247436495853468,
+    "rule": "fallback: maximum validation F1; precision target unavailable",
+    "validation_precision": 0.44329896907216493,
+    "validation_recall": 0.6515151515151515
+  },
+  "matched_rbf_validation": {
+    "validation_ap": 0.5156109873122114,
+    "precision": 0.8648648648648649,
+    "recall": 0.24242424242424243,
+    "f1": 0.378698224852071,
+    "roc_auc": 0.9663850708135265,
+    "threshold": 1.317242592786387
+  },
+  "quantum_minus_rbf_validation_ap": -0.09229644041693558,
+  "kernel_diagnostics": {
+    "shape": [
+      200,
+      200
+    ],
+    "finite": true,
+    "symmetric": true,
+    "symmetry_max_abs": 5.551115123125783e-16,
+    "diagonal_max_abs_from_one": 2.220446049250313e-15,
+    "min_eigenvalue": -1.15310377184894e-15,
+    "negative_eigenvalues_below_tolerance": 0,
+    "positive_semidefinite_within_tolerance": true,
+    "tolerance": 1e-08,
+    "matrix_bytes": 320000,
+    "repair_applied": false
+  },
+  "timing": {
+    "state_encoding_seconds": 10.815046300005633,
+    "kernel_seconds": 0.00037230001180432737,
+    "fit_seconds": 0.002474000008078292,
+    "validation_prediction_seconds": 0.05085999995935708,
+    "peak_memory_bytes": 825925632,
+    "rss_before_fit_bytes": 589041664
+  },
+  "cache": {
+    "training_states_key": "4493d97dfd1c6614f4ef543cbd98b73abcf7ce38ce466b5386b77854aa5b0e4c",
+    "validation_states_key": "34c882e0eea32efba7e147ba9d050d0d702b0c05ea0de48b61012514cb3ddc2f",
+    "kernel_key": "766415cdfe186cb4e655c196041e17b96878bef5674ff85196fbbbd0ae332fac",
+    "training_states_hit": false,
+    "validation_states_hit": false,
+    "kernel_hit": false
+  },
+  "test_metrics": null,
+  "test_evaluation_status": "not_evaluated",
+  "config": {
+    "stage": "C",
+    "seed": 20261212,
+    "training_rows": 200,
+    "input_representation": "original_phase2_5_four_features",
+    "maps": [
+      {
+        "id": "c1_zz_original_full_r1",
+        "kind": "zz",
+        "reps": 1,
+        "entanglement": "full"
+      },
+      {
+        "id": "c2_zz_linear_r1",
+        "kind": "zz",
+        "reps": 1,
+        "entanglement": "linear"
+      },
+      {
+        "id": "c3_zz_full_r1",
+        "kind": "zz",
+        "reps": 1,
+        "entanglement": "full",
+        "duplicate_of": "c1_zz_original_full_r1"
+      },
+      {
+        "id": "c4_zz_full_r2",
+        "kind": "zz",
+        "reps": 2,
+        "entanglement": "full"
+      },
+      {
+        "id": "c5_ry_rz_ring",
+        "kind": "rotation",
+        "reps": 1,
+        "entanglement": "cz_ring"
+      },
+      {
+        "id": "c6_reupload_2",
+        "kind": "reupload",
+        "reps": 2,
+        "entanglement": "cx_ring"
+      }
+    ],
+    "validation_rows": 10000,
+    "minimum_validation_precision": 0.85,
+    "selected_map": {
+      "id": "c6_reupload_2",
+      "kind": "reupload",
+      "reps": 2,
+      "entanglement": "cx_ring"
+    },
+    "circuit_description": {
+      "family": "data re-uploading",
+      "qubits": 4,
+      "reps": 2,
+      "gates": "two RY(x_i), RZ(2*x_i) blocks with CX ring after each block",
+      "experiment_id": "c6_reupload_2",
+      "depth": 12,
+      "gate_counts": {
+        "ry": 8,
+        "rz": 8,
+        "cx": 8
+      },
+      "qubit_count": 4,
+      "parameter_count": 4,
+      "input_mapping": "each mapped Phase2.5 feature angle is [0,pi]; every map binds all four inputs"
+    },
+    "training_id_sha256": "2e4a4ba69abce0be2b228abbbecb99f3e69db155dcdaab6cba50479a0590b7e9",
+    "validation_id_sha256": "8279866edf1a1647e171f88fdb33211ee8bedf991f8f723b8362a2f22ffec513"
+  },
+  "limitations": [
+    "No test arrays or labels read; Stage C is validation-only."
+  ],
+  "summary_row": {
+    "experiment_id": "C_C6_REUPLOAD_2",
+    "circuit_id": "c6_reupload_2",
+    "validation_ap": 0.42331454689527587,
+    "matched_rbf_validation_ap": 0.5156109873122114,
+    "ap_delta_vs_rbf": -0.09229644041693558,
+    "precision": 0.44329896907216493,
+    "recall": 0.6515151515151515,
+    "f1": 0.5276073619631901,
+    "roc_auc": 0.9678598408077533,
+    "kernel_seconds": 0.00037230001180432737,
+    "encoding_seconds": 10.815046300005633,
+    "fit_seconds": 0.002474000008078292,
+    "prediction_seconds": 0.05085999995935708,
+    "peak_memory_bytes": 825925632,
+    "min_eigenvalue": -1.15310377184894e-15,
+    "symmetric": true,
+    "psd_within_tolerance": true,
+    "circuit_depth": 12,
+    "gate_counts": {
+      "ry": 8,
+      "rz": 8,
+      "cx": 8
+    }
+  }
+}

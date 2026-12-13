@@ -1,0 +1,15 @@
+﻿experiment:
+  stage: D
+  seed: 20261212
+  select_using: validation_average_precision
+  max_qsvc_candidates: 2
+  pair_each_qsvc_with: matched_rbf_svm
+  success_historical_ap: 0.32275
+  success_target_ap: 0.34275
+  success_requires_matched_rbf_advantage: true
+  test_window_rows: 100000
+statistics:
+  method: paired_chronological_day_block_bootstrap
+  replicates: 500
+  seed: 20261213
+  precision_targets: [0.80, 0.85, 0.90]

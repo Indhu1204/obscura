@@ -1,0 +1,538 @@
+/* Scoped editorial presentation for Intelligence Lab, Model Arena and Transactions. */
+#intel,
+#arena,
+#tx {
+  --intel-paper: #f7f5f2;
+  --intel-panel: #fffdfa;
+  --intel-ink: #241316;
+  --intel-muted: #69585a;
+  --intel-border: #590d1224;
+  --intel-accent: #e94b1b;
+  --intel-deep: #590d12;
+  color: var(--intel-ink);
+  background: var(--intel-paper) !important;
+  font-family: var(--sans);
+  scroll-margin-top: 76px;
+}
+
+#intel > h2,
+#arena > h2,
+#tx > h2 {
+  width: min(100%, 1240px);
+  margin: 0 auto;
+  color: var(--intel-deep);
+  font: 400 clamp(40px, 5.8vw, 68px)/1.04 var(--serif);
+  letter-spacing: -.025em;
+}
+
+#intel > .sub,
+#arena > .sub,
+#tx > .sub {
+  width: min(100%, 1240px);
+  margin: 8px auto 26px;
+  color: var(--intel-muted);
+  font: italic 400 clamp(16px, 1.8vw, 19px)/1.5 var(--serif);
+}
+
+#intel .wk,
+#arena > #ar,
+#arena > #datasetArena,
+#arena > .historical-results-import,
+#tx > #tb,
+#tx > #transactionModelResults,
+#tx > #transactionExperimentalQsvcResults {
+  width: min(100%, 1240px);
+  margin-right: auto;
+  margin-left: auto;
+}
+
+#intel .wk { padding: 18px 0 54px; }
+#intel .g2 { gap: clamp(22px, 3vw, 38px); align-items: start; }
+#intel .g2 > div:first-child { padding-right: clamp(12px, 2vw, 26px); }
+#intel .g2 > .panel { min-width: 0; padding: clamp(18px, 2.4vw, 28px); }
+#intel .panel,
+#arena #ar > .grid > .panel {
+  border: 1px solid var(--intel-border);
+  border-top: 2px solid #a3131b;
+  background: var(--intel-panel);
+  box-shadow: 0 8px 24px #2413160a;
+  color: var(--intel-ink);
+}
+
+#intel h3,
+#arena h3,
+#tx h3,
+#transactionModelResults h3,
+#transactionExperimentalQsvcResults h3 {
+  color: var(--intel-ink);
+  font: 400 clamp(26px, 3vw, 38px)/1.15 var(--serif);
+  letter-spacing: -.015em;
+}
+
+#intel h4,
+#arena h4,
+#tx h4,
+#transactionModelResults h4,
+#transactionExperimentalQsvcResults h4 {
+  color: var(--intel-deep);
+  font: 600 15px/1.35 var(--sans);
+  letter-spacing: .015em;
+}
+
+#intel p,
+#arena p,
+#tx p,
+#transactionModelResults p,
+#transactionExperimentalQsvcResults p {
+  color: var(--intel-muted);
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+#intel .dataset-eyebrow,
+#arena .dataset-eyebrow,
+#tx .dataset-eyebrow {
+  color: #9a321c;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .15em;
+  line-height: 1.4;
+}
+
+/* Dataset profile: keep the evidence and every caveat in a calm, readable panel. */
+#intel #intelProfiler .ip-shell {
+  margin-top: 24px;
+  padding: clamp(20px, 3vw, 34px);
+  overflow: visible;
+  border: 1px solid var(--intel-border);
+  border-top: 3px solid var(--intel-accent);
+  border-radius: 0;
+  background: var(--intel-panel);
+  box-shadow: 0 12px 34px #2413160d;
+}
+
+#intel #intelProfiler .ip-overview,
+#intel #intelProfiler .ip-discovery,
+#intel #intelProfiler .ip-selection,
+#intel #intelProfiler .ip-next { min-width: 0; }
+#intel #intelProfiler .ip-overview { gap: 18px; }
+#intel #intelProfiler .ip-overview h3 { margin: 5px 0 7px; }
+#intel #intelProfiler .ip-stats { gap: 8px; }
+#intel #intelProfiler .ip-stats > button,
+#intel #intelProfiler .ip-label {
+  min-width: 0;
+  padding: 12px 14px;
+  border: 1px solid var(--intel-border);
+  background: #fff8f3;
+  color: var(--intel-ink);
+}
+#intel #intelProfiler .ip-stats > button:hover,
+#intel #intelProfiler .ip-stats > button:focus-visible {
+  border-color: var(--intel-accent);
+  background: #fff1e8;
+}
+#intel #intelProfiler .ip-stats > button b { color: var(--intel-deep); font-variant-numeric: tabular-nums; }
+#intel #intelProfiler .ip-discovery { gap: 20px; }
+#intel #intelProfiler .ip-section-title { align-items: end; gap: 14px; }
+#intel #intelProfiler .ip-column { border-radius: 0; box-shadow: none; }
+#intel #intelProfiler .ip-column-open { padding: 14px 15px; }
+#intel #intelProfiler .ip-detail { position: relative; top: auto; border-radius: 0; }
+#intel #intelProfiler .ip-selection,
+#intel #intelProfiler .ip-next { margin-top: 18px; }
+#intel #intelProfiler .ip-advanced,
+#intel #intelProfiler .ip-subdetails {
+  border-color: var(--intel-border);
+  border-radius: 0;
+  background: #faf6f2;
+}
+#intel #intelProfiler .ip-local { color: var(--intel-muted); }
+
+/* Keep the active Intelligence dataset summary aligned and legible. */
+#intel #ds {
+  display: block;
+  margin-top: 12px;
+  color: var(--intel-ink);
+  font-size: 13px;
+  letter-spacing: 0;
+  line-height: 1.5;
+  opacity: 1;
+  text-transform: none;
+}
+#intel #ds > .big {
+  margin: 8px 0 2px;
+  color: var(--intel-deep);
+  font: 400 clamp(42px, 5vw, 54px)/1 var(--serif);
+  letter-spacing: -.03em;
+}
+#intel #ds > .mt {
+  margin: 0 0 8px;
+  color: var(--intel-muted);
+  font: 600 10px/1.4 var(--sans);
+  letter-spacing: .12em;
+  opacity: 1;
+  text-transform: uppercase;
+}
+#intel #ds > .rw {
+  min-height: 38px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--intel-border);
+  color: var(--intel-muted);
+  font-size: 11px;
+  letter-spacing: .06em;
+  opacity: 1;
+}
+#intel #ds > .rw b { color: var(--intel-ink); font-variant-numeric: tabular-nums; }
+#intel .g2 > div:first-child > .panel {
+  min-width: 0;
+  padding: clamp(16px, 2.4vw, 24px);
+  overflow: visible;
+}
+#intel .dataset-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+#intel .dataset-actions .btn { flex: 1 1 170px; min-width: 0; }
+#intel #intelDatasetRegistrationStatus {
+  margin-top: 10px;
+  padding: 11px 14px 11px 20px;
+  border: 1px solid var(--intel-border);
+  border-left: 2px solid var(--intel-accent);
+  background: #f4efeb;
+  color: var(--intel-ink);
+  line-height: 1.55;
+}
+
+/* .arena-steps is a nested nav; neutralize the site's fixed top-bar nav rules. */
+#arena .arena-welcome > .arena-steps {
+  position: static;
+  inset: auto;
+  z-index: auto;
+  width: auto;
+  min-width: 0;
+  padding: 0;
+  background: transparent;
+  font-size: inherit;
+  letter-spacing: normal;
+  text-transform: none;
+}
+#arena .arena-welcome > .arena-steps a { flex: 0 0 auto; opacity: 1; }
+#arena .arena-pipeline { position: relative; margin-top: 18px; }
+
+/* Enlarge the exact saved QSVC circuit while preserving horizontal scroll access. */
+#transactionModelResults .saved-qsvc-diagram { min-width: 0; overflow-x: auto; }
+#transactionModelResults .saved-qsvc-diagram svg {
+  width: max(100%, 1100px);
+  min-width: 1100px;
+  max-width: none;
+  height: auto;
+}
+
+
+/* Consistent controls, with distinct primary, secondary, disabled and focus states. */
+#intel .btn,
+#arena .btn,
+#tx .btn,
+#intel #intelProfiler .ip-primary,
+#intel #intelProfiler .ip-secondary {
+  min-height: 42px;
+  padding: 10px 16px;
+  border: 1px solid var(--intel-deep);
+  border-radius: 0;
+  font: 600 10px/1.25 var(--sans);
+  letter-spacing: .09em;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: background-color .16s ease, border-color .16s ease, color .16s ease, transform .16s ease;
+}
+#intel .btn:not(.g),
+#arena .btn:not(.g),
+#tx .btn:not(.g),
+#intel #intelProfiler .ip-primary {
+  border-color: var(--intel-accent);
+  background: var(--intel-accent);
+  color: #fff;
+}
+#intel .btn:not(.g):hover,
+#arena .btn:not(.g):hover,
+#tx .btn:not(.g):hover,
+#intel #intelProfiler .ip-primary:hover {
+  border-color: #bd351d;
+  background: #bd351d;
+  color: #fff;
+  transform: translateY(-1px);
+}
+#intel .btn.g,
+#arena .btn.g,
+#tx .btn.g,
+#intel #intelProfiler .ip-secondary {
+  border-color: #8e6a68;
+  background: transparent;
+  color: var(--intel-deep);
+}
+#intel .btn.g:hover,
+#arena .btn.g:hover,
+#tx .btn.g:hover,
+#intel #intelProfiler .ip-secondary:hover {
+  border-color: var(--intel-deep);
+  background: #f6e8e1;
+  color: var(--intel-deep);
+}
+#intel button:disabled,
+#arena button:disabled,
+#tx button:disabled { opacity: .56; cursor: not-allowed; transform: none; }
+#intel :focus-visible,
+#arena :focus-visible,
+#tx :focus-visible { outline: 2px solid var(--intel-accent); outline-offset: 3px; }
+
+/* Field mapping, validation and model workflow. */
+#arena { padding: 42px 28px 64px !important; }
+#arena > #ar { margin-top: 22px !important; }
+#arena > #datasetArena { margin-top: 24px; }
+#arena .arena-welcome {
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 22px;
+  padding: clamp(20px, 3vw, 32px);
+  border: 1px solid #590d1233;
+  border-radius: 0;
+  background: var(--intel-deep);
+  box-shadow: 0 10px 26px #24131612;
+}
+#arena .arena-welcome h3 { color: #fff8f3; }
+#arena .arena-welcome p { color: #f0ddd7; }
+#arena .arena-steps a { border-radius: 0; }
+#arena .arena-pipeline,
+#arena .dataset-evaluation,
+#arena #qsvcResults .dataset-results,
+#arena #datasetResults .dataset-results {
+  perspective: none;
+  border: 1px solid var(--intel-border);
+  border-radius: 0;
+  background: var(--intel-panel);
+  box-shadow: 0 10px 28px #2413160b;
+}
+#arena .arena-pipeline { padding: clamp(18px, 2.7vw, 30px); }
+#arena .dataset-evaluation { margin-top: 18px !important; padding: clamp(18px, 2.7vw, 30px); }
+#arena .dataset-step { padding: 22px 0; border-color: var(--intel-border); }
+#arena .dataset-step:first-child { padding-top: 2px; }
+#arena .dataset-model-choice { gap: 12px; perspective: none; }
+#arena .dataset-model-choice > div,
+#arena .dataset-model-choice > details {
+  min-width: 0;
+  padding: 18px;
+  border: 1px solid var(--intel-border);
+  border-top: 2px solid var(--intel-accent);
+  border-radius: 0;
+  background: #fffdfa;
+  box-shadow: none;
+  transform: none;
+}
+#arena .dataset-model-choice > div:hover,
+#arena .dataset-model-choice > details:hover { transform: none; box-shadow: 0 5px 16px #2413160b; }
+#arena .dataset-model-choice .qsvc-model { border-top-color: var(--intel-deep) !important; }
+#arena .dataset-model-choice p,
+#arena .dataset-model-choice span { color: var(--intel-muted); }
+#arena .model-card-output { border-top: 1px solid var(--intel-border); }
+#arena .dataset-model-choice .model-card-output b { font: 600 13px/1.4 var(--sans); }
+#arena .model-card-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+#arena .model-card-actions [role=status] { flex: 1 1 180px; color: var(--intel-muted); font-size: 11px; line-height: 1.5; }
+#arena .qsvc-availability {
+  margin: 8px 0;
+  padding: 9px 12px;
+  border-left: 2px solid #8e6a68;
+  background: #f7f3ef;
+  color: var(--intel-muted);
+  font-size: 11px;
+  line-height: 1.5;
+}
+#arena .qsvc-availability.is-unavailable { border-left-color: #a3131b; background: #fff0ec; color: #79251f; }
+#arena .qsvc-availability.is-mapping { border-left-color: #b86b20; background: #fff7e9; color: #68451f; }
+#arena .qsvc-availability.is-ready { border-left-color: #376d4d; background: #f2f7f2; color: #315b3b; }
+#arena .dataset-summary { gap: 10px; }
+#arena .dataset-summary > div,
+#arena .dataset-counts > *,
+#arena .result-meta-grid > *,
+#arena .dataset-results .rw {
+  border-radius: 0;
+  box-shadow: none;
+  font-variant-numeric: tabular-nums;
+}
+#arena .dataset-mapping-details,
+#arena .dataset-advanced,
+#arena .dataset-research-choice { border-radius: 0; }
+#arena .validation-callout { border-radius: 0; background: #fff8f3; }
+#arena .validation-callout:not(.validation-ok) { border-left-color: #a3131b; }
+#arena .validation-ok { border-left-color: #376d4d; background: #f4f8f3; }
+#arena .qerror,
+#arena [role=alert] { border-color: #a3131b; background: #fff0ec; color: #7c211b; }
+#arena #datasetPreview,
+#arena #predictionTable,
+#arena #datasetResults,
+#arena #qsvcResults { min-width: 0; }
+#arena #datasetPreview,
+#arena #predictionTable,
+#arena #datasetResults,
+#arena #qsvcResults,
+#arena .dataset-results,
+#arena .kernel-predictions { overflow: visible; }
+#arena #datasetPreview > div,
+#arena #predictionTable > div,
+#arena #datasetResults [style*="overflow"],
+#arena #qsvcResults [style*="overflow"] { max-width: 100%; overflow-x: auto; overflow-y: visible; }
+
+/* Tables remain readable on narrow screens without clipping vertical content. */
+#intel table,
+#arena table,
+#tx table,
+#transactionModelResults table,
+#transactionExperimentalQsvcResults table {
+  border-collapse: separate;
+  border-spacing: 0;
+  color: var(--intel-ink);
+  font: 12px/1.5 var(--sans);
+  font-variant-numeric: tabular-nums;
+}
+#intel th,
+#arena th,
+#tx th,
+#transactionModelResults th,
+#transactionExperimentalQsvcResults th {
+  position: sticky;
+  top: 0;
+  padding: 12px 14px;
+  background: var(--intel-deep);
+  color: #fff8f3;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: .06em;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+#intel td,
+#arena td,
+#tx td,
+#transactionModelResults td,
+#transactionExperimentalQsvcResults td {
+  padding: 11px 14px;
+  border-bottom: 1px solid #24131612;
+  color: #382b2e;
+  line-height: 1.5;
+  vertical-align: top;
+}
+#intel tbody tr:nth-child(even),
+#arena tbody tr:nth-child(even),
+#tx tbody tr:nth-child(even),
+#transactionModelResults tbody tr:nth-child(even),
+#transactionExperimentalQsvcResults tbody tr:nth-child(even) { background: #faf6f2; }
+#intel tbody tr:hover,
+#arena tbody tr:hover,
+#tx tbody tr:hover,
+#transactionModelResults tbody tr:hover,
+#transactionExperimentalQsvcResults tbody tr:hover { background: #fff0e7; }
+#arena .dataset-evaluation .dataset-filters,
+#transactionModelResults .dataset-filters { gap: 12px; }
+#arena .dataset-evaluation .dataset-filters label,
+#transactionModelResults .dataset-filters label { color: var(--intel-muted); font-size: 10px; font-weight: 600; }
+#arena .dataset-evaluation select,
+#arena .dataset-evaluation input:not([type=checkbox]):not([type=range]),
+#transactionModelResults select,
+#transactionModelResults input {
+  min-height: 40px;
+  border: 1px solid #8e6a684d;
+  border-radius: 0;
+  background: #fff;
+  color: var(--intel-ink);
+  font: 13px var(--sans);
+}
+
+/* Comparison and transaction inspection retain all caveats and negative results. */
+#tx { padding: 42px 28px 64px !important; }
+#tx > #tb { margin-top: 20px !important; }
+#tx #tb { padding: 18px; border: 1px solid var(--intel-border); background: var(--intel-panel); }
+#tx #tb .grid.g4 { gap: 10px; }
+#tx #tb .tw { max-height: none; overflow-x: auto; overflow-y: visible; }
+#tx #tb table { min-width: 760px; }
+#transactionModelResults,
+#transactionExperimentalQsvcResults { margin-top: 16px; }
+#transactionModelResults .dataset-results,
+#transactionExperimentalQsvcResults .dataset-results {
+  overflow: visible;
+  padding: clamp(18px, 2.5vw, 28px);
+  border: 1px solid var(--intel-border);
+  border-top: 3px solid var(--intel-accent);
+  border-radius: 0;
+  background: var(--intel-panel);
+  box-shadow: 0 10px 28px #2413160b;
+}
+#transactionModelResults .tx-model-compare {
+  padding: 20px;
+  border: 1px solid var(--intel-border);
+  border-top: 2px solid var(--intel-deep);
+  border-radius: 0;
+  background: #fbf7f3;
+  box-shadow: none;
+}
+#transactionModelResults .tx-compare-title h4 { font: 400 23px/1.2 var(--serif); }
+#transactionModelResults .tx-agreement-track { height: 10px; border-radius: 0; background: #e7ded9; }
+#transactionModelResults .tx-agreement-track span { border-radius: 0; background: var(--intel-accent); }
+#transactionModelResults .tx-compare-legend .diff-dot { background: var(--intel-deep); }
+#transactionModelResults .dataset-counts { gap: 12px; }
+#transactionModelResults .tx-model-count { border: 1px solid var(--intel-border); border-top: 2px solid var(--intel-accent); border-radius: 0; background: #fffdfa; box-shadow: none; }
+#transactionModelResults .dataset-metrics .qnotice { border: 1px solid var(--intel-border); border-left: 3px solid var(--intel-accent); border-radius: 0; background: #fffdfa; }
+#transactionModelResults .dataset-metrics .qnotice .grid.g4 { gap: 8px; }
+#transactionModelResults .dataset-metrics .rw { padding: 10px 12px; border-top: 1px solid var(--intel-border); background: #faf6f2; }
+#transactionModelResults .dataset-metrics .rw:nth-child(2) b,
+#transactionModelResults .dataset-metrics .rw:nth-child(3) b,
+#transactionModelResults .dataset-metrics .rw:nth-child(4) b { font-weight: 700; }
+#transactionModelResults .tx-rejections,
+#transactionExperimentalQsvcResults .is-incorrect {
+  border-color: #a3131b66;
+  background: #fff1ed;
+  color: #79251f;
+}
+#transactionModelResults .is-correct { color: #315b3b; }
+#transactionModelResults [style*="overflow"],
+#transactionExperimentalQsvcResults [style*="overflow"] { max-width: 100%; overflow-x: auto; overflow-y: visible; }
+#tx .dataset-evaluation { min-width: 0; }
+
+@media (max-width: 900px) {
+  #intel .g2 { grid-template-columns: 1fr; }
+  #intel .g2 > div:first-child { padding-right: 0; border-right: 0; }
+  #intel #intelProfiler .ip-discovery { grid-template-columns: minmax(0, 1fr); }
+  #arena .arena-welcome { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 640px) {
+  #intel,
+  #arena,
+  #tx { padding-right: 16px !important; padding-left: 16px !important; }
+  #intel .wk { padding-top: 12px; }
+  #intel #intelProfiler .ip-shell,
+  #arena .dataset-evaluation,
+  #arena .arena-pipeline,
+  #transactionModelResults .dataset-results,
+  #transactionExperimentalQsvcResults .dataset-results { padding: 16px; }
+  #arena .dataset-model-choice { grid-template-columns: 1fr; }
+  #arena .dataset-model-choice > details { grid-column: auto; }
+  #arena .dataset-summary { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #arena .model-card-actions { align-items: stretch; }
+  #arena .model-card-actions .btn { flex: 1 1 100%; }
+  #arena .dataset-evaluation #datasetRun,
+  #arena .dataset-evaluation #datasetRunQsvc,
+  #arena .dataset-evaluation #datasetCompareModels,
+  #arena .dataset-evaluation #datasetViewTransactions { width: 100%; margin: 6px 0; }
+  #transactionModelResults .dataset-metrics .grid.g4,
+  #transactionExperimentalQsvcResults .grid.g4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #transactionModelResults .tx-compare-title { align-items: start; flex-direction: column; }
+}
+
+@media (max-width: 760px) {
+  #intel #intelProfiler .ip-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #intel #intelProfiler .ip-stats > button,
+  #intel #intelProfiler .ip-label { padding: 11px 12px; }
+  #arena .arena-welcome > .arena-steps { justify-content: flex-start; }
+}
+
+@media (max-width: 520px) {
+  #intel .dataset-actions .btn { flex-basis: 100%; width: 100%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #intel *, #arena *, #tx * { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
+}

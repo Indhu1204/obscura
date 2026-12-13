@@ -1,0 +1,6 @@
+{
+  "split": "core_train plus separate development audit",
+  "permutation_repeats": 3,
+  "seed": 20261212,
+  "outer_validation_accessed": false
+}

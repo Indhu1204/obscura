@@ -1,0 +1,61 @@
+﻿experiment:
+  name: obscura-phase3-autoencoder-qsvc
+  seed: 20261212
+  run_id: initial
+  input_features: 4
+  latent_dim: 4
+  candidate_latent_dims: [4, 8, 16]
+  high_dim_encoding: contiguous_group_mean_to_four_angles
+  feature_map: existing_ZZFeatureMap
+  feature_map_reps: 1
+  qubits: 4
+  simulator: AerSimulator_statevector
+  quantum_shots: null # exact statevector simulation does not sample shots
+  aer_batch_size: 512
+  qsvc_c: 1.0
+  qsvc_cache: true
+  cache_dir: cache
+  classifier_training_rows: 200
+  classifier_training_size_candidates: [200, 400, 600, 1000]
+  validation_rows: 10000
+  test_rows: 100000
+  max_quantum_encoding_seconds_per_representation: 7200
+  max_total_quantum_encoding_seconds: 14400
+  benchmark_rows: 256
+  score_batch_rows: 1024
+  minimum_validation_precision: 0.85
+  threshold_fallback: max_validation_f1
+
+autoencoder:
+  representation_training_rows: 20000
+  hidden_dim: 16
+  latent_dim: 4
+  max_epochs: 40
+  batch_size: 256
+  learning_rate: 0.003
+  early_stopping_patience: 6
+  min_delta: 0.000001
+  reconstruction_loss: mse_normalized_continuous_features
+  supervised_loss_weight: 0.1
+  positive_class_weight_cap: 100.0
+  validation_monitor_rows: 10000
+
+sampling:
+  representation_training: deterministic_evenly_spaced_chronological_fit_rows
+  classifier_training: reuse_phase2_5_200_row_ids
+  validation_policy: all_phase2_5_chronological_validation_ids
+  test_policy: exact_phase2_5_earliest_100000_contiguous_ids
+
+models:
+  rbf_svm:
+    c: 1.0
+    gamma: scale
+    class_weight: balanced
+  threshold_selection: highest_recall_at_minimum_validation_precision
+
+outputs:
+  root: artifacts
+  models: models
+  reports: reports
+  checkpoint_each_best_epoch: true
+  refuse_existing_run_directory: true

@@ -1,0 +1,932 @@
+{
+  "metadata": {
+    "run_id": "initial_retry1",
+    "seed": 20261212,
+    "feature_names": [
+      "log_amount",
+      "amount_deviation",
+      "avg_amount_24h",
+      "txn_count_1h"
+    ],
+    "representation_training_rows": 20000,
+    "representation_training_id_sha256": "92c91d6c8f53d92aa1bb7d3b08d1c451d63f2b9d2bf24becb5bd66814fbf25b2",
+    "classifier_training_rows": 200,
+    "classifier_training_fraud": 100,
+    "classifier_training_legitimate": 100,
+    "classifier_training_id_sha256": "e0e78ead4168c0edacbf54252122c72f442ce7f2f81f8e968b4cc38f550b00ab",
+    "validation_rows": 10000,
+    "validation_fraud": 132,
+    "validation_start": "2020-06-16 23:50:24",
+    "validation_end": "2020-06-21 12:13:37",
+    "validation_id_sha256": "ff71a63176d5d3074671a116b8e2fdf5734d13bab1ae664ecba9f91584f95643",
+    "test_rows": 100000,
+    "test_start": "2020-06-21 12:14:25",
+    "test_end": "2020-07-26 12:58:34",
+    "test_id_sha256": "57a8c227e2c9b51f29484cc6cd06d43c41bdf44f863a49f4737221bbaab2e5e7",
+    "preprocessing": "unchanged Phase 2.5 training-only imputation, clipping and [0,pi] mapping; divided by pi for bounded MSE",
+    "validation_threshold_window": "latest 10,000 rows of chronological validation; matches Phase 2.5 initial saved run",
+    "test_labels_used_before_final_metrics": false,
+    "latent_dim": 4,
+    "candidate_latent_dims_8_16_run": false,
+    "quantum_circuit": "existing 4-qubit ZZFeatureMap, reps=1, full entanglement, unchanged",
+    "quantum_simulator": "AerSimulator(method=statevector), exact statevector fidelity; no hardware",
+    "test_fraud": 402
+  },
+  "models": {
+    "Original RBF SVM": {
+      "source": "read-only Phase 2.5 training_size_predictions.npz; same 200 classifier IDs",
+      "threshold_selection": {
+        "threshold": 1.317242592786387,
+        "rule": "highest recall with validation precision >= 0.85",
+        "validation_precision": 0.8648648648648649,
+        "validation_recall": 0.24242424242424243
+      },
+      "threshold_source": "validation only"
+    },
+    "Original QSVC": {
+      "source": "read-only Phase 2.5 training_size_predictions.npz; same 200 classifier IDs",
+      "threshold_selection": {
+        "threshold": 0.982398460839172,
+        "rule": "fallback: maximum validation F1; precision floor unattainable",
+        "validation_precision": 0.46308724832214765,
+        "validation_recall": 0.5227272727272727
+      },
+      "threshold_source": "validation only"
+    },
+    "Autoencoder + RBF SVM": {
+      "classifier": "sklearn.svm.SVC(RBF)",
+      "fit_seconds": 0.0016287000034935772,
+      "validation_scoring_seconds": 0.0379088000045158,
+      "test_scoring_seconds": 0.36868410001625307,
+      "threshold_selection": {
+        "threshold": 1.4451441293516654,
+        "rule": "highest recall with validation precision >= 0.85",
+        "validation_precision": 0.9,
+        "validation_recall": 0.06818181818181818
+      },
+      "threshold_source": "validation window only"
+    },
+    "Latent + reconstruction error + RBF SVM": {
+      "classifier": "sklearn.svm.SVC(RBF)",
+      "fit_seconds": 0.004465799982426688,
+      "validation_scoring_seconds": 0.038994899980025366,
+      "test_scoring_seconds": 0.45458389999112114,
+      "threshold_selection": {
+        "threshold": 1.4705286311706154,
+        "rule": "highest recall with validation precision >= 0.85",
+        "validation_precision": 0.9,
+        "validation_recall": 0.06818181818181818
+      },
+      "threshold_source": "validation window only"
+    },
+    "Fraud-aware Autoencoder + RBF SVM": {
+      "classifier": "sklearn.svm.SVC(RBF)",
+      "fit_seconds": 0.001431700016837567,
+      "validation_scoring_seconds": 0.028667000005953014,
+      "test_scoring_seconds": 0.3085393000219483,
+      "threshold_selection": {
+        "threshold": 1.0109769016799455,
+        "rule": "fallback: maximum validation F1; precision floor unattainable",
+        "validation_precision": 0.36059479553903345,
+        "validation_recall": 0.7348484848484849
+      },
+      "threshold_source": "validation window only"
+    },
+    "Autoencoder + QSVC": {
+      "classifier": "Qiskit QSVC with exact cached Aer ZZ fidelity kernel",
+      "qubits": 4,
+      "feature_map_reps": 1,
+      "training_kernel_diagnostics": {
+        "shape": [
+          200,
+          200
+        ],
+        "finite": true,
+        "symmetric_within_tolerance": true,
+        "symmetry_max_abs_error": 1.7763568394002505e-15,
+        "diagonal_max_abs_error_from_one": 2.220446049250313e-15,
+        "minimum_eigenvalue": -1.4246476790753156e-15,
+        "negative_eigenvalue_count": 0,
+        "psd_tolerance": 1e-08
+      },
+      "training_kernel_shape": [
+        200,
+        200
+      ],
+      "training_kernel_bytes": 320000,
+      "statevector_encoding": {
+        "train": {
+          "seconds": 0.2066761000023689,
+          "cached": false,
+          "rows": 200
+        },
+        "val": {
+          "seconds": 11.326964700012468,
+          "cached": false,
+          "rows": 10000
+        },
+        "test": {
+          "seconds": 107.28020219999598,
+          "cached": false,
+          "rows": 100000
+        }
+      },
+      "statevector_cache_keys": {
+        "train": "2e069277089a8282d1b53d46b375a0eef02afb5b57271f200deac97f506f2a37_q4_zz_reps1_full_aer_statevector",
+        "val": "f32aa8470aa2f94da5ca85aed00955c2748ab274e0feaa5ab13a6161ba5485e3_q4_zz_reps1_full_aer_statevector",
+        "test": "bf2c37b370c8563d136c81ca89e77b18b74f032fb626bc4c1a90d33596645976_q4_zz_reps1_full_aer_statevector"
+      },
+      "fit_seconds_after_state_encoding": 0.0025418000004719943,
+      "validation_scoring_seconds": 0.06569210000452586,
+      "test_scoring_seconds": 0.6145898999820929,
+      "peak_working_set_bytes": 1029373952,
+      "rss_before_bytes": 918605824,
+      "threshold_selection": {
+        "threshold": 0.8780282348888693,
+        "rule": "fallback: maximum validation F1; precision floor unattainable",
+        "validation_precision": 0.2927927927927928,
+        "validation_recall": 0.49242424242424243
+      },
+      "threshold_source": "validation window only"
+    },
+    "Latent + reconstruction error + QSVC": {
+      "classifier": "Qiskit QSVC with exact cached Aer ZZ fidelity kernel",
+      "qubits": 4,
+      "feature_map_reps": 1,
+      "training_kernel_diagnostics": {
+        "shape": [
+          200,
+          200
+        ],
+        "finite": true,
+        "symmetric_within_tolerance": true,
+        "symmetry_max_abs_error": 5.551115123125783e-16,
+        "diagonal_max_abs_error_from_one": 1.7763568394002505e-15,
+        "minimum_eigenvalue": -6.085982275908425e-16,
+        "negative_eigenvalue_count": 0,
+        "psd_tolerance": 1e-08
+      },
+      "training_kernel_shape": [
+        200,
+        200
+      ],
+      "training_kernel_bytes": 320000,
+      "statevector_encoding": {
+        "train": {
+          "seconds": 0.43750339999678545,
+          "cached": false,
+          "rows": 200
+        },
+        "val": {
+          "seconds": 10.923156600008952,
+          "cached": false,
+          "rows": 10000
+        },
+        "test": {
+          "seconds": 107.2681789000053,
+          "cached": false,
+          "rows": 100000
+        }
+      },
+      "statevector_cache_keys": {
+        "train": "9de361192efaa1eb4bf56ca139b11825cf4061f7cb5cc46c9d801d670f68b11c_q4_zz_reps1_full_aer_statevector",
+        "val": "de0107a2581b54293121a30cc8f7a24bff336d1259b9621965f504a101cad12e_q4_zz_reps1_full_aer_statevector",
+        "test": "7a546e082d9c327bb732294c96f742191459d4ff58632a910d099a9c69ff4c84_q4_zz_reps1_full_aer_statevector"
+      },
+      "fit_seconds_after_state_encoding": 0.0022456999868154526,
+      "validation_scoring_seconds": 0.05023429999710061,
+      "test_scoring_seconds": 0.529054399987217,
+      "peak_working_set_bytes": 1029373952,
+      "rss_before_bytes": 968556544,
+      "threshold_selection": {
+        "threshold": 1.3900933248017862,
+        "rule": "highest recall with validation precision >= 0.85",
+        "validation_precision": 1.0,
+        "validation_recall": 0.030303030303030304
+      },
+      "threshold_source": "validation window only"
+    },
+    "Fraud-aware Autoencoder + QSVC": {
+      "classifier": "Qiskit QSVC with exact cached Aer ZZ fidelity kernel",
+      "qubits": 4,
+      "feature_map_reps": 1,
+      "training_kernel_diagnostics": {
+        "shape": [
+          200,
+          200
+        ],
+        "finite": true,
+        "symmetric_within_tolerance": true,
+        "symmetry_max_abs_error": 6.661338147750939e-16,
+        "diagonal_max_abs_error_from_one": 1.7763568394002505e-15,
+        "minimum_eigenvalue": -3.0176987201095538e-15,
+        "negative_eigenvalue_count": 0,
+        "psd_tolerance": 1e-08
+      },
+      "training_kernel_shape": [
+        200,
+        200
+      ],
+      "training_kernel_bytes": 320000,
+      "statevector_encoding": {
+        "train": {
+          "seconds": 0.4383426000131294,
+          "cached": false,
+          "rows": 200
+        },
+        "val": {
+          "seconds": 10.79584900001646,
+          "cached": false,
+          "rows": 10000
+        },
+        "test": {
+          "seconds": 106.95191990002058,
+          "cached": false,
+          "rows": 100000
+        }
+      },
+      "statevector_cache_keys": {
+        "train": "3ec25c5cecd53ecc98b911d73b6c097366be1cc817f2fef1a6c03b5bc1bdc577_q4_zz_reps1_full_aer_statevector",
+        "val": "232bb0b465afec71a4c1de25a4ca18b5fc7882c139bb8d3e1b6b47b7482787b7_q4_zz_reps1_full_aer_statevector",
+        "test": "3e04ef854c4a785d2d1cb1d2a75f4a259831b144f675de9f21a2853c276ea49d_q4_zz_reps1_full_aer_statevector"
+      },
+      "fit_seconds_after_state_encoding": 0.0021779999951831996,
+      "validation_scoring_seconds": 0.05745770002249628,
+      "test_scoring_seconds": 0.5969764999754261,
+      "peak_working_set_bytes": 1030377472,
+      "rss_before_bytes": 946180096,
+      "threshold_selection": {
+        "threshold": 1.714445084887414,
+        "rule": "highest recall with validation precision >= 0.85",
+        "validation_precision": 1.0,
+        "validation_recall": 0.007575757575757576
+      },
+      "threshold_source": "validation window only"
+    }
+  },
+  "representation_learners": {
+    "autoencoder": {
+      "architecture": "4-16-4-16-4",
+      "activation": "ReLU / tanh latent / ReLU / sigmoid reconstruction",
+      "loss": "normalized continuous-feature MSE",
+      "train_rows": 20000,
+      "train_id_sha256": "92c91d6c8f53d92aa1bb7d3b08d1c451d63f2b9d2bf24becb5bd66814fbf25b2",
+      "supervised_loss_weight": 0.0,
+      "positive_class_weight": null,
+      "best_epoch": 39,
+      "epochs_run": 40,
+      "best_validation_loss": 0.00019225289561901554,
+      "training_seconds": 0.9488685000105761,
+      "checkpoint": "models\\initial_retry1\\autoencoder_best.npz"
+    },
+    "fraud_aware_autoencoder": {
+      "architecture": "4-16-4-16-4",
+      "activation": "ReLU / tanh latent / ReLU / sigmoid reconstruction",
+      "loss": "normalized continuous-feature MSE + weighted fraud BCE head",
+      "train_rows": 20000,
+      "train_id_sha256": "92c91d6c8f53d92aa1bb7d3b08d1c451d63f2b9d2bf24becb5bd66814fbf25b2",
+      "supervised_loss_weight": 0.1,
+      "positive_class_weight": 100.0,
+      "best_epoch": 18,
+      "epochs_run": 24,
+      "best_validation_loss": 0.02440617077846161,
+      "training_seconds": 0.76566490001278,
+      "checkpoint": "models\\initial_retry1\\fraud_aware_autoencoder_best.npz"
+    }
+  },
+  "metrics": {
+    "Original RBF SVM": {
+      "validation": {
+        "rows": 10000,
+        "fraud_cases": 132,
+        "fraud_prevalence": 0.0132,
+        "accuracy": 0.9895,
+        "precision": 0.8648648648648649,
+        "recall": 0.24242424242424243,
+        "f1": 0.378698224852071,
+        "roc_auc": 0.9663850708135265,
+        "average_precision": 0.5156109873122114,
+        "false_positive_rate": 0.0005066882853668423,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9863,
+            5
+          ],
+          [
+            100,
+            32
+          ]
+        ],
+        "fraud_detected": 32,
+        "fraud_missed": 100,
+        "false_alerts": 5,
+        "threshold": 1.317242592786387
+      },
+      "test": {
+        "rows": 100000,
+        "fraud_cases": 402,
+        "fraud_prevalence": 0.00402,
+        "accuracy": 0.99637,
+        "precision": 0.6077348066298343,
+        "recall": 0.2736318407960199,
+        "f1": 0.37735849056603776,
+        "roc_auc": 0.9543998590752737,
+        "average_precision": 0.3227467956898268,
+        "false_positive_rate": 0.0007128657201951847,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            99527,
+            71
+          ],
+          [
+            292,
+            110
+          ]
+        ],
+        "fraud_detected": 110,
+        "fraud_missed": 292,
+        "false_alerts": 71,
+        "threshold": 1.317242592786387
+      },
+      "test_average_precision_bootstrap": {
+        "replicates": 200,
+        "ci95": [
+          0.2817130462807255,
+          0.35976369487042
+        ],
+        "bootstrap_mean": 0.32288296976043496,
+        "seed": 20261212,
+        "stratified": true
+      }
+    },
+    "Original QSVC": {
+      "validation": {
+        "rows": 10000,
+        "fraud_cases": 132,
+        "fraud_prevalence": 0.0132,
+        "accuracy": 0.9857,
+        "precision": 0.46308724832214765,
+        "recall": 0.5227272727272727,
+        "f1": 0.49110320284697506,
+        "roc_auc": 0.9337512743978087,
+        "average_precision": 0.38064348133651715,
+        "false_positive_rate": 0.008107012565869477,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9788,
+            80
+          ],
+          [
+            63,
+            69
+          ]
+        ],
+        "fraud_detected": 69,
+        "fraud_missed": 63,
+        "false_alerts": 80,
+        "threshold": 0.982398460839172
+      },
+      "test": {
+        "rows": 100000,
+        "fraud_cases": 402,
+        "fraud_prevalence": 0.00402,
+        "accuracy": 0.98886,
+        "precision": 0.17037037037037037,
+        "recall": 0.4577114427860697,
+        "f1": 0.2483130904183536,
+        "roc_auc": 0.9234076584886168,
+        "average_precision": 0.14162484839533135,
+        "false_positive_rate": 0.008996164581618105,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            98702,
+            896
+          ],
+          [
+            218,
+            184
+          ]
+        ],
+        "fraud_detected": 184,
+        "fraud_missed": 218,
+        "false_alerts": 896,
+        "threshold": 0.982398460839172
+      },
+      "test_average_precision_bootstrap": {
+        "replicates": 200,
+        "ci95": [
+          0.12025225468497437,
+          0.16943722156955313
+        ],
+        "bootstrap_mean": 0.14286775683967032,
+        "seed": 20261212,
+        "stratified": true
+      }
+    },
+    "Autoencoder + RBF SVM": {
+      "validation": {
+        "rows": 10000,
+        "fraud_cases": 132,
+        "fraud_prevalence": 0.0132,
+        "accuracy": 0.9876,
+        "precision": 0.9,
+        "recall": 0.06818181818181818,
+        "f1": 0.1267605633802817,
+        "roc_auc": 0.9603654604414636,
+        "average_precision": 0.44535562006913676,
+        "false_positive_rate": 0.00010133765707336846,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9867,
+            1
+          ],
+          [
+            123,
+            9
+          ]
+        ],
+        "fraud_detected": 9,
+        "fraud_missed": 123,
+        "false_alerts": 1,
+        "threshold": 1.4451441293516654
+      },
+      "test": {
+        "rows": 100000,
+        "fraud_cases": 402,
+        "fraud_prevalence": 0.00402,
+        "accuracy": 0.99618,
+        "precision": 0.7631578947368421,
+        "recall": 0.07213930348258707,
+        "f1": 0.1318181818181818,
+        "roc_auc": 0.9460601393722164,
+        "average_precision": 0.294110273808002,
+        "false_positive_rate": 9.036326030643186e-05,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            99589,
+            9
+          ],
+          [
+            373,
+            29
+          ]
+        ],
+        "fraud_detected": 29,
+        "fraud_missed": 373,
+        "false_alerts": 9,
+        "threshold": 1.4451441293516654
+      },
+      "test_average_precision_bootstrap": {
+        "replicates": 200,
+        "ci95": [
+          0.2588162303926764,
+          0.33526360023115453
+        ],
+        "bootstrap_mean": 0.2941051198566975,
+        "seed": 20261212,
+        "stratified": true
+      }
+    },
+    "Latent + reconstruction error + RBF SVM": {
+      "validation": {
+        "rows": 10000,
+        "fraud_cases": 132,
+        "fraud_prevalence": 0.0132,
+        "accuracy": 0.9876,
+        "precision": 0.9,
+        "recall": 0.06818181818181818,
+        "f1": 0.1267605633802817,
+        "roc_auc": 0.9605120929604108,
+        "average_precision": 0.42670550844417876,
+        "false_positive_rate": 0.00010133765707336846,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9867,
+            1
+          ],
+          [
+            123,
+            9
+          ]
+        ],
+        "fraud_detected": 9,
+        "fraud_missed": 123,
+        "false_alerts": 1,
+        "threshold": 1.4705286311706154
+      },
+      "test": {
+        "rows": 100000,
+        "fraud_cases": 402,
+        "fraud_prevalence": 0.00402,
+        "accuracy": 0.99617,
+        "precision": 0.7567567567567568,
+        "recall": 0.06965174129353234,
+        "f1": 0.1275626423690205,
+        "roc_auc": 0.9461251269906019,
+        "average_precision": 0.2774755923084706,
+        "false_positive_rate": 9.036326030643186e-05,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            99589,
+            9
+          ],
+          [
+            374,
+            28
+          ]
+        ],
+        "fraud_detected": 28,
+        "fraud_missed": 374,
+        "false_alerts": 9,
+        "threshold": 1.4705286311706154
+      },
+      "test_average_precision_bootstrap": {
+        "replicates": 200,
+        "ci95": [
+          0.24616097606164056,
+          0.3170215706380546
+        ],
+        "bootstrap_mean": 0.27844188852774926,
+        "seed": 20261212,
+        "stratified": true
+      }
+    },
+    "Fraud-aware Autoencoder + RBF SVM": {
+      "validation": {
+        "rows": 10000,
+        "fraud_cases": 132,
+        "fraud_prevalence": 0.0132,
+        "accuracy": 0.9793,
+        "precision": 0.36059479553903345,
+        "recall": 0.7348484848484849,
+        "f1": 0.4837905236907731,
+        "roc_auc": 0.9657778125806095,
+        "average_precision": 0.25865998587391903,
+        "false_positive_rate": 0.017430077016619375,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9696,
+            172
+          ],
+          [
+            35,
+            97
+          ]
+        ],
+        "fraud_detected": 97,
+        "fraud_missed": 35,
+        "false_alerts": 172,
+        "threshold": 1.0109769016799455
+      },
+      "test": {
+        "rows": 100000,
+        "fraud_cases": 402,
+        "fraud_prevalence": 0.00402,
+        "accuracy": 0.98454,
+        "precision": 0.15871121718377088,
+        "recall": 0.6616915422885572,
+        "f1": 0.25601539942252166,
+        "roc_auc": 0.9490478964242225,
+        "average_precision": 0.10662433864164117,
+        "false_positive_rate": 0.01415691078134099,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            98188,
+            1410
+          ],
+          [
+            136,
+            266
+          ]
+        ],
+        "fraud_detected": 266,
+        "fraud_missed": 136,
+        "false_alerts": 1410,
+        "threshold": 1.0109769016799455
+      },
+      "test_average_precision_bootstrap": {
+        "replicates": 200,
+        "ci95": [
+          0.09692481284593425,
+          0.11774869137848173
+        ],
+        "bootstrap_mean": 0.1074241879016966,
+        "seed": 20261212,
+        "stratified": true
+      }
+    },
+    "Autoencoder + QSVC": {
+      "validation": {
+        "rows": 10000,
+        "fraud_cases": 132,
+        "fraud_prevalence": 0.0132,
+        "accuracy": 0.9776,
+        "precision": 0.2927927927927928,
+        "recall": 0.49242424242424243,
+        "f1": 0.3672316384180791,
+        "roc_auc": 0.9351968714301508,
+        "average_precision": 0.19058815430897028,
+        "false_positive_rate": 0.01591001216051885,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9711,
+            157
+          ],
+          [
+            67,
+            65
+          ]
+        ],
+        "fraud_detected": 65,
+        "fraud_missed": 67,
+        "false_alerts": 157,
+        "threshold": 0.8780282348888693
+      },
+      "test": {
+        "rows": 100000,
+        "fraud_cases": 402,
+        "fraud_prevalence": 0.00402,
+        "accuracy": 0.98308,
+        "precision": 0.10814094775212636,
+        "recall": 0.4427860696517413,
+        "f1": 0.173828125,
+        "roc_auc": 0.9186878140672768,
+        "average_precision": 0.0615492975497573,
+        "false_positive_rate": 0.014739251792204663,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            98130,
+            1468
+          ],
+          [
+            224,
+            178
+          ]
+        ],
+        "fraud_detected": 178,
+        "fraud_missed": 224,
+        "false_alerts": 1468,
+        "threshold": 0.8780282348888693
+      },
+      "test_average_precision_bootstrap": {
+        "replicates": 200,
+        "ci95": [
+          0.054298845277425026,
+          0.07151160329005173
+        ],
+        "bootstrap_mean": 0.06206009683991697,
+        "seed": 20261212,
+        "stratified": true
+      }
+    },
+    "Latent + reconstruction error + QSVC": {
+      "validation": {
+        "rows": 10000,
+        "fraud_cases": 132,
+        "fraud_prevalence": 0.0132,
+        "accuracy": 0.9872,
+        "precision": 1.0,
+        "recall": 0.030303030303030304,
+        "f1": 0.058823529411764705,
+        "roc_auc": 0.9641287725245975,
+        "average_precision": 0.3003387812474364,
+        "false_positive_rate": 0.0,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9868,
+            0
+          ],
+          [
+            128,
+            4
+          ]
+        ],
+        "fraud_detected": 4,
+        "fraud_missed": 128,
+        "false_alerts": 0,
+        "threshold": 1.3900933248017862
+      },
+      "test": {
+        "rows": 100000,
+        "fraud_cases": 402,
+        "fraud_prevalence": 0.00402,
+        "accuracy": 0.99589,
+        "precision": 0.2857142857142857,
+        "recall": 0.014925373134328358,
+        "f1": 0.028368794326241134,
+        "roc_auc": 0.9320578551648273,
+        "average_precision": 0.10702624025623175,
+        "false_positive_rate": 0.0001506054338440531,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            99583,
+            15
+          ],
+          [
+            396,
+            6
+          ]
+        ],
+        "fraud_detected": 6,
+        "fraud_missed": 396,
+        "false_alerts": 15,
+        "threshold": 1.3900933248017862
+      },
+      "test_average_precision_bootstrap": {
+        "replicates": 200,
+        "ci95": [
+          0.09216421034363005,
+          0.13209789345122358
+        ],
+        "bootstrap_mean": 0.10859492310547088,
+        "seed": 20261212,
+        "stratified": true
+      }
+    },
+    "Fraud-aware Autoencoder + QSVC": {
+      "validation": {
+        "rows": 10000,
+        "fraud_cases": 132,
+        "fraud_prevalence": 0.0132,
+        "accuracy": 0.9869,
+        "precision": 1.0,
+        "recall": 0.007575757575757576,
+        "f1": 0.015037593984962405,
+        "roc_auc": 0.9554739992138656,
+        "average_precision": 0.3085320642947193,
+        "false_positive_rate": 0.0,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9868,
+            0
+          ],
+          [
+            131,
+            1
+          ]
+        ],
+        "fraud_detected": 1,
+        "fraud_missed": 131,
+        "false_alerts": 0,
+        "threshold": 1.714445084887414
+      },
+      "test": {
+        "rows": 100000,
+        "fraud_cases": 402,
+        "fraud_prevalence": 0.00402,
+        "accuracy": 0.99597,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "roc_auc": 0.9257798564158264,
+        "average_precision": 0.12266777591823236,
+        "false_positive_rate": 1.0040362256270207e-05,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            99597,
+            1
+          ],
+          [
+            402,
+            0
+          ]
+        ],
+        "fraud_detected": 0,
+        "fraud_missed": 402,
+        "false_alerts": 1,
+        "threshold": 1.714445084887414
+      },
+      "test_average_precision_bootstrap": {
+        "replicates": 200,
+        "ci95": [
+          0.11045158732969794,
+          0.13746031590414007
+        ],
+        "bootstrap_mean": 0.1227628555311836,
+        "seed": 20261212,
+        "stratified": true
+      }
+    }
+  },
+  "paired_ap_bootstrap_vs_original_rbf": {
+    "Original RBF SVM": {
+      "delta_mean": 0.0,
+      "delta_ci95": [
+        0.0,
+        0.0
+      ],
+      "replicates": 200,
+      "seed": 20261213
+    },
+    "Original QSVC": {
+      "delta_mean": -0.1829627416358236,
+      "delta_ci95": [
+        -0.2353888028465924,
+        -0.12526642835390206
+      ],
+      "replicates": 200,
+      "seed": 20261213
+    },
+    "Autoencoder + RBF SVM": {
+      "delta_mean": -0.02970628685574016,
+      "delta_ci95": [
+        -0.05406547670442674,
+        -0.005897694161663249
+      ],
+      "replicates": 200,
+      "seed": 20261213
+    },
+    "Latent + reconstruction error + RBF SVM": {
+      "delta_mean": -0.046024117624418645,
+      "delta_ci95": [
+        -0.07226206979713355,
+        -0.02132978234093726
+      ],
+      "replicates": 200,
+      "seed": 20261213
+    },
+    "Fraud-aware Autoencoder + RBF SVM": {
+      "delta_mean": -0.21874284605468028,
+      "delta_ci95": [
+        -0.26787712560311144,
+        -0.17703040385922744
+      ],
+      "replicates": 200,
+      "seed": 20261213
+    },
+    "Autoencoder + QSVC": {
+      "delta_mean": -0.2641676780177441,
+      "delta_ci95": [
+        -0.31526000716863517,
+        -0.2200022232638517
+      ],
+      "replicates": 200,
+      "seed": 20261213
+    },
+    "Latent + reconstruction error + QSVC": {
+      "delta_mean": -0.21617831212139926,
+      "delta_ci95": [
+        -0.2643608639962388,
+        -0.16925562018196402
+      ],
+      "replicates": 200,
+      "seed": 20261213
+    },
+    "Fraud-aware Autoencoder + QSVC": {
+      "delta_mean": -0.2022981147389953,
+      "delta_ci95": [
+        -0.2501531915301779,
+        -0.1603430163220531
+      ],
+      "replicates": 200,
+      "seed": 20261213
+    }
+  },
+  "runtime": {
+    "quantum_encoding_seconds_total_uncached": 355.628793400072,
+    "peak_working_set_bytes": 1030377472,
+    "autoencoder_fit_seconds_total": 1.714533400023356,
+    "quantum_budget_seconds": 14400,
+    "quantum_encoding_budget_used_fraction": 0.024696443986116114
+  },
+  "baseline_threshold_protocol": "Phase 2.5 original latest-10k validation scores; recomputed deterministically here, no test labels",
+  "status": "complete",
+  "paired_ap_bootstrap_quantum_vs_same_representation_rbf": {
+    "autoencoder_representation": {
+      "qsvc_model": "Autoencoder + QSVC",
+      "same_representation_rbf_model": "Autoencoder + RBF SVM",
+      "test_ap_difference_qsvc_minus_rbf": -0.23256097625824468,
+      "paired_stratified_bootstrap_replicates": 500,
+      "delta_ci95": [
+        -0.27762284631404216,
+        -0.19483612110430065
+      ],
+      "bootstrap_seed": 20261214,
+      "same_test_rows": true
+    },
+    "latent_plus_error_representation": {
+      "qsvc_model": "Latent + reconstruction error + QSVC",
+      "same_representation_rbf_model": "Latent + reconstruction error + RBF SVM",
+      "test_ap_difference_qsvc_minus_rbf": -0.17044935205223882,
+      "paired_stratified_bootstrap_replicates": 500,
+      "delta_ci95": [
+        -0.20722354973538656,
+        -0.1338706290237582
+      ],
+      "bootstrap_seed": 20261214,
+      "same_test_rows": true
+    },
+    "fraud_aware_representation": {
+      "qsvc_model": "Fraud-aware Autoencoder + QSVC",
+      "same_representation_rbf_model": "Fraud-aware Autoencoder + RBF SVM",
+      "test_ap_difference_qsvc_minus_rbf": 0.016043437276591188,
+      "paired_stratified_bootstrap_replicates": 500,
+      "delta_ci95": [
+        0.003767621081142696,
+        0.030177680998640703
+      ],
+      "bootstrap_seed": 20261214,
+      "same_test_rows": true
+    }
+  }
+}

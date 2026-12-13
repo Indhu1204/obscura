@@ -1,0 +1,41 @@
+{
+  "source_train": "C:\\Users\\Admin\\Downloads\\fraudTrain.csv.zip",
+  "source_test": "C:\\Users\\Admin\\Downloads\\fraudTest.csv.zip",
+  "feature_names_order": [
+    "log_amount",
+    "amount_deviation",
+    "avg_amount_24h",
+    "txn_count_1h"
+  ],
+  "feature_generation": "RF V2 selected-feature history; empty initial state; compute before commit; same-timestamp groups share prior state",
+  "train_validation_cutoff": "2020-03-06 07:16:43",
+  "partitions": {
+    "fit": {
+      "rows": 1037340,
+      "legitimate": 1031372,
+      "fraud": 5968,
+      "fraud_prevalence": 0.005753176393467908,
+      "start": "2019-01-01 00:00:18",
+      "end": "2020-03-06 07:15:17"
+    },
+    "validation": {
+      "rows": 259335,
+      "legitimate": 257797,
+      "fraud": 1538,
+      "fraud_prevalence": 0.005930553145545337,
+      "start": "2020-03-06 07:16:43",
+      "end": "2020-06-21 12:13:37"
+    },
+    "test": {
+      "rows": 555719,
+      "legitimate": 553574,
+      "fraud": 2145,
+      "fraud_prevalence": 0.0038598644278853163,
+      "start": "2020-06-21 12:14:25",
+      "end": "2020-12-31 23:59:34"
+    }
+  },
+  "total_feature_replay_seconds": 265.533,
+  "card_state_pickle_used": false,
+  "original_rf_v2_split_reproduced": false
+}

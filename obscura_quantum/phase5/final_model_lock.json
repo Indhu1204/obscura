@@ -1,0 +1,31 @@
+{
+  "status": "frozen_validation_only",
+  "evaluation_gate": "blocked_no_new_future_window",
+  "frozen_at_utc": "2026-12-12T09:45:57.544380+00:00",
+  "selection_split": "phase5 chronological validation within original fit partition",
+  "finalists": [
+    {
+      "candidate_id": "P5_C_SELECTED2_PLUS_SUPERVISED_LATENT2_RY_RZ_RING",
+      "configuration_path": "finalists\\finalist_1.json",
+      "configuration_sha256": "26da2c2e1dd3c420390d93a3e42e910b57f56e2d200782015e11ec753b6fc90e",
+      "validation_ap": 0.40579103417598,
+      "threshold": 1.2480875505317042
+    },
+    {
+      "candidate_id": "P5_C_SELECTED2_PLUS_SUPERVISED_LATENT2_ZZ_FULL_R1",
+      "configuration_path": "finalists\\finalist_2.json",
+      "configuration_sha256": "4c5ba5456a2bb1bd544dd82d5a22a284c0caed353aa07e08add632e563ad3c9a",
+      "validation_ap": 0.16410749195939262,
+      "threshold": 0.9972081002299873
+    },
+    {
+      "candidate_id": "P5_B_SELECTED2_PLUS_PCA2_OF_REMAINING_ORIGINAL_AND_LATENT_QSVC",
+      "configuration_path": "finalists\\finalist_3.json",
+      "configuration_sha256": "e11f79dadfdb6a1729a909527410da87a2c9a0f8c22825f70cf962bce0fbce47",
+      "validation_ap": 0.1390306036905466,
+      "threshold": 0.9880169333723838
+    }
+  ],
+  "test_data_accessed": false,
+  "phase4_1_test_reused_for_selection": false
+}

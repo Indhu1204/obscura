@@ -1,0 +1,2000 @@
+{
+  "files": [
+    {
+      "path": "obscura_quantum/.matplotlib/fontlist-v390.json",
+      "sha256": "dd77304870c0ff998694b785ee5a73e3562814e37ad16136586499441bee808d"
+    },
+    {
+      "path": "obscura_quantum/.pytest_cache/README.md",
+      "sha256": "420e808d79a6c25d3cda0af33bc4782314a14949866682c68ce8149e89b66b70"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/colorama-0.4.6.dist-info/licenses/LICENSE.txt",
+      "sha256": "cac35c02686e5d04a5a7140bfb3b36e73aed496656e891102e428886d7930318"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/cycler-0.12.1.dist-info/top_level.txt",
+      "sha256": "0fc05554374001e94b6f614e133ee50e973af802f6d7294a3eb321b46eb2cf21"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/dill-0.4.1.dist-info/top_level.txt",
+      "sha256": "1cb488c9822343326206fb37ffed7a9ed7b31378fa9961935b40d3d710dded7d"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/fontTools/ttLib/tables/table_API_readme.txt",
+      "sha256": "13d970196d4ffdd1aacb515805c60b5440c39a291bb2a5b8a54b69bf544a0895"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/fonttools-4.69.1.dist-info/entry_points.txt",
+      "sha256": "f2454775dc5f156038e05483e26069982fb8b82ca7427928cfff5a3496f6dbb6"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/fonttools-4.69.1.dist-info/top_level.txt",
+      "sha256": "ad1811ca5ad7cde92a58eb2b87283389bd76a50ed620b7fb5068ea1309081433"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/iniconfig-2.3.1.dist-info/top_level.txt",
+      "sha256": "eca7ccd1fba07654e88fd516ede9ca5e4d876002d00fca878b22ad8e14b380df"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/joblib-1.4.2.dist-info/LICENSE.txt",
+      "sha256": "42612911c1872c5e4b43f6ae0e8ee59467cd350332241cf72ce90640264fae6a"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/joblib-1.4.2.dist-info/top_level.txt",
+      "sha256": "3f42eca19e398012fb7242f896a42deed75bac70f8c6555885f7e684779e4ff5"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/kiwisolver-1.5.1.dist-info/top_level.txt",
+      "sha256": "c6ac168fba121e5a488dcc3640c25bf29b9314f7630c13bbf00669f608d387d7"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/matplotlib/mpl-data/fonts/pdfcorefonts/readme.txt",
+      "sha256": "311bfca694884d86006fb96de443b0f4359635921b95fc6c161bb94d013b7292"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/matplotlib/mpl-data/sample_data/data_x_x2_x3.csv",
+      "sha256": "034494ddbb8e506853f8d23fe8b43aa7bd1f152214de22c5760cefceb291e921"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/matplotlib/mpl-data/sample_data/msft.csv",
+      "sha256": "180aca6f43b70e029946c29d25fea55f7acc49ff8f09e908881a0b35d805ecc9"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/matplotlib/mpl-data/sample_data/README.txt",
+      "sha256": "001cf5f5504a7c67b0758dfd4089c6f5071c827d4c4d85776d3e4f87b4c2cb66"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/matplotlib/mpl-data/sample_data/Stocks.csv",
+      "sha256": "ef6f3bf1a64d5c6c5de702ef154c3fae78fe9df83882ab6bb9c6638bec3cdf47"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/mpmath-1.3.0.dist-info/top_level.txt",
+      "sha256": "054556ae1f0456590e84cd67dd7f52f26b13695702fb7b3a4a3b7ad1abc762eb"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/numpy/_core/include/numpy/random/LICENSE.txt",
+      "sha256": "d544761558b510866c21f7e8a2d5716fca76e0b98117e3b6b86314db7244d150"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/numpy/_core/tests/data/umath-validation-set-arccos.csv",
+      "sha256": "55475074a045ae95c72e53ed5f659820afeec24697824cbce4267868dbaf983e"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/numpy/_core/tests/data/umath-validation-set-arccosh.csv",
+      "sha256": "b5bb8e424be76314b225ffda946937670dd5cafd073b974c0b585495eda15b04"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/numpy/_core/tests/data/umath-validation-set-arcsin.csv",
+      "sha256": "24f11658cc603ca74da6b0ead291f9421276a22542cee0db2bedd68532a7cbca"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/numpy/_core/tests/data/umath-validation-set-arcsinh.csv",
+      "sha256": "7f0baadb9c5e4b9ee4044c41b9235f7b08076fe9a0a11f7050656a70e5db7e82"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/numpy/_core/tests/data/umath-validation-set-arctan.csv",
+      "sha256": "9eedf76322fe00b5d2485e5cba909369ffe34cf2cafd0c947dc88d406a5f7e46"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/numpy/_core/tests/data/umath-validation-set-arctanh.csv",
+      "sha256": "c0748a158d98bdbbf77e79a67cba8f6298e190433cf181e4155a59422a32043c"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/numpy/_core/tests/data/umath-validation-set-cbrt.csv",
+      "sha256": "1458bf5f11271ab7c977b3b1b635454fa5850b6b54a8a85557c7e641f6f4cfca"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/numpy/_core/tests/data/umath-validation-set-cos.csv",
+      "sha256": "71c0eb8b9fe343ce03fe40264b067fced3543c8873860c9c0ed36c3c1ee6f1d7"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/numpy/_core/tests/data/umath-validation-set-cosh.csv",
+      "sha256": "0e737a446bca4070162287dc8668461fb92425e8f656d370186311646cc19134"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/numpy/_core/tests/data/umath-validation-set-exp.csv",
+      "sha256": "98f86317828b7b46ddc31dfc48988d8a90f6e27b4b23fe5a59cf21f95d143203"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/numpy/_core/tests/data/umath-validation-set-exp2.csv",
+      "sha256": "b03f78a4ad840190320f67c312871fc35a17370d6a4e55b54c1c1195ca5b72c2"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/numpy/_core/tests/data/umath-validation-set-expm1.csv",
+      "sha256": "b727d93790fcb659bb00f8310883f2bb2efbe00647cad30e079f47f4a7b0c44b"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/numpy/_core/tests/data/umath-validation-set-log.csv",
+      "sha256": "0833e4cbae0f8da5115a1aa41f190b12598c888db5bf9ba0186cb385d7d46e72"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/numpy/_core/tests/data/umath-validation-set-log10.csv",
+      "sha256": "756e853c4065471da9712fbb7ae8bf1ada93a57ccecb5e3b8a5e79a9d3fef009"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/numpy/_core/tests/data/umath-validation-set-log1p.csv",
+      "sha256": "d9a12c1d572f4729bee39df90a4bc94ec987cb092dd3564c7e68e5f9de1fbd52"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/numpy/_core/tests/data/umath-validation-set-log2.csv",
+      "sha256": "69567b54c439bab18ec7930c30e52630a06114b144f94ef2e835424de5d07e8d"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/numpy/_core/tests/data/umath-validation-set-README.txt",
+      "sha256": "19fae4994ff04e3a4b90e7ed583b866b2103755dd13e93761915505fad558162"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/numpy/_core/tests/data/umath-validation-set-sin.csv",
+      "sha256": "1af3eb414118317d62076ce36df2b6e895093b1b6a6df8915205ee00ed5070fd"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/numpy/_core/tests/data/umath-validation-set-sinh.csv",
+      "sha256": "95cece61c6165a99316ccb910169a8810e5c2a2ec4c2c43689b88c76925661bc"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/numpy/_core/tests/data/umath-validation-set-tan.csv",
+      "sha256": "7e7ec3afdb3aadca86533b26c89c6f7bf675f09e0051a4a6faea3637737f85f9"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/numpy/_core/tests/data/umath-validation-set-tanh.csv",
+      "sha256": "c526397e07de05737a7da9785c379df9551c805232f6a28ea2c6bbbd0e6fd7e5"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/numpy/ma/API_CHANGES.txt",
+      "sha256": "537f7303ceda33f38826110abc780bd5163596130965cd588f70c62f06cf6c5d"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/numpy/random/LICENSE.md",
+      "sha256": "b4bc2f4fa1c95778f1ed3dd8f14706bece399475b978f9f34b5d3cd72521b48a"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/numpy/random/tests/data/mt19937-testset-1.csv",
+      "sha256": "6c0e6eb8e5e02e9900c098df57ca1478f837f9ec9a1f8fa029ef0031c9765e7d"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/numpy/random/tests/data/mt19937-testset-2.csv",
+      "sha256": "4a738bd67c916db958942db9e0f05449cdfb360b95e7137ed16fc1df62310c61"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/numpy/random/tests/data/pcg64-testset-1.csv",
+      "sha256": "c07a12edf211de130476d6bb32d27c1292165fe070d727d2695c620b5e6fc55b"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/numpy/random/tests/data/pcg64-testset-2.csv",
+      "sha256": "eaf96756e5bfe22e8b12c567e9be341e37015968e85f995ba120810e90ebcc5b"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/numpy/random/tests/data/pcg64dxsm-testset-1.csv",
+      "sha256": "16185ae7e8eb0a6464fffaecbf1e826c3159ec43dcf0138f0d387e9b264b9213"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/numpy/random/tests/data/pcg64dxsm-testset-2.csv",
+      "sha256": "98d63390287434cb7556f4eb374f016e4a406df905c73b4d72ca1f81e5bfd27b"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/numpy/random/tests/data/philox-testset-1.csv",
+      "sha256": "42fa53ca7587423a93cf73f630fbed30b760d959cce93193a57829fbf2de2798"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/numpy/random/tests/data/philox-testset-2.csv",
+      "sha256": "f8134ed4e098b432239cde50f80b107b30421a6549508b37a803328fc48db6c0"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/numpy/random/tests/data/sfc64-testset-1.csv",
+      "sha256": "b2091e996d256ca276c21d6c063e827e65f01584ea7c0935e763f4afc7a63b7f"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/numpy/random/tests/data/sfc64-testset-2.csv",
+      "sha256": "9a4a76d521bc782aac7cdc9065d9a2578d7ec4a72c57c7aeb53eeb5675441b9d"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/numpy-2.1.3.dist-info/entry_points.txt",
+      "sha256": "e265c336124343d187a8c05e449f01dcf962c531669171aa537455b9a736d2ad"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/numpy-2.1.3.dist-info/LICENSE.txt",
+      "sha256": "14256cc3a2c9d32ac284da96b937feb44f72dd90bee2317ac3020166846ad99d"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/pandas-2.2.3.dist-info/entry_points.txt",
+      "sha256": "3952ca3443ecf90ec85b2a5604be9fc6fe7aff3b78b119c423bcdac28eb2ff4c"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/pillow-13.0.0.dist-info/sboms/pillow-13.0.0.cdx.json",
+      "sha256": "fe1ca6e3a4f73e7018a3805a75a19377453f342d203712f37387ad6ee853fd44"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/pillow-13.0.0.dist-info/top_level.txt",
+      "sha256": "ae266aae4fa1c99aa1e5fd59d19c228b774a7f112c07286ef5c53d20e0c5f8d6"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/pip/_vendor/bom.cdx.json",
+      "sha256": "5c78ac0296d2e95805bdad6b8dfbdaa292eab2506bf0e519f4a4c1a6fc4310e8"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/pip/_vendor/cachecontrol/LICENSE.txt",
+      "sha256": "86eeee87be2a43f3ff1f56496f451f69243926f025fedbb033666c304c4c161b"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/pip/_vendor/distlib/LICENSE.txt",
+      "sha256": "808e10c8a6ab8deb149ff9b3fb19f447a808094606d712a9ca57fead3552599d"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/pip/_vendor/idna/LICENSE.md",
+      "sha256": "1a9a4f0e3d479a27240ddd59a9137a66ab4a0f9dfdc8ca6188cc0bfd85187f04"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/pip/_vendor/urllib3/LICENSE.txt",
+      "sha256": "130e3a64d5fdd5d096a752694634a7d9df284469de86e5732100268041e3d686"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/pip/_vendor/vendor.txt",
+      "sha256": "11885a895536bbc3dbf956f493d775fab0ba0bcde182b8d2549f2cbd2ed9fd76"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/pip-26.3.1.dist-info/entry_points.txt",
+      "sha256": "41cba332ff90ea8cc19b2e3232949f248d8299f45327ff9d31f2abd764b03d9d"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/pip-26.3.1.dist-info/licenses/AUTHORS.txt",
+      "sha256": "f8998e1ed3151771c2fbc899ccf0e18b0817d425dff4983eb0fede4e48db47e4"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/pip-26.3.1.dist-info/licenses/LICENSE.txt",
+      "sha256": "634300a669d49aeae65b12c6c48c924c51a4cdf3d1ff086dc3456dc8bcaa2104"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/pip-26.3.1.dist-info/licenses/src/pip/_vendor/cachecontrol/LICENSE.txt",
+      "sha256": "86eeee87be2a43f3ff1f56496f451f69243926f025fedbb033666c304c4c161b"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/pip-26.3.1.dist-info/licenses/src/pip/_vendor/distlib/LICENSE.txt",
+      "sha256": "808e10c8a6ab8deb149ff9b3fb19f447a808094606d712a9ca57fead3552599d"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/pip-26.3.1.dist-info/licenses/src/pip/_vendor/idna/LICENSE.md",
+      "sha256": "1a9a4f0e3d479a27240ddd59a9137a66ab4a0f9dfdc8ca6188cc0bfd85187f04"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/pip-26.3.1.dist-info/licenses/src/pip/_vendor/urllib3/LICENSE.txt",
+      "sha256": "130e3a64d5fdd5d096a752694634a7d9df284469de86e5732100268041e3d686"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/pluggy-1.7.0.dist-info/top_level.txt",
+      "sha256": "c4a4824616a2faff4c724bccb96a8dcf5e9cd6d6ec98e820a0c4b04e07296071"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/psutil-7.2.2.dist-info/top_level.txt",
+      "sha256": "8023619f9ef0ce4b038d20084a680c2746a25f342e964d062616f6f81032620c"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/pylatexenc-2.10.dist-info/entry_points.txt",
+      "sha256": "a099d6baf7ebf065b1bf12dbaea9972c2c64c57803267e57df364c47877c6e0c"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/pylatexenc-2.10.dist-info/licenses/LICENSE.txt",
+      "sha256": "90b6f8fc23cb0328a9678562627fb2ebc5f9c871712fad698d781869eb02862c"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/pylatexenc-2.10.dist-info/top_level.txt",
+      "sha256": "e8d70cd6f1c40d0a287b9e1fcc2af1ff5c7a0dbf5fc80122963218962483a9ba"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/pyparsing/ai/best_practices.md",
+      "sha256": "aa53ca4e679311869a005446930477133ba43fe4de2052f3a18389ce85417086"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/pytest-8.3.5.dist-info/entry_points.txt",
+      "sha256": "f083eb1cf1f72cd650eefe6d34439c35365893f4a178d83ae23b1333d7aba8be"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/pytest-8.3.5.dist-info/top_level.txt",
+      "sha256": "cb2863be65c7efe24e6a84087663501cfba8042c4ec974b78c8b61b3fe82f00e"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/python_dateutil-4.0.0.dist-info/licenses/AUTHORS.md",
+      "sha256": "56004c45a95e9ee5582ea60f9a7ee42179c8594c7b9c245bbfb4a3445b4af640"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/pytz-2026.6.dist-info/LICENSE.txt",
+      "sha256": "be8b1a37ebe26c592a90f6c0eb33103a7f383ce2f4d7498c0af9a526990a07b8"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/pytz-2026.6.dist-info/top_level.txt",
+      "sha256": "eb145896df77e2fd721dbd4922b5e01f21b19f772a002bddfb213cb248bf91c7"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/PyYAML-6.0.2.dist-info/top_level.txt",
+      "sha256": "ae98f42153138ac02387fd6f1b709c7fdbf98e9090c00cfa703d48554e597614"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/qiskit/providers/fake_provider/backends_v1/fake_127q_pulse/conf_washington.json",
+      "sha256": "bb40aae075936a74422e3661c9d135f01d0d4aca20ee05911848cf2161a91561"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/qiskit/providers/fake_provider/backends_v1/fake_127q_pulse/defs_washington.json",
+      "sha256": "2ce7d549c9037d533a9d3875b39d960c1da91eedebf99b4a48ef8b4fac4b7d3c"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/qiskit/providers/fake_provider/backends_v1/fake_127q_pulse/props_washington.json",
+      "sha256": "7c30d6c731810719438df47fc7695d5e1275f156221fe28d4bbeb7c74c9b5190"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/qiskit/providers/fake_provider/backends_v1/fake_20q/conf_singapore.json",
+      "sha256": "f8172e995f0aef6ab6f808651d07baa018f2282290e6b09992727e8c07ccf033"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/qiskit/providers/fake_provider/backends_v1/fake_20q/props_singapore.json",
+      "sha256": "7f07badca428d6f05b676e65718ebf55e3014f55f82ea0542ff66d3f16714c23"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/qiskit/providers/fake_provider/backends_v1/fake_27q_pulse/conf_hanoi.json",
+      "sha256": "4b43a84d232abd515de1de8e0f0f4327a950bf9ae975b5907d524e79310a2412"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/qiskit/providers/fake_provider/backends_v1/fake_27q_pulse/defs_hanoi.json",
+      "sha256": "9c379d02fadcfdb30a87fb7a663fd9e0b4ebf5d790ffd3fd7c74dd3068b88a44"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/qiskit/providers/fake_provider/backends_v1/fake_27q_pulse/props_hanoi.json",
+      "sha256": "7d99aa4ea803b3c7b79a880949750a8f59f0630408aa9a00d990a4036c48d47c"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/qiskit/providers/fake_provider/backends_v1/fake_5q/conf_yorktown.json",
+      "sha256": "723302fc8edef54e855edccf74e4774e7905fe5c4daeece2f1af1fca30d4375c"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/qiskit/providers/fake_provider/backends_v1/fake_5q/props_yorktown.json",
+      "sha256": "378596833d40268b937136cc38dbd3ab5a5f697d3b9fee7634591cb41e6e7b87"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/qiskit/providers/fake_provider/backends_v1/fake_7q_pulse/conf_nairobi.json",
+      "sha256": "d593642d1fa3701441b668aa006288e64e46d92510a0eabd5e50d47799841903"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/qiskit/providers/fake_provider/backends_v1/fake_7q_pulse/defs_nairobi.json",
+      "sha256": "40b6b2d7773783e6146bec759916c5398050b3b49d67a2df24349c23dbd0d8d4"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/qiskit/providers/fake_provider/backends_v1/fake_7q_pulse/props_nairobi.json",
+      "sha256": "df1be187cabbb44d856ec9c65a854dcfbccd73fbfce8c406a950e086528576f6"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/qiskit/VERSION.txt",
+      "sha256": "d63588ea4b78e83a37d1219d7c9f625e5080a5b269d1784819cba93a86c14ee1"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/qiskit/visualization/circuit/styles/bw.json",
+      "sha256": "b8585dff1eb41cc9571341beb25369b9f4e7ab875131516d1745735132577a54"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/qiskit/visualization/circuit/styles/clifford.json",
+      "sha256": "75e083eb48376bca497fc32432e2527e63ecb1d8b4f2268147d28a7a2ba62f3e"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/qiskit/visualization/circuit/styles/iqp-dark.json",
+      "sha256": "583b2f756227d231a9f1d78566195c9a588d28f62d8796754b1396021b0e6fde"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/qiskit/visualization/circuit/styles/iqp.json",
+      "sha256": "6903f0b608e33bd607d74837ee97e9eb90b31fdb40f13e79be53bfe3a33cd3d4"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/qiskit/visualization/circuit/styles/textbook.json",
+      "sha256": "fb63caf3d37cfe74c843fd457dd49bc2f2daaf51d8ef9c70990fc4cb77a12740"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/qiskit-1.4.2.dist-info/entry_points.txt",
+      "sha256": "f1fe0ee996c5008af9033b0fdf05a8b1ba7a9f8fd623eb181a48080fd63d2521"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/qiskit-1.4.2.dist-info/LICENSE.txt",
+      "sha256": "a546e646e3ebd602534d3599bb673c5263529edcfea4374a7c647ef3a3519289"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/qiskit-1.4.2.dist-info/top_level.txt",
+      "sha256": "fef8c55cbbfbaab1f2249382dbe2577c6e78a385d0ca05bd1ae40fc60b52b7d4"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/qiskit_aer/library/instructions_table.csv",
+      "sha256": "536944797303de4ba04622b66ba7ebe5c23db3075d23fc0c2cc6f2aa79156504"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/qiskit_aer/VERSION.txt",
+      "sha256": "0f305403349162fe328624f2997e15cf6246657deb04d0739be8904ce1501b0a"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/qiskit_aer-0.17.0.dist-info/LICENSE.txt",
+      "sha256": "c73d447b89d92523454e32a4fe8b5d34f5c5db2414cff5a6e767271792eebd5f"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/qiskit_aer-0.17.0.dist-info/top_level.txt",
+      "sha256": "2d9143032b92e0a0d294cd27f7da08e37ef58b2d1dc6cc2233b959556d86a424"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/qiskit_machine_learning/VERSION.txt",
+      "sha256": "ceb9b2c03afb769df3b1e518520c4e1798e9a3313a1c5ffffcb054fef5d6d6fb"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/qiskit_machine_learning-0.8.2.dist-info/LICENSE.txt",
+      "sha256": "217ac15dbcda2782e004f5152886d847988c6367aaa0c4fc8c355363c21bd224"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/qiskit_machine_learning-0.8.2.dist-info/top_level.txt",
+      "sha256": "758e7acd7fb39c91ec85a439015f60f08ab2410c2bfe358794f4b93ec485860a"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/rustworkx-0.18.1.dist-info/sboms/rustworkx.cyclonedx.json",
+      "sha256": "27232bb7f08f1087ab3be224d800d69c97939182ed188c8674b5a456bf0e25a2"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/scipy/fft/_pocketfft/LICENSE.md",
+      "sha256": "c04661685cff9d8035fe1c4c3ab357e7f7633cafc06a73e9d90c3c5fede8a86a"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/scipy/io/matlab/tests/data/japanese_utf8.txt",
+      "sha256": "ae0c62047ef1984285f75664077a0c2eba800415c83443073d70ca7595cd0446"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/scipy/ndimage/tests/data/label_inputs.txt",
+      "sha256": "a0128e8e5c8eaa40c444579fbb28e5b0f7957c64727e60dcfae89ac2e31ecb80"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/scipy/ndimage/tests/data/label_results.txt",
+      "sha256": "84d3c4f1838f9b9319d7af48e1ce499c6d9c5b195e3a529d746d55740f859f76"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/scipy/ndimage/tests/data/label_strels.txt",
+      "sha256": "7cb8cb0826fbd90757e7990ab2c65dc20dbad92695e4d81d206fc19ff80f1d28"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/scipy/spatial/qhull_src/COPYING.txt",
+      "sha256": "962452e737df7c743a3dc2744232071028b8c0450e7674a55057c330ea1977eb"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/scipy/spatial/tests/data/cdist-X1.txt",
+      "sha256": "2d3c5f243e47cf18b49a63338730a0a7475425f96b83a3b976e8fc2d5c5af650"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/scipy/spatial/tests/data/cdist-X2.txt",
+      "sha256": "4dbdaaf2229b3ef525c4efe7d6905f6245afbb5cff2ee05cc055c221166004e8"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/scipy/spatial/tests/data/iris.txt",
+      "sha256": "b1689ce7802e0c4dc8c8b93a5cec3405cc824b3af90645eba4325cec1d343934"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/scipy/spatial/tests/data/pdist-boolean-inp.txt",
+      "sha256": "0fa90c0bc38ae47d99e86d3b979f7656d1043677a1c32f30b8cd6b8d5abbc175"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/scipy/spatial/tests/data/pdist-chebyshev-ml-iris.txt",
+      "sha256": "62cc35f7aff143f029c0a89a07b39767e815be1be1147f30519030ec47da713b"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/scipy/spatial/tests/data/pdist-chebyshev-ml.txt",
+      "sha256": "8ed3e667083901fa48a26fb0323b72f3fead23af5e3d49c9ede61d17216af46e"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/scipy/spatial/tests/data/pdist-cityblock-ml-iris.txt",
+      "sha256": "59fddd56685a9fc104622280b2b80de5634c980987f6ff4d8c9a4ee3145d98f1"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/scipy/spatial/tests/data/pdist-cityblock-ml.txt",
+      "sha256": "68c192576f1c8ca215d8245f751db366c8ac967ea8c62d6d6106f167db6e30ca"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/scipy/spatial/tests/data/pdist-correlation-ml-iris.txt",
+      "sha256": "3dd541ff7d0ee421cbf66b3c2910759058acc29f5279df02579e34590bcd6897"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/scipy/spatial/tests/data/pdist-correlation-ml.txt",
+      "sha256": "543817ab1def527dbaaf511915c4a4fabab5fb079fd965457280562c6f33beba"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/scipy/spatial/tests/data/pdist-cosine-ml-iris.txt",
+      "sha256": "ab99ebbc3cb2a9d96dae3051c93e5e1554085becb62206f625d0bcb4101797b1"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/scipy/spatial/tests/data/pdist-cosine-ml.txt",
+      "sha256": "9cb2b9c83b5c994facbe861e2cfb99668a25669c66a4e69e2ecc0b2d1e50a063"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/scipy/spatial/tests/data/pdist-double-inp.txt",
+      "sha256": "d94ccc22fcffafb653d93c2dfa31fea6cb7402fb9ee2e78665ece4ed3dbfeaad"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/scipy/spatial/tests/data/pdist-euclidean-ml-iris.txt",
+      "sha256": "556326ccbda33ffbe10f34c1858b591fbf9504a245a5a7d144eade7c37a89162"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/scipy/spatial/tests/data/pdist-euclidean-ml.txt",
+      "sha256": "2a7f2f1ead7b21b5ad8f51bd5f308563512e5c54cf9c3ee05fd1705b62929b8e"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/scipy/spatial/tests/data/pdist-hamming-ml.txt",
+      "sha256": "3aa8c7c2ba860709b0b1f4de3767c8d44162592a4e03a665658c0dd76d58b35a"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/scipy/spatial/tests/data/pdist-jaccard-ml.txt",
+      "sha256": "9e3fc9610e9b7ef8651432aee4e0bfcc178eccf2a07b0926a7149c2443c0ce1b"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/scipy/spatial/tests/data/pdist-jensenshannon-ml-iris.txt",
+      "sha256": "c33d4ef841d94f6703c05b68c386682d64204bc598e833f36ff224f525c0f05b"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/scipy/spatial/tests/data/pdist-jensenshannon-ml.txt",
+      "sha256": "ae9b3903050ae14a7da82477c00135c1fc2e284e5fb4a6531c284f607d21b1f0"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/scipy/spatial/tests/data/pdist-minkowski-3.2-ml-iris.txt",
+      "sha256": "adf5ae43846049f634928fe3aa54938d02096060877846c4c231d8a400bd22fa"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/scipy/spatial/tests/data/pdist-minkowski-3.2-ml.txt",
+      "sha256": "8ca940f3b95d1a87fc9dd64b915f65f7bf93b21dae5d3225c9946c3285abd200"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/scipy/spatial/tests/data/pdist-minkowski-5.8-ml-iris.txt",
+      "sha256": "6d660d4fb5eaa4b4c691004c7e708527b6e7a31a28665cdf234fcee7850eaae2"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/scipy/spatial/tests/data/pdist-seuclidean-ml-iris.txt",
+      "sha256": "6c6201ef28090bc0861c0a152adc0e74f800a833396f37dfa60c5831308a8264"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/scipy/spatial/tests/data/pdist-seuclidean-ml.txt",
+      "sha256": "83dfaabd2038a9ee12d313f19d36b5ef3a9ae19f8fe52d13575800b1bafe440b"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/scipy/spatial/tests/data/pdist-spearman-ml.txt",
+      "sha256": "be98017cc96b5141fe9d89672ea9bf32cf8c223ae03a53425be4d6f02e186a7d"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/scipy/spatial/tests/data/random-bool-data.txt",
+      "sha256": "b327511bd68be821fd8bbf8db795f698dc900ecbbd382d5f6d40fe31176de5b7"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/scipy/spatial/tests/data/random-double-data.txt",
+      "sha256": "39c9ac28949b8bf798eb995de748806ada1d4b3c3637115f0c92031f1d253a94"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/scipy/spatial/tests/data/random-int-data.txt",
+      "sha256": "b1a1d890ad02311cd5efc455d7cb54188178b8a4253aa90de1c116a83e209c5c"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/scipy/spatial/tests/data/random-uint-data.txt",
+      "sha256": "6816c4b75b6575722f02f90331b4abf5675d9315ed3136b4e50abc8f8b39e421"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/scipy/spatial/tests/data/selfdual-4d-polytope.txt",
+      "sha256": "c7e73fb0333c6a54f075a8fbbd8bc601012c8eb83a9f92f2706aeb3d1e1d958d"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/scipy/stats/tests/data/studentized_range_mpmath_ref.json",
+      "sha256": "648011c3a3264a64243e998b286bab9c5fd6c5c66a4315099a0a15b28a132485"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/scipy-1.15.2.dist-info/LICENSE.txt",
+      "sha256": "f250e7cef15fbd99e8680093d112d7aa7579535b99995268df6c89ac926eb607"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/setuptools-65.5.0.dist-info/entry_points.txt",
+      "sha256": "dec880bb89189b5c9b1491c9ee8a2aa57e53016ef41a2b69f5d71d1c2fbb0453"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/setuptools-65.5.0.dist-info/top_level.txt",
+      "sha256": "77dc8bdfdbff5bbaa62830d21fab13e1b1348ff2ecd4cdcfd7ad4e1a076c9b88"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/sklearn/datasets/data/boston_house_prices.csv",
+      "sha256": "7a466565aac125cb5c48341e3c5fde95715cd25769925af0d71bffd8e7cdfc9f"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/sklearn/datasets/data/breast_cancer.csv",
+      "sha256": "ff5fc1f247213db5fd49539610bcd5a98033bbd0307524fde3127251752aa073"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/sklearn/datasets/data/iris.csv",
+      "sha256": "f9e3809b56cc0f2f2f69554b7a0ea04e94d0e2c21343c86593eaf5581551dab6"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/sklearn/datasets/data/linnerud_exercise.csv",
+      "sha256": "f274d9e28743bc6819e421f862aebe7c8786af1675f1c65d60e7dd3aa166df0e"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/sklearn/datasets/data/linnerud_physiological.csv",
+      "sha256": "227e175c1cad0676fd4381c1957f6015675567e9e942dae5d0336aa8d9d13a89"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/sklearn/datasets/data/wine_data.csv",
+      "sha256": "a5f9961298dc86deafae12b9ee88a283508cefa03cd1f719e9dfe581ec898777"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/sklearn/datasets/images/README.txt",
+      "sha256": "31cba383b6051469b3eb9e67e8c0fbe53ac3fbb0223600987063e1c5fee7fe63"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/sklearn/datasets/tests/data/svmlight_classification.txt",
+      "sha256": "6fdf14d47741211e278f8307df8d4201fd7b84373aca653cccb4b308c1117dd9"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/sklearn/datasets/tests/data/svmlight_invalid.txt",
+      "sha256": "254af02a1e122390e3a275ce1ade9476afdaea8f95ca4b79564b5dcbc85b1ee1"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/sklearn/datasets/tests/data/svmlight_invalid_order.txt",
+      "sha256": "9e742c1c90ccd69dd4311bc11845083cd23a0c514d25a986b8ab2df0555d0710"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/sklearn/datasets/tests/data/svmlight_multilabel.txt",
+      "sha256": "7cbead9a30edb42a23e517310442333f252d2819d27ae5825f60293658f9cb50"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/stevedore-5.10.0.dist-info/entry_points.txt",
+      "sha256": "a444b1060a98715579c1ebd0a4a04b428badbd65a12324596c4ce1b03f73fcb6"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/stevedore-5.10.0.dist-info/pbr.json",
+      "sha256": "bbedc0eaf73b7978b2e47d086ec1ec92b7926c7b3e507dffd0d3af886521cad8"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/stevedore-5.10.0.dist-info/top_level.txt",
+      "sha256": "aed3942c885ab993971620201d108305d9ea6f4c0ac40f8da8b96fa3f6ff48e3"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/symengine-0.13.0.dist-info/top_level.txt",
+      "sha256": "012c5fefa968f1fd67ffa50bfd9e6ddbba1e3149a44523334c0b5877373564cf"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/sympy/parsing/autolev/test-examples/README.txt",
+      "sha256": "d02e26fe72d139e57927c9cc7e6dd16047d881026a9a51d9682a550f6e1ba106"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/sympy/parsing/latex/LICENSE.txt",
+      "sha256": "007bc30a58fa40a996e772047120de4eaf31f5110e4f9c3b5f93fcdfbe2eaca1"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/sympy-1.14.0.dist-info/entry_points.txt",
+      "sha256": "4a9faf2c9a26e0f4658467d8e91a54adeed28d89b7dc936af4d0b0086796f9f4"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/sympy-1.14.0.dist-info/top_level.txt",
+      "sha256": "7a55dbe717e32dd8e0492a10164e3fd90bb7969d8221a82517d310b5f2281fba"
+    },
+    {
+      "path": "obscura_quantum/.venv/Lib/site-packages/tzdata-2026.6.dist-info/top_level.txt",
+      "sha256": "30ee90a82d3146b37aec687dc54fe732669dc015656333cd92afe1e2062ecda4"
+    },
+    {
+      "path": "obscura_quantum/artifacts/aer_kernel_benchmarks.json",
+      "sha256": "c44a0990b70f7cb6b52f15be559293f615bc98f7db7473d5f4dc8af48f8ae452"
+    },
+    {
+      "path": "obscura_quantum/artifacts/dataset_manifest.json",
+      "sha256": "6ef82732304d628805dfed99b328ccdc986dd029ccd621f550763af938be5c86"
+    },
+    {
+      "path": "obscura_quantum/artifacts/experiment_results.json",
+      "sha256": "5fbc65dbfebd335bea35d6957560efa5c3eb98b92c573416fb47e1eeefda61d4"
+    },
+    {
+      "path": "obscura_quantum/artifacts/feature_mapping.json",
+      "sha256": "fc94df82e4c70e7467eda40de43ebb329f301f28e210986f320c7d15a3d8d8c4"
+    },
+    {
+      "path": "obscura_quantum/artifacts/kernel_benchmarks.json",
+      "sha256": "0b6331ebe91e7df5326e872594f0b1a2038edb2b075ff143a4260ce519b4256a"
+    },
+    {
+      "path": "obscura_quantum/artifacts/quantum_diagnostics.json",
+      "sha256": "7ef59574f4005c88dbc644bc3b0fb24eba8d372f815f98ea39052b3d40cfa910"
+    },
+    {
+      "path": "obscura_quantum/artifacts/README.md",
+      "sha256": "3f000ce9ea8573b8e2d685b9afe99bba2620d0a7cc900a8a3198a92ac3a06c47"
+    },
+    {
+      "path": "obscura_quantum/artifacts/sampling_manifest.json",
+      "sha256": "a07c0ea02a1c879aae5417750c4d1a29f3042e43f0d3bd5525851644fb181083"
+    },
+    {
+      "path": "obscura_quantum/artifacts/test_window_benchmarks.json",
+      "sha256": "6af75887c2c4132691274d7f5a2383c43fd5ed4efd368908e45394935b15a896"
+    },
+    {
+      "path": "obscura_quantum/artifacts/training_size_sweep.json",
+      "sha256": "0468ffd71d47784b74de226bdae6093aaaf6546fd126e39ae0cb0369bbd8c568"
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/initial/autoencoder_history.json",
+      "sha256": "ad067ff658b78c80114ebade40c928a408e69c6d3c62876b41957e0e76a080c9"
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/initial/fraud_aware_autoencoder_history.json",
+      "sha256": "5ae0c2a3be0c408dd9b3fd64495e644ee3c97d5a393a555a20f3cf96d098e571"
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/initial/status.json",
+      "sha256": "f16018245de992dbcc1245a4d8d0af6229b79535e6269e52c93f57ba4fc84a30"
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/initial_retry1/autoencoder_history.json",
+      "sha256": "ad067ff658b78c80114ebade40c928a408e69c6d3c62876b41957e0e76a080c9"
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/initial_retry1/fraud_aware_autoencoder_history.json",
+      "sha256": "5ae0c2a3be0c408dd9b3fd64495e644ee3c97d5a393a555a20f3cf96d098e571"
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/initial_retry1/model_comparison.csv",
+      "sha256": "6fc0223c96837e91852229c2011d0da6e0e65bcdcb3c08457b3583f67a5f5948"
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/initial_retry1/progress.json",
+      "sha256": "9703486f180a1fd9bb7887b50e23434b20ffd9f928c2bdf9be96b56e18d4f24e"
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/initial_retry1/quantum_benchmark.json",
+      "sha256": "8d6b85634e7e4decf9967c54f96bcc2b514ab5f568bbfe47922515e8d22f2373"
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/initial_retry1/reproducibility_audit.json",
+      "sha256": "640001db10f431a7bf861c6a54e9d029083ce2a4c388a9dd21598b4254d64675"
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/initial_retry1/results.json",
+      "sha256": "96ae37c3c8abb961f503a6b10735f071714a583e0fb410af7609b4bf01b505ab"
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/initial_retry1/status.json",
+      "sha256": "4d13b0d22ab7102144b4ea63930818db6cdcc6d39e682dc054f2e27944dda523"
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase2_5_protection_manifest.json",
+      "sha256": "c3f5694c92551834c32e6cbe0dd40e7a89a963f10629bc44a1773a8043cf9b03"
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/autoencoder_history.json",
+      "sha256": "ad067ff658b78c80114ebade40c928a408e69c6d3c62876b41957e0e76a080c9"
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/cache/states_232bb0b465afec71a4c1de25a4ca18b5fc7882c139bb8d3e1b6b47b7482787b7_q4_zz_reps1_full_aer_statevector.partial.json",
+      "sha256": "decd9dd8a5dda90b8abc3bb0e12311d94b6ed8c1a28c5f849676f715e4e2aad9"
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/cache/states_2e069277089a8282d1b53d46b375a0eef02afb5b57271f200deac97f506f2a37_q4_zz_reps1_full_aer_statevector.partial.json",
+      "sha256": "2a50b1d4deff9cba38e2a20e2be5e110e3c3ad119480d5fc49ade620894379ce"
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/cache/states_3e04ef854c4a785d2d1cb1d2a75f4a259831b144f675de9f21a2853c276ea49d_q4_zz_reps1_full_aer_statevector.partial.json",
+      "sha256": "2ce7f9606815552f98089b81abad34b29966cd6bf127075cef00b95c9845ab3a"
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/cache/states_3ec25c5cecd53ecc98b911d73b6c097366be1cc817f2fef1a6c03b5bc1bdc577_q4_zz_reps1_full_aer_statevector.partial.json",
+      "sha256": "f5c4f5d14dc3924929669b754d58361bb4f215250721608b92120f6668346adc"
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/cache/states_7a546e082d9c327bb732294c96f742191459d4ff58632a910d099a9c69ff4c84_q4_zz_reps1_full_aer_statevector.partial.json",
+      "sha256": "ce8710475d227cfa7bf2d3b75bc7c673366b757412d8cb8dbf56cdc389eaa13b"
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/cache/states_9de361192efaa1eb4bf56ca139b11825cf4061f7cb5cc46c9d801d670f68b11c_q4_zz_reps1_full_aer_statevector.partial.json",
+      "sha256": "08fe3c640cb2946cf29d7c21b66098c6f620ac12b7b72fba473c7c455cc79c5f"
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/cache/states_bf2c37b370c8563d136c81ca89e77b18b74f032fb626bc4c1a90d33596645976_q4_zz_reps1_full_aer_statevector.partial.json",
+      "sha256": "da8b24fe92f55f5f5c58ab7ddaa35339a94d027c9249c2639f5aab4bdd059b4a"
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/cache/states_de0107a2581b54293121a30cc8f7a24bff336d1259b9621965f504a101cad12e_q4_zz_reps1_full_aer_statevector.partial.json",
+      "sha256": "7800e2ffc6b80c93fdce2892c3b7fab9fb90c9fff1a9be02e95ffbd62a8f54be"
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/cache/states_f32aa8470aa2f94da5ca85aed00955c2748ab274e0feaa5ab13a6161ba5485e3_q4_zz_reps1_full_aer_statevector.partial.json",
+      "sha256": "46b0a2ad8800cca4be0755336a18f9a4a7570e01d3d9a4f1ea9b67342f4a9471"
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/fraud_aware_autoencoder_history.json",
+      "sha256": "5ae0c2a3be0c408dd9b3fd64495e644ee3c97d5a393a555a20f3cf96d098e571"
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/model_comparison.csv",
+      "sha256": "6fc0223c96837e91852229c2011d0da6e0e65bcdcb3c08457b3583f67a5f5948"
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/progress.json",
+      "sha256": "9703486f180a1fd9bb7887b50e23434b20ffd9f928c2bdf9be96b56e18d4f24e"
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/quantum_benchmark.json",
+      "sha256": "b3c869fa6b5138ff3d1a11b27acb4d35db2429632d21007e09c95b925b983d6a"
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/reproducibility_audit.json",
+      "sha256": "699bf02e5203d5524aaa47d504bd61ccba4a98500a6b572496809375da4cf72a"
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/results.json",
+      "sha256": "30ac96cfaa07dbb20154828a996a834bed303067d4cca929bd1cf70e07fa56e5"
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/run_history.json",
+      "sha256": "b3c0711799b84cf52ade999b34734a2279ff309188e924094baef10e5421ce3f"
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/phase3_final/status.json",
+      "sha256": "3cab004b351e7baabfa84632c9c1b56631f61d3781581895a1d2c2622672edcc"
+    },
+    {
+      "path": "obscura_quantum/phase3/artifacts/preflight_benchmark.json",
+      "sha256": "1958e46f796c7c3cb15d20ff7a326dcf4a922484bb80bc3547c0167c1d203c63"
+    },
+    {
+      "path": "obscura_quantum/phase3/README.md",
+      "sha256": "0250211fc05722c4f6309a241cd6ad95383a47be62f68439198286cd7729115a"
+    },
+    {
+      "path": "obscura_quantum/phase3/reports/implementation_plan.md",
+      "sha256": "c29993034a3c8608f45e7c8d1f46a402dd3e7e86f5329416fbe991bfc1e7a993"
+    },
+    {
+      "path": "obscura_quantum/phase3/reports/phase3_report.md",
+      "sha256": "97ca337ab0f7946fdec4ff4101411d11dfb69c15e9efc61fbe44edca8d947ac0"
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/audit/candidate_audit.csv",
+      "sha256": "94f60f712cb769dfb913f58f4658e5dbcc87e86b6218e870e2bca670738312fe"
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/audit/candidate_audit.md",
+      "sha256": "5570baff042f8694ec8872435619d2324b2d203f865ff9b7e47b7d6a9f0772fd"
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/audit/qsvc_d8_recalculation.json",
+      "sha256": "4b03fe6123439a03902efe06a3a9db460853e75b87e9ae881369237969537d58"
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/audit/rbf_d8_recalculation.json",
+      "sha256": "84b48a73a4dc7af0c81e1baaba8437ae9be03659ee27e473dd04452f06bc7135"
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/audit/selection.json",
+      "sha256": "86c31ca2392915a5b2e33c4c8f0a51f89a397f0bdb7ad3abc58e322f64502fe2"
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/audit/stage_b_audit.md",
+      "sha256": "6757c166946b1d93a11681af28a23541d6afb0d615df12fc2349e423e807db8d"
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/final_model_lock.json",
+      "sha256": "b2061bb9590fd1499bf557a69492d1416119d1fd3d84d26357431b561026b087"
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/finalization_report.md",
+      "sha256": "cea5d5780d6bdd83963b96bcd0349813efc7db22bbdcb30a30b50abc4c095f5d"
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/frozen_candidates/candidate_1.json",
+      "sha256": "8c43558cf953826b99c0e67df805542b809d4a070c8c8aaabddff38352e6b737"
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/logs/matplotlib/fontlist-v390.json",
+      "sha256": "61648e2d762dbc885c0a69be967ea65536c0aad67be27c22f4a783b658d7a7a5"
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/README.md",
+      "sha256": "217b6c0d05ed7b47cca92da7c05af43e6957e8deef6907cce16885b1a427121f"
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/results/bootstrap/paired_block_bootstrap.json",
+      "sha256": "acbd34cb4f9656d979e9e9c658b04439fcc1210b70b2a9d005fbb01a5f9d5496"
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/results/combined/cache/kernel_595463d2c68818186c3b7e8ccd21d47079d47ab37d34230b1f22056fce4e97e3.json",
+      "sha256": "42a5cc826ec3f8c273a40ab608e74ba8b2d813353a5a0ae10550aa853743ee66"
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/results/combined/cache/states_6647f2ee052fdaacf3c4a93fd5c3391b69c01a7c4aae8a4a35ec036f51b66e24.json",
+      "sha256": "b522d8ad99158e2d1cba8064913c264422711d1d30dc4c6afc61749b85cf7334"
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/results/combined/cache/states_6647f2ee052fdaacf3c4a93fd5c3391b69c01a7c4aae8a4a35ec036f51b66e24.partial.json",
+      "sha256": "c78a944a405eb92663d6aa3da343f14d25be37831e9753a4b5082001404afb4b"
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/results/combined/cache/states_ec80d981af6cb202b1678c67fa331bf96cb022ad1e786e70082412dda507537b.json",
+      "sha256": "51d8c327990315125f88107cdd7a3937c8fb5d64dd935b53774b18bcbfef56b5"
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/results/combined/cache/states_ec80d981af6cb202b1678c67fa331bf96cb022ad1e786e70082412dda507537b.partial.json",
+      "sha256": "44b1a7a1cb1ad60ff0701c306db380207adb21e1eebb72c8ad01f18c1ea54876"
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/results/combined/CANDIDATE_SUPERVISED_D8_REUPLOAD2/config.json",
+      "sha256": "4eb79c88e33b746638b75f63a68574b81819409c9738132d9f58874035f0cc95"
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/results/combined/CANDIDATE_SUPERVISED_D8_REUPLOAD2/result.json",
+      "sha256": "66696cde8fa91c0fe54dc10032ad107572eb65031c0ca6b382837af21d468548"
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/results/final_test/cache/kernel_595463d2c68818186c3b7e8ccd21d47079d47ab37d34230b1f22056fce4e97e3.json",
+      "sha256": "42a5cc826ec3f8c273a40ab608e74ba8b2d813353a5a0ae10550aa853743ee66"
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/results/final_test/cache/states_2bc38d10234705e4de856013ed5e92ec388fc06d75df32a81e7e7a7ad9f31fe6.json",
+      "sha256": "fdbf73595923a621188ca81bca261de87cc4879b87af20455153832e4a24bba6"
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/results/final_test/cache/states_2bc38d10234705e4de856013ed5e92ec388fc06d75df32a81e7e7a7ad9f31fe6.partial.json",
+      "sha256": "cfc65c769bdd730abff2335028bb5effbf5d59416c5545d55658b23d3f0b8643"
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/results/final_test/cache/states_d51d39b90d623c25680f1409f7cb77bf150486958c40d6d8eaefd33eb0f8a268.json",
+      "sha256": "64e9b7a04ac2b185797c929bc213ccf744046aa88497061b706e11a7185d920e"
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/results/final_test/cache/states_d51d39b90d623c25680f1409f7cb77bf150486958c40d6d8eaefd33eb0f8a268.partial.json",
+      "sha256": "9238c9ead54f89800a59fa756780237c954ab48d414d2fc67cdf20482468682e"
+    },
+    {
+      "path": "obscura_quantum/phase4/finalization/results/final_test/frozen_candidate/test_metrics.json",
+      "sha256": "ee5a2d147cc7f3decf4736160fdd55512d11bebf9e43ea62dc906ce95b4e9e1e"
+    },
+    {
+      "path": "obscura_quantum/phase4/implementation_plan.md",
+      "sha256": "5994de33bf3061ef24dac73c6d7064473f6c0c6ffe0fc6906d0375988512df7d"
+    },
+    {
+      "path": "obscura_quantum/phase4/logs/matplotlib/fontlist-v390.json",
+      "sha256": "68467e9b627aa7243fb56ee7cf6e1b1029b4891c2807a9727ff48f4b1aff0a7a"
+    },
+    {
+      "path": "obscura_quantum/phase4/phase4_report.md",
+      "sha256": "7a9aa85d6d353613f1a52ccc2a5b48435f008992c40d6877a7c56a9d2ef2ba76"
+    },
+    {
+      "path": "obscura_quantum/phase4/protection/integrity_report.json",
+      "sha256": "da493ec4a31fc465308c230ac2d0a0a2aa8de4d019131be1d4be1c56f31b0f20"
+    },
+    {
+      "path": "obscura_quantum/phase4/protection/post_execution_sha256.json",
+      "sha256": "bdb5458caf4365736268408b93a2e55852b070bdbf5a36096e2a9e4e4338e927"
+    },
+    {
+      "path": "obscura_quantum/phase4/protection/pre_execution_sha256.json",
+      "sha256": "cbab1262603fe30b1ab0d4bcacfaf83a8e0d945e41a7be3e49e02fa6df4bd85c"
+    },
+    {
+      "path": "obscura_quantum/phase4/README.md",
+      "sha256": "ad62c257459de0ca8a89100ce969efc3286daeb5b1a58ad4c0d63b2c16a27318"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/baseline/baseline_reproduction.json",
+      "sha256": "a2d9873b18597c0d8e9bb53439297c356a0940a2f2b76e18aa9245971221c375"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/kernel_3309b63c0d8a5dc058c03390c9a4d7fef00a737b1775f1bb186778998a16aacc.json",
+      "sha256": "d2b633ab45bd64d801250b9679dc63f9cddc687dbe0c65d10cd3101a70061509"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/kernel_36ab6ff3242dc5c230f483907565423e4bb9773d2812e9418e15dfe2c54fbdf7.json",
+      "sha256": "4a31c66372dd508e28f7f32611bbf75d497a5fa8a032ac04c48d54c3cb643876"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/kernel_3c866f1d8441246c0052d5cbf8715e3de55b0d43fe84419cacaacdd44dca273a.json",
+      "sha256": "c7d85f1d34bd90ee1ce04b0e34e99ec396da6efb6e64de67dcc0e33f0ae877d9"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/kernel_658198492b18916aa462fb6d57c180b720f3913c1c45e4842ce9d2b15f5365f3.json",
+      "sha256": "dace8b855650d3f3b97c8e30218e1c530524ab30969682c80d6b721279356572"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/kernel_668382f4dd7c19f412a364da04bea3dffde72d16b2ad4ceb7cd21a5258419841.json",
+      "sha256": "c590383f5c3359fc4866d22f732e59e1e5aae256c89d2bde7a563bd67abbc377"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/kernel_766415cdfe186cb4e655c196041e17b96878bef5674ff85196fbbbd0ae332fac.json",
+      "sha256": "955fe014c9d7eba5c970aedca2f7717514b57d8287455c4266ffed6d1a7fd2f4"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/kernel_7d49fe0c2f8b5d09687b133a6e636c352438546597547a37cdd18faf7f93ce84.json",
+      "sha256": "fc4a3f0f06cd409d4edfe57872029a649e87eeb9687fd7848ef22b1b83bd9b9f"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/kernel_998bf430d821a8313aa4866f81add52bb9bf79d25a05e1bbe4055b9780f36daa.json",
+      "sha256": "e6418ce077f04c9364c1a7d89f1324a595c16cc659a0339190e50433163fd4dc"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/kernel_a134177bc8e0792dc0859d06121b7c1f856d7d25c0545dc16d6745b2bcfcc735.json",
+      "sha256": "5e7c9c6aa6c15a5a37a91fe5ae903b7017deb9266991a90fc80931717b7410d9"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/kernel_a83a956db241c5bf5cc8649758d32b6fa377a8c74bc2d1561f75023e0585d98a.json",
+      "sha256": "b9820b3cdc1c7b1334dc5489696d5d4da6e1bf89fb9ee8f6572d85efbab9eaea"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/kernel_ac2917de841f878e5eeeaa2e9cd5dd8a7b711d8125074176e9d176c6ca17417b.json",
+      "sha256": "268b6ab963e16cc31491721aaf8d31ecf7094715f3a6cd95b722f7a5d6e2a4a6"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/kernel_e03f35579c870021335e931d5ebe168ab8c6f4597747aa89a5a4d8244c07a149.json",
+      "sha256": "993926a874fca97f58fcf28681ae216056b078ab6b0d36cc0761a3ba8c852e1a"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/kernel_f4045a446614908b388b27cd4f7596b23f589be97f605b818d0d92a78455ec46.json",
+      "sha256": "c26b3c18124cd16db1054b136c6ce787790e343ffe4a3e5996a784e710195df2"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/kernel_f8b831a1b4564fb7e85f558ec7bdcb7949e5def303c60ce08f1cde94f80bcd8c.json",
+      "sha256": "ededd9f21d6f8234b4e23def6b3c60e584fe6a68c539a2c9a5e8b43681330f60"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_04454b603212ab7a962a86882be41160aa0237fdb69b5994682d04868a8698ac.json",
+      "sha256": "418b584d16ccb88cff78c82ce6d3ead0da8151515d4f42f529684f0b7b1d89ca"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_04454b603212ab7a962a86882be41160aa0237fdb69b5994682d04868a8698ac.partial.json",
+      "sha256": "3fd34a837a3d677de5fd8634db067302214b5ca233c760dbe016144bf66454e3"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_0cf40665c2c76a827dff4e09c950d27373252fbd44e05dba7ec59d43ab689dd2.json",
+      "sha256": "a59b44415399549843129af2946b6d0bdb15575170b61ea748091e5fcab04a74"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_0cf40665c2c76a827dff4e09c950d27373252fbd44e05dba7ec59d43ab689dd2.partial.json",
+      "sha256": "599c5eaa69c39f07f475af76b04d4a073aa5faea6bf801157fc25d8132b7489b"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_0d43337df109646183ebf7b9ba40ec171e845dfcce3c2ef97a014d5ebe0ba81f.json",
+      "sha256": "3021ae97cfc7307761ee3b1c5a349ecb5ad1de82c1baf4e4a988cdc40d6ef02f"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_0d43337df109646183ebf7b9ba40ec171e845dfcce3c2ef97a014d5ebe0ba81f.partial.json",
+      "sha256": "17cd93d6aeb18bbc88d45f1cbe7a59b64404eb0215d76cb76cdb54bd473cced4"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_1799a15532198b10e6f0b52f678b5d09d6704b42b736835f2c17a9a6ce1702e4.json",
+      "sha256": "bf5905223937140f6d8489b98ddd56ea665137a63d8989ae90f341721b0b4519"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_1799a15532198b10e6f0b52f678b5d09d6704b42b736835f2c17a9a6ce1702e4.partial.json",
+      "sha256": "b24a755d101bba500625c0265269c08b0ba8e4bcf357ccef7fdd5efd4260398b"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_2ca757119371aa7e244e4c6f6ccd6cb302eb4e1ce2fe502a66a5d29be82f8ca8.json",
+      "sha256": "55fe2dadb21edbf675c8e83674e1624fd3c05addcddba7131bd9582e1c6c5d7c"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_2ca757119371aa7e244e4c6f6ccd6cb302eb4e1ce2fe502a66a5d29be82f8ca8.partial.json",
+      "sha256": "717f176d28fa5d3721cf9db99472956dbc23c6e6591e8c5520fbaf85b92532cb"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_34c882e0eea32efba7e147ba9d050d0d702b0c05ea0de48b61012514cb3ddc2f.json",
+      "sha256": "ca3b4c0d89a3b17dba9bad9ad194e6aedc631829bbd824b13b858698d11b7c3c"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_34c882e0eea32efba7e147ba9d050d0d702b0c05ea0de48b61012514cb3ddc2f.partial.json",
+      "sha256": "38d4607b0092a9e7f2f4330b4bc0d06d7f31733a4b639ad26d193e71bfd0c78d"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_408a62698d072f679ee2a7e5e46ae3b81284536b66547721e4c4bd913d8bac91.json",
+      "sha256": "9a56f849eaf96b7f968623d96490388df3a8982c7f0e8984531321a35dfadf6f"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_408a62698d072f679ee2a7e5e46ae3b81284536b66547721e4c4bd913d8bac91.partial.json",
+      "sha256": "1162ab95f1d252a2c2894d815868767fbb4cd4d97a64ffb443666c88208b66aa"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_4493d97dfd1c6614f4ef543cbd98b73abcf7ce38ce466b5386b77854aa5b0e4c.json",
+      "sha256": "7115dc076e502689d7bacf12493178a1da53f3ed66a9b17d45c1330cdeb159a9"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_4493d97dfd1c6614f4ef543cbd98b73abcf7ce38ce466b5386b77854aa5b0e4c.partial.json",
+      "sha256": "85395f7527edfe895e00f42aa7d4781fb191d56f2f58abb9dd8ca68171146080"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_4b5d6bf56665f60002ed9d9a0198c364ebb7a6c6e191dc8d6ea39c078332de23.json",
+      "sha256": "cea36b7d39cd2995631ca4276c8a02a54f6908930881241daf0ca5aea4ea7489"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_4b5d6bf56665f60002ed9d9a0198c364ebb7a6c6e191dc8d6ea39c078332de23.partial.json",
+      "sha256": "e15a1dc5134fad3454efb471647902d5e363ae995ce88643d32acc964d010963"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_51bf23ccd746e3faae058c6343bad7c1c21e9e1e1fe7fe202f23b39a28e4a684.json",
+      "sha256": "85351d2c2707cc68c02aec061a2de4f4103dcbfb631e7e75d43a9265f9260c1d"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_51bf23ccd746e3faae058c6343bad7c1c21e9e1e1fe7fe202f23b39a28e4a684.partial.json",
+      "sha256": "6982faa1c6fce22852f21cc781ed0fe6a8f109d5595a2ddd767b53efe0fe6a75"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_8c4a61adb0b06390822cb440a9085b481f112e9a3ec349fb8773e38ec4a15fc9.json",
+      "sha256": "978cf397d9a2c5e5a80705c25dbb9da8b1a26df31b53def58e646d253face38c"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_8c4a61adb0b06390822cb440a9085b481f112e9a3ec349fb8773e38ec4a15fc9.partial.json",
+      "sha256": "f21df91c1f0e442efea27d778ba5fa7263733e60d8a29bc71e5a9ab305b6aec0"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_8eb47baa731cdd372a1da0d4f8c10b223072441213bacd331a7bc4a4ab25c12b.json",
+      "sha256": "cd4b0f7687053ac11eadbe5e700c76b934996fbfbf01d0176511076e60e58ee0"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_8eb47baa731cdd372a1da0d4f8c10b223072441213bacd331a7bc4a4ab25c12b.partial.json",
+      "sha256": "aed2830302f15de57303130b0b039dd73c5df1f7473b333733872a07b00ac83e"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_907ef279f927361c6ac099da7c15c513c14fce0a1333ed0839276fd97a9143ce.json",
+      "sha256": "210638d5a7429a3cb481493e77ac17d89896c06f5cfa9f976b1c84b0e8eda452"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_907ef279f927361c6ac099da7c15c513c14fce0a1333ed0839276fd97a9143ce.partial.json",
+      "sha256": "17860826825cd1181fcebd74781c404e44a1a9b57ac7c05e6807401c5df204a5"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_9c1cc72df56d4d850281ea457764797eacc5aea88b4d3bb59a7d269e8ecbce45.json",
+      "sha256": "f648bd6a4e73ec4771e2f6280c5c1632cb33dd4a2c147c8ae9f2a8d32412db1a"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_9c1cc72df56d4d850281ea457764797eacc5aea88b4d3bb59a7d269e8ecbce45.partial.json",
+      "sha256": "1f84ffa0c8a75f75e46ff92defa02b9259c420ea6512b90c4ffbfba16b88850f"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_9eb7652f1b608f0a49d4bb57f44107292faf8ebf3db32f7cb4a41dc8465ec43b.json",
+      "sha256": "6b5f075fc645d49f958b0c96a72c261ec1898f8f103079fdc82bef6547026a45"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_9eb7652f1b608f0a49d4bb57f44107292faf8ebf3db32f7cb4a41dc8465ec43b.partial.json",
+      "sha256": "2c064645cf8dd2c61f2179001b7829fb2e79a7258af77133cab5aa9dd1ac7078"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_a149e03d59b64ea25c0a23d79bd5138d6f0bd2f741c46420de495d1cb4fb71c2.json",
+      "sha256": "e0c357648a8acaa0d689e1e8eaf871c812e80bc7380cd6ecc9109a97e390ae70"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_a149e03d59b64ea25c0a23d79bd5138d6f0bd2f741c46420de495d1cb4fb71c2.partial.json",
+      "sha256": "cc5be748e83d1717aafc3a4942e97f872b4e31e19fc2273e42cd3354e76c7023"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_ac3f8e2ef2193c3982693c7b88549be6acbea1c508d319043ca840573e7f9bb7.json",
+      "sha256": "3e3c6673dc2c79ba34fd54e2ab387b717a469f4bd7a8c73b730d990a8d1a4705"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_ac3f8e2ef2193c3982693c7b88549be6acbea1c508d319043ca840573e7f9bb7.partial.json",
+      "sha256": "7a4d5405ac3b72a5c54485b66101a8f873a7d7bc62d34ea845443d24939bcbdd"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_b9201af6a885ea2a29278ca051f45a2e3d7a0ddacb1fae9e7b10fcaadb61561a.json",
+      "sha256": "b7fabdcfae518759792b62c5f2b49042e3a291f4e20757dacf212d5775164552"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_b9201af6a885ea2a29278ca051f45a2e3d7a0ddacb1fae9e7b10fcaadb61561a.partial.json",
+      "sha256": "79dfd461ecff7003ec92f53b03e29ca720c614d352733e24d26c3ae92f5220b6"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_c2c9350d4bef046056bc9de314d3ee9fc8e7868a88423a68e8ca852e13229629.json",
+      "sha256": "d9927924f7e0c8f196520a448118177a8eb514cf363abda13b28b2a9f8407bf3"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_c2c9350d4bef046056bc9de314d3ee9fc8e7868a88423a68e8ca852e13229629.partial.json",
+      "sha256": "b326c50f28e97dde2170075b1aabe3dda1dbb9d9d72d82652ca17c697e11c1e8"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_c8d6eab0b5bdba4b4d15e0c79925f8c3c66da31c73726e953bc0d3e09ccc2a41.json",
+      "sha256": "104a2b4370223e2354b1c5ca3db874839fde53a121fcbb7a704246f0831ef1ab"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_c8d6eab0b5bdba4b4d15e0c79925f8c3c66da31c73726e953bc0d3e09ccc2a41.partial.json",
+      "sha256": "beaf09c6ed3ca36df448de2db0cbdfae745d6187b4bcf5b0ebcf92723254a96e"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_cbc6e2339ee2aa7644c136f383ec9717ef23e7da057dacb54f97517b5dd89c75.json",
+      "sha256": "0e43eda35e98a709b10afb467ed16a6de3a50c1c6daadcd784f6c694076ac079"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_cbc6e2339ee2aa7644c136f383ec9717ef23e7da057dacb54f97517b5dd89c75.partial.json",
+      "sha256": "6225e7adcafc88762d6bc2d045d5f831d1fd48439529eb6da046adfb331c38fd"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_d45fdad7047b24fa577f32899e1b29ab7efcb1c348cc87a9ed84db593392ffc3.json",
+      "sha256": "2945592790fb44bdf521ef035aef0279502fedb2a42e6d1ec6cf2fb0cef257a9"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_d45fdad7047b24fa577f32899e1b29ab7efcb1c348cc87a9ed84db593392ffc3.partial.json",
+      "sha256": "dadd2a7ef2be1c75fe5bb6e449fee4260c03b4bb3fbaa5a92380281806ae49ba"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_e8907e4a476e43e731d4973014047e5ae515b372c3b398ee7019507c8efd2b78.json",
+      "sha256": "3348ae704ea2a605c5229d1c580f1c86d3a70e5520b693ec6389602ca9830da5"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_e8907e4a476e43e731d4973014047e5ae515b372c3b398ee7019507c8efd2b78.partial.json",
+      "sha256": "2ba292248acbc567e46b5768db024bac0464a4089a093e34228b784bdca96b00"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_ec0a5814da474bff1f36e711ec0fb5f31e39528b0d184117ec0dd814683328d4.json",
+      "sha256": "ce26d47d06f11bf995971e98fe6b96d033a4991d46b4388871af3cfc62d79e29"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_ec0a5814da474bff1f36e711ec0fb5f31e39528b0d184117ec0dd814683328d4.partial.json",
+      "sha256": "01802d5a067667e3d3004d510526274b1eac108eba92145aeae35ab871d4940a"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_f0352b3add2e3fa7319f6cbc9e8f7c085925e59c32470703668b2e5bb0474b16.json",
+      "sha256": "136ac193aa1c768a1d1e5269aa07a57f8abcc2fe965d5a4a0b3b7eab6c6f8a45"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/cache/states_f0352b3add2e3fa7319f6cbc9e8f7c085925e59c32470703668b2e5bb0474b16.partial.json",
+      "sha256": "9328f2b079f51d5df15378923ca0c2e9fd772ade284c4014c5693ead360a53f0"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/experiment_catalog.json",
+      "sha256": "47b4041a208cd05d34b48c9c2d1182ea31764b96a835117a18a71cf7e8366a69"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/experiment_registry.csv",
+      "sha256": "7843046750eeffed22a33aa7219026200ad5f4711062714db7746c0afe65e14e"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/experiment_registry.json",
+      "sha256": "2460272c9d7aca2bb5fffa980d75525fffb872e8bcbe566ca2ac7c7177e62710"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/experiment_summary.json",
+      "sha256": "cd54e6776e2fd6bf1486121a5850866d8ee56de22bc6d104e2d552a7d2272e57"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_a/A_ORIGINAL_N1000_SEED20261212_QSVC/result.json",
+      "sha256": "e3ee314055ea92bea957091fbbf2d2cc16ff212448baff4d6ad5088a97e3f059"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_a/A_ORIGINAL_N1000_SEED20261212_RBF/result.json",
+      "sha256": "0c4bc133593d84c05daa1cef5424ae08559a3353f2187b130dd87fd287dcb195"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_a/A_ORIGINAL_N2000_SEED20261212_QSVC/result.json",
+      "sha256": "85c79af9106e649d3881cff0f7ea6dcae6c4e34461f9ffea62e934c5aebd49a3"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_a/A_ORIGINAL_N2000_SEED20261212_RBF/result.json",
+      "sha256": "4b1493b48535d25a12386603094aea95bb6fbde324ba657db8eda5779876b52d"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_a/A_ORIGINAL_N200_SEED20261212_QSVC/result.json",
+      "sha256": "49e29f2005f296a8dca9cca22b649e227b787d79a223e5e48853bdd69d909bcf"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_a/A_ORIGINAL_N200_SEED20261212_RBF/result.json",
+      "sha256": "a2c145689f29781fdeff3efeb11e6f7a7e362c8e744fc575e18b7a641874ee9c"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_a/A_ORIGINAL_N500_SEED20261212_QSVC/result.json",
+      "sha256": "bdfb8f8ea4145cbcb67256afd36d05cee77c8c9afa4835853f5aaf4d08969489"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_a/A_ORIGINAL_N500_SEED20261212_RBF/result.json",
+      "sha256": "015fa2457045308dcffbe5701113431dcefe7ca0ce5c93590504ea2a291fdf16"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_a/stage_report.md",
+      "sha256": "0d29aaa47e1638fc987265ec919abe9a9bdcf0a3f28251acde45c9ec07430e67"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_a/training_size_comparison.csv",
+      "sha256": "5d46ef992ec472cbaf5bbf5c76d7def6bb5092508f5c0b626a96b459fbc62d90"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_a/training_size_comparison.json",
+      "sha256": "d4f1505b63a261982e7b89ab9602ae645d297ba8c6439676c9cdb6bfff977d0d"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_HYBRID_D4_N200_ENCODER/result.json",
+      "sha256": "f27f40053c43ca6bd7b47a68b82eaf01b593232fa5a2de530b131ed76bb628ef"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_HYBRID_D4_N200_QSVC/result.json",
+      "sha256": "d94ec5bdc197b99751fe4609f6ce6772164038b3660fe8c406a2a3f47b3c91cb"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_HYBRID_D4_N200_RBF/result.json",
+      "sha256": "9c26407e4008527e350d376a2039294882367efbd89e7d537e3d25722f3fe829"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_HYBRID_D8_N200_ENCODER/result.json",
+      "sha256": "8596abaff864f091414cbaef4e502e8ff7a7df1f86bedf30b87fe3a23d4a1545"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_HYBRID_D8_N200_QSVC/result.json",
+      "sha256": "70430b086322743f91c2cacb10cbd625318dd48e9d18d096619c22fde3cc6af8"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_HYBRID_D8_N200_RBF/result.json",
+      "sha256": "1f2ce598f5c87678dce021d7e6223bfcea3263f488ea2581ec75751606037533"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_PCA_D4_N200_QSVC/result.json",
+      "sha256": "e8ea641c4fc4e01044d045c9a5beb95c3e19fd75f6396bd4119dc719cca6d6e2"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_PCA_D4_N200_RBF/result.json",
+      "sha256": "4f01745ce6c632dc36d1ab9407cb669cc4acc485f729706af5924d9cfe0cfb09"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_SUPERVISED_D4_N200_ENCODER/result.json",
+      "sha256": "de5ba62a76413095b634fe6a9db9978cd13b54b3c8dd310aa5a76a4b91b6cf0a"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_SUPERVISED_D4_N200_QSVC/result.json",
+      "sha256": "77ba90770fa8712a3315241392efe19a46ece92e93f0dd0d048b5b6a2aa56ec8"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_SUPERVISED_D4_N200_RBF/result.json",
+      "sha256": "61fedf1febd29b6c87e25c3aef7ffc9e0a03903a5e4097aa6b10b48d9d7722c0"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_SUPERVISED_D8_N200_ENCODER/result.json",
+      "sha256": "6797af7dff301ddfeb70fc50db91c89935cd39755e13df3df77a08ffca476745"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_SUPERVISED_D8_N200_QSVC/result.json",
+      "sha256": "1b3ebfe431430a27aa82c4782544001a9d47a51c68a5e19d4be4248a96ad3583"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/B_SUPERVISED_D8_N200_RBF/result.json",
+      "sha256": "b49bf6128c1d808547b9670078ae57a1659663f8735d54dee5ab8adc25e5f733"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/representation_comparison.csv",
+      "sha256": "409b87378d7268453ff5ddfa09bbe3152bb8beebc29cc970250a12eaf199385c"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/representation_comparison.json",
+      "sha256": "323f4a339eb26ef757e8095946bbbfac91be0005f279822a93e516c4ab6c3281"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_b/stage_report.md",
+      "sha256": "1fb2d1669651e379418ed245cb23f27a55aecc6516c5b6d23a69b151f02c33de"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_c/C_C1_ZZ_ORIGINAL_FULL_R1/result.json",
+      "sha256": "17b4d480c0a9d7785de321a54a17b3034df55f11f3c8f85dd3460bd76b9ff902"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_c/C_C2_ZZ_LINEAR_R1/result.json",
+      "sha256": "e6e95f0574d22a24105157c991b4c4318151d630709e17c196d51d841ff5d15e"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_c/C_C4_ZZ_FULL_R2/result.json",
+      "sha256": "1388d6e1c91117640a215880605635f1a74d76c41ba192c00c080c82f2bb196a"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_c/C_C5_RY_RZ_RING/result.json",
+      "sha256": "ff7ff1ccc189440db065433b8842c4dd2a2ecf3e270f832668ad87541bc1c1a4"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_c/C_C6_REUPLOAD_2/result.json",
+      "sha256": "588ce688545eb6a63660747559e67706605040ba45d60a488fb9e3ea9f0347dc"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_c/circuit_comparison.csv",
+      "sha256": "94a402608d3c09de62813400058a403105c5e0a54b215d03e74657b241ae866f"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_c/circuit_comparison.json",
+      "sha256": "fc7c7fe85e6ee5261b41c6c96eea392527f4ef49effd2debeb3bdd658515a82c"
+    },
+    {
+      "path": "obscura_quantum/phase4/results/stage_c/stage_report.md",
+      "sha256": "94cfcc14e4b0a33bdae5bd4eda06e98034cc6c71ba8c1a7c9e003d32224ddd0c"
+    },
+    {
+      "path": "obscura_quantum/phase4/website_integration.md",
+      "sha256": "adf326e38422cba16c4689b205f40fd503144b817a2d6822740c96fddbc07c2e"
+    },
+    {
+      "path": "obscura_quantum/phase5/configs/feature_information_audit.json",
+      "sha256": "120fc03017b2ae83f37f5415ad0fb41c6fa6d33ced303501c1fff006aeadcefe"
+    },
+    {
+      "path": "obscura_quantum/phase5/final_model_lock.json",
+      "sha256": "f00d040295eafb1414aae8d553e6c10d6eefb2781940594a6ee8a85c3b56aa76"
+    },
+    {
+      "path": "obscura_quantum/phase5/finalists/finalist_1.json",
+      "sha256": "26da2c2e1dd3c420390d93a3e42e910b57f56e2d200782015e11ec753b6fc90e"
+    },
+    {
+      "path": "obscura_quantum/phase5/finalists/finalist_2.json",
+      "sha256": "4c5ba5456a2bb1bd544dd82d5a22a284c0caed353aa07e08add632e563ad3c9a"
+    },
+    {
+      "path": "obscura_quantum/phase5/finalists/finalist_3.json",
+      "sha256": "e11f79dadfdb6a1729a909527410da87a2c9a0f8c22825f70cf962bce0fbce47"
+    },
+    {
+      "path": "obscura_quantum/phase5/logs/matplotlib/fontlist-v390.json",
+      "sha256": "8b7c67d3a7470fe6e1dc71e173ec2c8838d3988c606a2b79b992232305e2c71e"
+    },
+    {
+      "path": "obscura_quantum/phase5/phase5_experiment_registry.csv",
+      "sha256": "2684bdc374cb7502416d2e13e73669fcc5c4d97c9e4b0d1366a098d6bb7e7ec7"
+    },
+    {
+      "path": "obscura_quantum/phase5/phase5_experiment_registry.json",
+      "sha256": "f2bbc6e70b1e678680ea25fa8895ecd142000539349b61a67e25e5da1d094b07"
+    },
+    {
+      "path": "obscura_quantum/phase5/phase5_findings.md",
+      "sha256": "5b915b693d0eecd2d18dc6fd6ad8b72300af15a7212f9276401f9ede4ef39130"
+    },
+    {
+      "path": "obscura_quantum/phase5/phase5_methodology.md",
+      "sha256": "d28705b832937b3b1987c1dd4e32941e2cee8900dc25d110eabeaca5640deac3"
+    },
+    {
+      "path": "obscura_quantum/phase5/phase5_report.md",
+      "sha256": "fc5a0d3037a2fd7947246f9e2cb87ccce7e1d7a2dd4d5bc082dd250e41927825"
+    },
+    {
+      "path": "obscura_quantum/phase5/protection/integrity_report.json",
+      "sha256": "311695b93df373cbae8b9aeb47c727e89e42ae9ca52391144e35645716c9edde"
+    },
+    {
+      "path": "obscura_quantum/phase5/protection/post_execution_sha256.json",
+      "sha256": "9c0cfdffab116f0a979cfbcb3b893e3c10c4f731a68709f9646a53fd34ac5605"
+    },
+    {
+      "path": "obscura_quantum/phase5/protection/pre_execution_sha256.json",
+      "sha256": "2919fbbd94885554eed90574ab17c1558ebd6db7f41466c5a83fc470b876e1f1"
+    },
+    {
+      "path": "obscura_quantum/phase5/README.md",
+      "sha256": "43d1cce37356ee46daaf843e12177ad2f15f1719cb98af1be0cad6952225ab74"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/kernel_1e8d42a8b756000c8d12d7899aff39edfa27a738e543b13aa680d8ffb6381b78.json",
+      "sha256": "60b2d363ec731b3abdd8ad2cc0b59d5f8b6088f800a8140dd465f7db25331a85"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/kernel_2045858d7afc4d43e1ed184446f014e9d4a2181b7d9d51baf86c8f0f7af7e1d0.json",
+      "sha256": "48ba8dc17e24c9a1a820e755c8111b761f69a7abd320b71d04385c9dde424905"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/kernel_358694a184eab6a1784bf4f51b6a23d34bf73f8a4c1016f9ba7c587ce3ea7d76.json",
+      "sha256": "4a352c19d5dbb9719423e55041a2e20ae80fb7ded0c9c12948b04cb12679c4be"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/kernel_3e48d4d54f5d28f5249ad8d6d537d576fce51e26e9b41c0804f76f9103a119e6.json",
+      "sha256": "c03e4d3347669b1ddfebd17b7cd88c7e43e2d5a1cdd501f6dbb8932c8e857da4"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/kernel_3fd85d866da84a28394dd89d48a246c0ddb2842c064cf61624be1db2c25b5184.json",
+      "sha256": "855416810c005d78f58d76143fe62fcbdb7ddf8f1e923d3a545695d61182d7d5"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/kernel_6fbf66e036410d4aa49d067142a8414ac293702d785cb3f93f5f026536cce12f.json",
+      "sha256": "874a2e645d3663b0bca574c5ffab21cda3704f15891e52cd07a73480d45c703c"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/kernel_7d90d4c0034695d6b3d776c8800474a87183279a348a191a1375a3c11d10d470.json",
+      "sha256": "48b8e56ad00854709aabb1e4ddb3c7824f8e7bd47afc0359d4067224220b7335"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/kernel_7ff16a64819669d00437c48e745fad9ed46614ebfa9e50303e59d72e0238851c.json",
+      "sha256": "575a4555449fe3ff54dcee1bb3b1c2a661c7fba565c075ead3393bfcfb54303d"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/kernel_811370b27f563571eaef824bed8633ded34c30baf33052a98802c1133dd2f3ca.json",
+      "sha256": "016311737b07171d6d5c53cf9302f6ad85fd52f594fcf9bc5759bf753ec399c2"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/kernel_9598c01213fa5b43dd786db3751a77ff36ab61be8ef6c293315c1610c66e702f.json",
+      "sha256": "55f83896f9972e4263d6025e5f3bb4a40534e7b3f3dd02753d7e919d9b2e4442"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/kernel_9a6589888d13f630953e195e12a445f39c85f368e4e799bab21d0adf006aa519.json",
+      "sha256": "47eff6733134dbbeec9b798e1cc67b2de6465aaec7a5de32d46dc818c67363b1"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/kernel_c973dcb4d5cf12b2fc53cfdf93b6d45680175870ad1ac450e69ec017e2d25168.json",
+      "sha256": "31515acc6f4bdc990306c97a41ab4debe2e577e387d9ed114fe776d4463e0072"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/kernel_e1685f286eefcdaebf14b9b77c0203e68affbbfc79b001c9ac6fd302869962c8.json",
+      "sha256": "659d035e95fbf598e1e798dc6893ad01267446776254993b57f539ea88869f39"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_3c63f97ff1df1d6f710b5234eaea2322c7244f22365e6b4715bba5f6c76f835c.json",
+      "sha256": "3a99c2607faf148c94299baab4d6ddbdbbd1a4aec39a86b5d01bb91508b83eb3"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_3c63f97ff1df1d6f710b5234eaea2322c7244f22365e6b4715bba5f6c76f835c.partial.json",
+      "sha256": "8335b20412d4e1b666e68f887707bd6405daf5f34572648ecd6a28636fd8c0f2"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_4d7f712e51917e408357e8b905d037a96f1aaeaa0a76f7675b64f1011e2e52d2.json",
+      "sha256": "0a90cf56372c66c86b40b61dcbe1bf2f7b61cffde8e544003141f824f7749118"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_4d7f712e51917e408357e8b905d037a96f1aaeaa0a76f7675b64f1011e2e52d2.partial.json",
+      "sha256": "05f76b064c09bb7e4ef566486db8406107622eabd255d46f49ea82872b8b33d0"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_524678d7fd2c227a2c88d9aa5d49273ce2b43b3733a0f7b5eade98f100ed6326.json",
+      "sha256": "4019b165a8d25f1d070687f7e0b3d4d631785f651dd349978bf928d9ffea86cb"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_524678d7fd2c227a2c88d9aa5d49273ce2b43b3733a0f7b5eade98f100ed6326.partial.json",
+      "sha256": "6e72f2a2d3c2c42720f9894277f6ebc522f16dc7a52d841032ec8dff401f19bb"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_6f84fba93e883a5053d5a44fa805fec3fa4c6f01390c6d7621c6221018d9b19e.json",
+      "sha256": "14f14820fb3da9fe8d1ea31b15737516ebbf16f63e4eeabff64602beebf3b0e8"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_6f84fba93e883a5053d5a44fa805fec3fa4c6f01390c6d7621c6221018d9b19e.partial.json",
+      "sha256": "584dec0b28959af8d252687f4e5d9cc4c96b57dc9cebe44118ededc12ac0417b"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_71b5736d58bfe42d0d87b015eb9b1d0530249d9246243a145cc4390d81cb6d58.json",
+      "sha256": "6277b017b09dea8a8bf5ddce532ecfe97499a913b965aba56619d7971961e1cb"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_71b5736d58bfe42d0d87b015eb9b1d0530249d9246243a145cc4390d81cb6d58.partial.json",
+      "sha256": "cd35c840a96df640012459eae4156656103027ed107edff877a04eb5e268325e"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_7dfdf252a53d09ed4593f4135ede6ba0cfce5a1dff3231a4445cbf2dbdcf70fc.json",
+      "sha256": "f5104a2d659aa9b0c825fdbc8b09635a8245c50ec0e5b177ba09c0f75d133a90"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_7dfdf252a53d09ed4593f4135ede6ba0cfce5a1dff3231a4445cbf2dbdcf70fc.partial.json",
+      "sha256": "7bb67bd255d51659c295fdfa4f318a0f3e44f0550d08f32c06c3001f82f1b412"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_82b0bbf2bdab37785e6e8b1504f180d3eb3eaa185b682dc88213e2cbf088d4a1.json",
+      "sha256": "4455187fabe0c0b7b0e7abb131a305c5132a7b21a1d79ac1bcff456313607d29"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_82b0bbf2bdab37785e6e8b1504f180d3eb3eaa185b682dc88213e2cbf088d4a1.partial.json",
+      "sha256": "7fd5211d96d9bf4f5c3441d7228850dba53820508d7a851fc498a3cddb1e4344"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_83a5b0934102d03bbf80268e1c6bdc030b0c38824158cf6fa22111cd2e05123f.json",
+      "sha256": "9148715a19f8334d7a1aa0592077768deebb6a43833268f2f51670c215cab6d7"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_83a5b0934102d03bbf80268e1c6bdc030b0c38824158cf6fa22111cd2e05123f.partial.json",
+      "sha256": "69f5a2464213d710840b2b420afdcb4284cb7e2e632b5024cccaac6c6c00c5b5"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_94b65a9bf690500a3f2cd1a23ebc508bbd2faa7d3bc9882215aa0d3e39af5544.json",
+      "sha256": "9ee56b968692ce195a1eba7596937998d1ad899263b2af224803c383d88a5185"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_94b65a9bf690500a3f2cd1a23ebc508bbd2faa7d3bc9882215aa0d3e39af5544.partial.json",
+      "sha256": "19b3d1d87fb216220af9719fcff9f565f971b8cd5db0558569d07cfe61783574"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_975139d07adbd8408feadf2294a1839d93317697b9f2e8dfb675628e21495043.json",
+      "sha256": "0995ee41a88623c19445bbe0674fdb15fd6145eba8560c75d1c9bc55faea9b27"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_975139d07adbd8408feadf2294a1839d93317697b9f2e8dfb675628e21495043.partial.json",
+      "sha256": "3995041052325734b5b94f82216f2769d1f944ec568f8b4297cc6d540f076f08"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_9fc368ac15962ed9ec12a1365887a4fada90b0c91031a1ad4613c7d85f370202.json",
+      "sha256": "0feabe184e1dcdec273bf35eb84e24f9779b7517226a537670b7e41b35dd5484"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_9fc368ac15962ed9ec12a1365887a4fada90b0c91031a1ad4613c7d85f370202.partial.json",
+      "sha256": "0cb5638ef2fb2d0db337d98f82d2fed0e23050a2a6a606431725d788e3887e1e"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_a0ece163e2d0d69f5fce591d5601810c7574f883033d739d8961aa99185195fe.json",
+      "sha256": "4f23261fb849114453e5136b8e86d61c2a0a3443d808a0a3ba1f71e3eb14339e"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_a0ece163e2d0d69f5fce591d5601810c7574f883033d739d8961aa99185195fe.partial.json",
+      "sha256": "a799d6a15a9111e4f8bca66f581cf075ed488c62bbcdb8f2b622eaf00788106a"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_a375a54f3cb61faa643d1f006e5cee712c8ccaff46840d25a7c4ad8dede8c5e2.json",
+      "sha256": "d44e7f24aba842d17fc825803ef35ebf2a4c9fe5f908510a2f1f2bd817c1d319"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_a375a54f3cb61faa643d1f006e5cee712c8ccaff46840d25a7c4ad8dede8c5e2.partial.json",
+      "sha256": "754f8fa18547666bf2498076a47118b8f439c7daa1285f76df3c8d9b1b31034a"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_af04755cd658b0fb9c0702c8ef7ba800c6eb2786995c5b8f46fec692fc8d5245.json",
+      "sha256": "886a5e9ff544a79c154bb08a1d9d984a7e2bced04cdf11f26a529811cffc863f"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_af04755cd658b0fb9c0702c8ef7ba800c6eb2786995c5b8f46fec692fc8d5245.partial.json",
+      "sha256": "9fbe139f19ab3196abd496edbf127b6ddc7a555509750c5f96f4159ea0ec1372"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_b2fd52db20a6e1e32a39bab79a2beeac83b00cb752f7dd280e04d47c4ea48a3e.json",
+      "sha256": "3e931467a4512978bd7e592986f72639f0068222838df403d0074d7369e5d023"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_b2fd52db20a6e1e32a39bab79a2beeac83b00cb752f7dd280e04d47c4ea48a3e.partial.json",
+      "sha256": "fde7d8acf6e0b1f46c4027c02f10d51f8ac46a48a40b5525a32d52fed71538e5"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_c05ce0116a5c475df0a79e48df8f559577fe02cc5dd4b7ea076b0a3c969feeb0.json",
+      "sha256": "0e3690eeea97f820ca3e476020553c910bb6cc01b729b7db10418a77c02b06c8"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_c05ce0116a5c475df0a79e48df8f559577fe02cc5dd4b7ea076b0a3c969feeb0.partial.json",
+      "sha256": "2dea5d212e07f3aeabfeb20ef44f6bbb14215a540332d8ff1542658da204da45"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_c9dc526cf3d4c8fd038ffd132f795cd19d0e2df138d8f4606869d5f32f700f10.json",
+      "sha256": "89570a333424aab8c9cf2870227da4f1ac13071adb0c7e08d59c09d2e30b9f90"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_c9dc526cf3d4c8fd038ffd132f795cd19d0e2df138d8f4606869d5f32f700f10.partial.json",
+      "sha256": "634ecc94106121dea7239fe9414c6acf25874c6c686d579c9a8f103b16d88c36"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_cff21ff785af3a96f4a1b6e4fa354f1b342828aad8cead119ce7806e9334f5dd.json",
+      "sha256": "48284eaf9f6c0299a47704827260093c0948d499fb5c2ab5a74895804a51ac4d"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_cff21ff785af3a96f4a1b6e4fa354f1b342828aad8cead119ce7806e9334f5dd.partial.json",
+      "sha256": "bfb08424969f5b84509f4fc19c5cf994c266a3841959ef46c39bba5669826ebd"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_d5ea6156e4900fe15b9e3caa44be6108656c6c94a29fa09f5eecdfd2bf44be74.json",
+      "sha256": "fa58273f494b696776b5478263871b988e29e8870b0a7d12136f95d2c5ca571b"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_d5ea6156e4900fe15b9e3caa44be6108656c6c94a29fa09f5eecdfd2bf44be74.partial.json",
+      "sha256": "faefd3ac4ef58e6a810dd4daf051a588eed12d3ef78555b09fe04d541852cc9c"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_de603c1f3789654dfce65e4f79166a0cc82559970f7994437dc215919a1d2d55.json",
+      "sha256": "f67e37d6c5ded6c4a43dd1b0fd5e80172bc56c7a02055fd4ca8d424d508228aa"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_de603c1f3789654dfce65e4f79166a0cc82559970f7994437dc215919a1d2d55.partial.json",
+      "sha256": "25d9efaf39c2ec3c5e7d62299a5146cbf5ab363128386a58f9e46b6371694cf6"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_e1e898408467665732576148ee8c098da62e651ab82b90f91d2aeaee685a2938.json",
+      "sha256": "2bf1268ebf7d74ad8c4f4e0149629a543faf80d8e6c0f184d8508b68857afcb6"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_e1e898408467665732576148ee8c098da62e651ab82b90f91d2aeaee685a2938.partial.json",
+      "sha256": "632059f9f7e665d22081d598fe9484e9cfff3841e259b6152ed627b88e8c44bf"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_e441d6d5cf6e73c4513574a39a4a9112aaec94097d627f75d9c0592594f6b0a9.json",
+      "sha256": "272118d7aed2a6e759c3c85ca9eb3ebc8b414fa0d8b32f2e8b1586e78b675a01"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_e441d6d5cf6e73c4513574a39a4a9112aaec94097d627f75d9c0592594f6b0a9.partial.json",
+      "sha256": "1f2e78ba337ca4f17cbdbf163b2cf262ccbc29158a17a95553e625c784da42cb"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_f1e1fef5bbc900099785b1862539a98f7d3eb7d23c3316becd8eacb35a02a353.json",
+      "sha256": "db7b36f3fb76ee18d46457edd0a6c1910cdf382926572ee7666db246345c4f45"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_f1e1fef5bbc900099785b1862539a98f7d3eb7d23c3316becd8eacb35a02a353.partial.json",
+      "sha256": "6b536d376fa280f93afdd79135b4b370234af5b2c5bf0a6d2925d9639db21774"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_f70834d9349ea965004b73f59729fa277a632ea3c146d7057ff01d3bdc2ba5c3.json",
+      "sha256": "f91cecb7452d6b60c06a4a00d0126f8e62735613084c042808654f3fa3c21679"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_f70834d9349ea965004b73f59729fa277a632ea3c146d7057ff01d3bdc2ba5c3.partial.json",
+      "sha256": "458a052db91c295075118e2bd652471455555d77851a29d3c88271bd34864767"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_fd99a540eda4d684e80721097e74ab8621cb30b70954667032aa683e563b4604.json",
+      "sha256": "ec1f1cab23006b43a00cf2b4d4ae78d72ace383e62d4b03b76ee508959c9a139"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_fd99a540eda4d684e80721097e74ab8621cb30b70954667032aa683e563b4604.partial.json",
+      "sha256": "6d4628beef107258d909c0fd4b006adc2c1ee3e3f5113c41b9deee6e48a62cfa"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_ff2a2e4dd95395b1e68f735694ba5b508e05ee28e71789e73ecf8189b1faaaab.json",
+      "sha256": "d469fc6a1b88a5778242f36a9e7c5db7fc01346d133acaf468e3312ba1c87f2b"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/cache/states_ff2a2e4dd95395b1e68f735694ba5b508e05ee28e71789e73ecf8189b1faaaab.partial.json",
+      "sha256": "a200d7f19f8ac5b709adf886cf23ad889dfec73632a66ac58075ba9c07cb366e"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/chronological_validation_stability.json",
+      "sha256": "61dc2ebd287f96497848d2558c603a35013f8ee9adcc622cdcd63ba930e12fc6"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/data_split_audit.json",
+      "sha256": "0cfef3f0f0f183458a321c575870f0a79f4987bde252e2295d5d8e4114635ecc"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/feature_information_audit.json",
+      "sha256": "d03bb02a01823fa65f1f4823a1aab0dcc42357e89ea47985ae5c86213393fea6"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/latent_dimension_importance.csv",
+      "sha256": "56b7f96e7da98e74c0aed7d21e0838da8272f8bdc7f1f3afb1f303eb1ebaf586"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/original_feature_importance.csv",
+      "sha256": "a1fbe922864f039b82f6c9474e97d0f04d340c22cc0c9ba0ec5a33f226dee70d"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/representation_manifest.json",
+      "sha256": "e02aa509007a97034e74c97d69d5f2f37aedb5b3e29807962484f6064633719a"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/stage_a_report.md",
+      "sha256": "8d06b80cdf0334122e6c606501b7b4ea3b3a5db7b82d1bb9f1f60353e8097cb1"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/stage_b/P5_B_FEATURE_SELECTION_TOP2_QSVC/config.json",
+      "sha256": "08ac52c239ccf206a5c60e165b692eef274a2f2c9b771696404f259bcc39cec0"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/stage_b/P5_B_FEATURE_SELECTION_TOP2_QSVC/result.json",
+      "sha256": "56ec0c8ebad61f23ba0161b2a0d43e70e21b799943193a118df662c6cb8a5b10"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/stage_b/P5_B_FEATURE_SELECTION_TOP2_RBF/config.json",
+      "sha256": "70a62692dc123f4a2763c24d66644678820aae93b5a4851d61117fee29e20f84"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/stage_b/P5_B_FEATURE_SELECTION_TOP2_RBF/result.json",
+      "sha256": "9116c6e4ec98cf1d7725bc0faecb3d7dfe4234183d6129873f0e1179942128c9"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/stage_b/P5_B_FRAUD_AWARE_HYBRID4_QSVC/config.json",
+      "sha256": "b50528f2301827ce6e3d2899c58edf2b58063bc3a415eef62de120a714ebdbf3"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/stage_b/P5_B_FRAUD_AWARE_HYBRID4_QSVC/result.json",
+      "sha256": "39a79f0c3877f031d236cd0f51e3264c17f9a9121c5f5b6bee16cd651d9cb95b"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/stage_b/P5_B_FRAUD_AWARE_HYBRID4_RBF/config.json",
+      "sha256": "1ac2715453b89b5551c6730a8be2b96f29f01e7144ba78a47554f22386b49535"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/stage_b/P5_B_FRAUD_AWARE_HYBRID4_RBF/result.json",
+      "sha256": "61a43e8c2b0961d7b65ce3b3046bf50faa5f9f411b6279be17df829ef239ed2b"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/stage_b/P5_B_ORIGINAL_4_QSVC/config.json",
+      "sha256": "65421256c8b9d1cb0d1740952c8a4f58b6dcafe05775428e71ffda0f95ff5fb4"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/stage_b/P5_B_ORIGINAL_4_QSVC/result.json",
+      "sha256": "f4d238d4f20201f716b7ad5aa6d826a8b6a16ea84e72803ffcc96ef0860f249b"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/stage_b/P5_B_ORIGINAL_4_RBF/config.json",
+      "sha256": "908711c3017bb51c65385f4c3f7ab4f5d70d8abf2473a7a3e8bd438d150af0ab"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/stage_b/P5_B_ORIGINAL_4_RBF/result.json",
+      "sha256": "cd5d2e881b2738b530122f51cbf0d70cc5b66fd0b012f1bf9b854f66a2657727"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/stage_b/P5_B_ORIGINAL_PLUS_LATENT8_PCA4_QSVC/config.json",
+      "sha256": "4be99214f85c6c9cad3df29f92f1a60c1411c1f43646dc820be206b25185aae0"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/stage_b/P5_B_ORIGINAL_PLUS_LATENT8_PCA4_QSVC/result.json",
+      "sha256": "d2249ca4a29ee71b6c55e47c7605b1307bf3aef1d1b79bc42b337b2905aa6559"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/stage_b/P5_B_ORIGINAL_PLUS_LATENT8_PCA4_RBF/config.json",
+      "sha256": "455e2c36c0c79098afe7d06ab5a06babaedddedc5621a765d7e696bcfb1d26f0"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/stage_b/P5_B_ORIGINAL_PLUS_LATENT8_PCA4_RBF/result.json",
+      "sha256": "cbb7486200892d55c5ed32d8568f6868540782c1bf26e26ebd1509edefd0431d"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/stage_b/P5_B_SELECTED2_PLUS_PCA2_OF_REMAINING_ORIGINAL_AND_LATENT_QSVC/config.json",
+      "sha256": "bd21dd9ad045507394c86bb15b23fa342e480672cf16e45484c2705c9acbe788"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/stage_b/P5_B_SELECTED2_PLUS_PCA2_OF_REMAINING_ORIGINAL_AND_LATENT_QSVC/result.json",
+      "sha256": "5f1285686e0fbe082f7b84118dcf3b49456557c9faf9897e32e606d0615722ec"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/stage_b/P5_B_SELECTED2_PLUS_PCA2_OF_REMAINING_ORIGINAL_AND_LATENT_RBF/config.json",
+      "sha256": "7d96f9baca013d71b43fd254aafdc48c423d358af74f1417631a8af5533a82ab"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/stage_b/P5_B_SELECTED2_PLUS_PCA2_OF_REMAINING_ORIGINAL_AND_LATENT_RBF/result.json",
+      "sha256": "d249ea4d3be6552771ab2f01376e71b2d01cd18d10fddad5a12719a0f8dfde05"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/stage_b/P5_B_SELECTED2_PLUS_SUPERVISED_LATENT2_QSVC/config.json",
+      "sha256": "8a3876c0f66dc8ed4971ac4d34067f1831d6b929a11084d813542daa6ab08ae9"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/stage_b/P5_B_SELECTED2_PLUS_SUPERVISED_LATENT2_QSVC/result.json",
+      "sha256": "236db77226fb245d06fb13cfe0119b952655de7f6854ae6b54373c7ad28e50e0"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/stage_b/P5_B_SELECTED2_PLUS_SUPERVISED_LATENT2_RBF/config.json",
+      "sha256": "b42701c652ae169ca2c15456c9824c9b645b1b8a8cdd2f92b7ff42e9b1b89df0"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/stage_b/P5_B_SELECTED2_PLUS_SUPERVISED_LATENT2_RBF/result.json",
+      "sha256": "7b22b04451a93a100e428766e41fe1ca3b3b0b41faff686d8d544c09f9e0ca86"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/stage_b/P5_B_SUPERVISED_LATENT8_POOLED4_QSVC/config.json",
+      "sha256": "8e137142e06a4c49d8fe7f53400d71579adc97b6b74e36d2fb2fca9353687ee8"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/stage_b/P5_B_SUPERVISED_LATENT8_POOLED4_QSVC/result.json",
+      "sha256": "22094e7a5e5c8b0ff2ccfebbf9634fa09744d0f6c25f8a647f07418811bb3a81"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/stage_b/P5_B_SUPERVISED_LATENT8_POOLED4_RBF/config.json",
+      "sha256": "21819c72f4c7c6ace7f36ef9912d190fdd299ebd7a452a45fa525db3ab8e2043"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/stage_b/P5_B_SUPERVISED_LATENT8_POOLED4_RBF/result.json",
+      "sha256": "8f7a9b3ee98d4d1fcfb0e4322f7e7a996b6d3e5a6e5199e6e2d0a259ce6a1ed6"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/stage_b_comparison.json",
+      "sha256": "b52d745bc6b5a913d0d664920e5ed29eae660b0c183fb877d2aa8269b355daa0"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/stage_b_report.md",
+      "sha256": "face28116981f73676ae7a81a3d7b7fc24662e9cdd2e8b8bdcefbd5d8046ad14"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/stage_c/P5_C_ORIGINAL_4_RY_RZ_RING/config.json",
+      "sha256": "c0387c6cf7619c9317751dd9e9edb841ac637aa8a4ed59a9b742043b48ea72c1"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/stage_c/P5_C_ORIGINAL_4_RY_RZ_RING/result.json",
+      "sha256": "ed00b7e5fb6a93619ec04de12a4a00a95596a7ba541aa13be05187d03396b188"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/stage_c/P5_C_ORIGINAL_4_ZZ_FULL_R1/config.json",
+      "sha256": "707a94009cedde9d3c1a669d608a04fcf4fc36d45d9ecd2b3ee87fd90d8f8701"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/stage_c/P5_C_ORIGINAL_4_ZZ_FULL_R1/result.json",
+      "sha256": "c5bbbaf89317d38a0f2b963b25436743246a5f281f854c5919217ce0609ee8e9"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/stage_c/P5_C_ORIGINAL_4_ZZ_LINEAR_R1/config.json",
+      "sha256": "5cef444e034b0742ef6b5708072d1b850a75af5cc057607aa2ace6f1c6194910"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/stage_c/P5_C_ORIGINAL_4_ZZ_LINEAR_R1/result.json",
+      "sha256": "c832ba5caaff284128a4f2c5ea561c9d80cf3d4704dcea935b5b327ca0afed2f"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/stage_c/P5_C_SELECTED2_PLUS_SUPERVISED_LATENT2_RY_RZ_RING/config.json",
+      "sha256": "475f1ffe902ffacf3a3625c346a642310984440ecfa67f2369b809f91ad76d42"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/stage_c/P5_C_SELECTED2_PLUS_SUPERVISED_LATENT2_RY_RZ_RING/result.json",
+      "sha256": "579cbe8ca1ef5404174994ccc71b871bc0f66647a5247a2ba4e9ef6d384735dc"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/stage_c/P5_C_SELECTED2_PLUS_SUPERVISED_LATENT2_ZZ_FULL_R1/config.json",
+      "sha256": "0a49500d65707ac1b4c21c492133107a58281cc8f65b9731e3af735a021fe8fe"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/stage_c/P5_C_SELECTED2_PLUS_SUPERVISED_LATENT2_ZZ_FULL_R1/result.json",
+      "sha256": "ffda4b0021fca27440cae7a80512177b0d67494ee1f802ece80a922afb582e54"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/stage_c/P5_C_SELECTED2_PLUS_SUPERVISED_LATENT2_ZZ_LINEAR_R1/config.json",
+      "sha256": "c08c78ee6051d3808a30da460b70825be104d3961eace80185c67cf2868b2617"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/stage_c/P5_C_SELECTED2_PLUS_SUPERVISED_LATENT2_ZZ_LINEAR_R1/result.json",
+      "sha256": "fa1acd1007857cd5f066ef8b64731fa76f194004f5d4bb4d616c65a25f24bbc9"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/stage_c_comparison.json",
+      "sha256": "bf5b85c714db6de5033f55cf0c9394b60e2d64bf0378e12631c34d9f92cf7cfd"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/stage_c_report.md",
+      "sha256": "7389cb9270cffeb2623f78f3e08e65118204ff33cc9147b23611a949b125504e"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/stage_d_report.md",
+      "sha256": "abdd58398606f598bd89fc6a604fae23c2536b7235b50038ca8c993bcf008a7f"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/stage_e_report.md",
+      "sha256": "5e529b18fafdf69b41c861240740abbb4adbb7586cec4d588e539c9ae26e4a3f"
+    },
+    {
+      "path": "obscura_quantum/phase5/results/stage_f_report.md",
+      "sha256": "1ad5acb0b36602cc6a6beb3bcde15c8b95451cca458a7784ff4e127a9656ce6c"
+    },
+    {
+      "path": "obscura_quantum/phase5/website_integration.md",
+      "sha256": "82b17589ea3a2fd619f76981c191afd7e1ad341dcb662e982ef92785a6f06887"
+    },
+    {
+      "path": "obscura_quantum/README.md",
+      "sha256": "b6be6f148488fa0a379bcfe0da27d7d2370d974590c1f48019ed5f64e9793b60"
+    },
+    {
+      "path": "obscura_quantum/reports/phase1_5_audit.md",
+      "sha256": "1d3280323ac476b9e65d5240dee8eade380483bb332f8e6679c5c0200a20dd14"
+    },
+    {
+      "path": "obscura_quantum/reports/phase2_5_report.md",
+      "sha256": "a053be5ac30397c82b5bdf2a9b6580cf91bc3d8f669d19c1aa0b9587cea0671b"
+    },
+    {
+      "path": "obscura_quantum/reports/phase2_report.md",
+      "sha256": "3ca06dd5e5ec5bdfdfd85a2dba3085db367e219744e270ff81ab703307d48125"
+    },
+    {
+      "path": "obscura_quantum/reports/README.md",
+      "sha256": "e2534e86b1641d8a8546f8c9510e6b3e11d6a1e80f946ba13e815f84cf298c01"
+    },
+    {
+      "path": "obscura_quantum/reports/reproducibility_audit.json",
+      "sha256": "8b5996d21009c97cd89fefd5185bc106a9972c44a74d17100bba8eb8e5563bc3"
+    },
+    {
+      "path": "obscura_quantum/requirements-lock.txt",
+      "sha256": "93630e471c9b262c5cb55ab3a92217c92a7d59066c62132aca3173229508d2a2"
+    },
+    {
+      "path": "obscura_quantum/requirements.txt",
+      "sha256": "998e5058a354ffea0f8504c3735a2b2162b5d55ab50aceb384b75c611ff8b540"
+    },
+    {
+      "path": "obscura_quantum/scripts/README.md",
+      "sha256": "77f863e0a1757c37a5326741f9e7452c8bb3915aa806082cafb63220b85bf83d"
+    },
+    {
+      "path": "obscura_quantum/tests/README.md",
+      "sha256": "2f4c497d714936ab01273dbfc6eec26ac241c94ad120d257d01acb69038ec2f4"
+    }
+  ]
+}

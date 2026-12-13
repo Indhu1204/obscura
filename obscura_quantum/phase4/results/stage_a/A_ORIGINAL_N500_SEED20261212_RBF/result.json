@@ -1,0 +1,196 @@
+{
+  "experiment_id": "A_ORIGINAL_N500_SEED20261212_RBF",
+  "stage": "A",
+  "status": "completed",
+  "evaluation_split": "validation_only",
+  "training_rows": 500,
+  "training_fraud": 250,
+  "training_legitimate": 250,
+  "training_start": "2019-01-01 00:00:18",
+  "training_end": "2020-03-06 07:15:17",
+  "training_id_sha256": "5f94004b2afb54aa35b51fa7f4baaa0d0ee4604542e1d6407e00f8fc0535ff77",
+  "validation_rows": 10000,
+  "validation_fraud": 132,
+  "validation_id_sha256": "8279866edf1a1647e171f88fdb33211ee8bedf991f8f723b8362a2f22ffec513",
+  "validation_metrics": {
+    "rows": 10000,
+    "fraud": 132,
+    "fraud_prevalence": 0.0132,
+    "average_precision": 0.650091831370161,
+    "roc_auc": 0.9671120917320756,
+    "precision": 0.8775510204081632,
+    "recall": 0.32575757575757575,
+    "f1": 0.47513812154696133,
+    "false_positive_rate": 0.0006080259424402108,
+    "confusion_matrix_tn_fp_fn_tp": [
+      [
+        9862,
+        6
+      ],
+      [
+        89,
+        43
+      ]
+    ],
+    "fraud_detected": 43,
+    "fraud_missed": 89,
+    "false_alerts": 6,
+    "threshold": 1.3976320891635332
+  },
+  "threshold_selection": {
+    "threshold": 1.3976320891635332,
+    "rule": "max validation recall at precision >= 0.85",
+    "validation_precision": 0.8775510204081632,
+    "validation_recall": 0.32575757575757575
+  },
+  "validation_recall_at_precision_targets": {
+    "0.8": {
+      "validation_metric": {
+        "rows": 10000,
+        "fraud": 132,
+        "fraud_prevalence": 0.0132,
+        "average_precision": 0.650091831370161,
+        "roc_auc": 0.9671120917320756,
+        "precision": 0.8125,
+        "recall": 0.49242424242424243,
+        "f1": 0.6132075471698113,
+        "false_positive_rate": 0.0015200648561005268,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9853,
+            15
+          ],
+          [
+            67,
+            65
+          ]
+        ],
+        "fraud_detected": 65,
+        "fraud_missed": 67,
+        "false_alerts": 15,
+        "threshold": 1.3384361272877416
+      },
+      "threshold": 1.3384361272877416,
+      "validation_recall": 0.49242424242424243,
+      "validation_precision": 0.8125,
+      "estimable_on_validation": true
+    },
+    "0.85": {
+      "validation_metric": {
+        "rows": 10000,
+        "fraud": 132,
+        "fraud_prevalence": 0.0132,
+        "average_precision": 0.650091831370161,
+        "roc_auc": 0.9671120917320756,
+        "precision": 0.8775510204081632,
+        "recall": 0.32575757575757575,
+        "f1": 0.47513812154696133,
+        "false_positive_rate": 0.0006080259424402108,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9862,
+            6
+          ],
+          [
+            89,
+            43
+          ]
+        ],
+        "fraud_detected": 43,
+        "fraud_missed": 89,
+        "false_alerts": 6,
+        "threshold": 1.3976320891635332
+      },
+      "threshold": 1.3976320891635332,
+      "validation_recall": 0.32575757575757575,
+      "validation_precision": 0.8775510204081632,
+      "estimable_on_validation": true
+    },
+    "0.9": {
+      "validation_metric": {
+        "rows": 10000,
+        "fraud": 132,
+        "fraud_prevalence": 0.0132,
+        "average_precision": 0.650091831370161,
+        "roc_auc": 0.9671120917320756,
+        "precision": 0.9090909090909091,
+        "recall": 0.30303030303030304,
+        "f1": 0.45454545454545453,
+        "false_positive_rate": 0.00040535062829347385,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9864,
+            4
+          ],
+          [
+            92,
+            40
+          ]
+        ],
+        "fraud_detected": 40,
+        "fraud_missed": 92,
+        "false_alerts": 4,
+        "threshold": 1.4255613045566797
+      },
+      "threshold": 1.4255613045566797,
+      "validation_recall": 0.30303030303030304,
+      "validation_precision": 0.9090909090909091,
+      "estimable_on_validation": true
+    }
+  },
+  "test_metrics": null,
+  "test_evaluation_status": "not_evaluated",
+  "timing": {
+    "training_seconds": 0.0030178999877534807,
+    "prediction_seconds": 0.0899310999957379,
+    "kernel_seconds": null,
+    "peak_memory_bytes": 827219968,
+    "rss_before_bytes": 537030656
+  },
+  "kernel_diagnostics": null,
+  "cache": null,
+  "historical_200_validation_max_abs_score_difference": null,
+  "config": {
+    "stage": "A",
+    "seed": 20261212,
+    "training_sizes": [
+      200,
+      500,
+      1000,
+      2000
+    ],
+    "base_size": 200,
+    "validation_rows": 10000,
+    "minimum_validation_precision": 0.85,
+    "qsvc_c": 1.0,
+    "rbf_c": 1.0,
+    "rbf_gamma": "scale",
+    "class_weight": "balanced",
+    "quantum_map": {
+      "name": "zz_full_reps1",
+      "qubits": 4,
+      "reps": 1,
+      "entanglement": "full"
+    },
+    "n_train": 500,
+    "feature_names": [
+      "log_amount",
+      "amount_deviation",
+      "avg_amount_24h",
+      "txn_count_1h"
+    ],
+    "preprocessor": "unchanged Phase 2.5 fit partition transform",
+    "training_id_sha256": "5f94004b2afb54aa35b51fa7f4baaa0d0ee4604542e1d6407e00f8fc0535ff77",
+    "validation_id_sha256": "8279866edf1a1647e171f88fdb33211ee8bedf991f8f723b8362a2f22ffec513",
+    "circuit": {
+      "family": "ZZFeatureMap",
+      "qubits": 4,
+      "reps": 1,
+      "entanglement": "full pairwise ZZ",
+      "features": "one angle per qubit; ZZ pair interactions"
+    }
+  },
+  "limitations": [
+    "Validation metric only; no test arrays or labels read."
+  ]
+}

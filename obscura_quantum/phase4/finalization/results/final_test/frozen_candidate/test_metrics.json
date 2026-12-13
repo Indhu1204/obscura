@@ -1,0 +1,126 @@
+{
+  "status": "completed",
+  "evaluation_split": "exact original chronological test 100000",
+  "test_id_sha256": "022db186d8bb9cab7a31712d86e764ea506af8cd53b62a2dcdc613d91f0c1186",
+  "test_feature_sha256": "a8294f09cda86fb1a85589de84d48698eb4a17c81845184819d0e478db151ac8",
+  "test_rows": 100000,
+  "test_fraud": 402,
+  "evaluation_timestamp_utc": "2026-12-12T09:17:02.563402+00:00",
+  "frozen_candidate_id": "F41_COMBINED_SUP_D8_REUPLOAD2",
+  "frozen_config_sha256": "8c43558cf953826b99c0e67df805542b809d4a070c8c8aaabddff38352e6b737",
+  "validation_score_reproduction_max_abs_error": 0.0,
+  "thresholds_validation_only": {
+    "Optimized QSVC": 1.7842961929981787,
+    "Matched RBF SVM": 2.0706687298567545,
+    "Original RBF SVM": 1.317242592786387,
+    "Original QSVC": 0.982398460839172
+  },
+  "models": {
+    "Original RBF SVM": {
+      "rows": 100000,
+      "fraud": 402,
+      "fraud_prevalence": 0.00402,
+      "average_precision": 0.3227467956898268,
+      "roc_auc": 0.9543998590752737,
+      "precision": 0.6077348066298343,
+      "recall": 0.2736318407960199,
+      "f1": 0.37735849056603776,
+      "false_positive_rate": 0.0007128657201951847,
+      "confusion_matrix_tn_fp_fn_tp": [
+        [
+          99527,
+          71
+        ],
+        [
+          292,
+          110
+        ]
+      ],
+      "fraud_detected": 110,
+      "fraud_missed": 292,
+      "false_alerts": 71,
+      "threshold": 1.317242592786387
+    },
+    "Original QSVC": {
+      "rows": 100000,
+      "fraud": 402,
+      "fraud_prevalence": 0.00402,
+      "average_precision": 0.14162484839533135,
+      "roc_auc": 0.9234076584886168,
+      "precision": 0.17037037037037037,
+      "recall": 0.4577114427860697,
+      "f1": 0.2483130904183536,
+      "false_positive_rate": 0.008996164581618105,
+      "confusion_matrix_tn_fp_fn_tp": [
+        [
+          98702,
+          896
+        ],
+        [
+          218,
+          184
+        ]
+      ],
+      "fraud_detected": 184,
+      "fraud_missed": 218,
+      "false_alerts": 896,
+      "threshold": 0.982398460839172
+    },
+    "Optimized QSVC": {
+      "rows": 100000,
+      "fraud": 402,
+      "fraud_prevalence": 0.00402,
+      "average_precision": 0.24744580860415544,
+      "roc_auc": 0.9347404301610883,
+      "precision": 0.5287356321839081,
+      "recall": 0.22885572139303484,
+      "f1": 0.3194444444444444,
+      "false_positive_rate": 0.0008233097050141569,
+      "confusion_matrix_tn_fp_fn_tp": [
+        [
+          99516,
+          82
+        ],
+        [
+          310,
+          92
+        ]
+      ],
+      "fraud_detected": 92,
+      "fraud_missed": 310,
+      "false_alerts": 82,
+      "threshold": 1.7842961929981787
+    },
+    "Matched RBF SVM": {
+      "rows": 100000,
+      "fraud": 402,
+      "fraud_prevalence": 0.00402,
+      "average_precision": 0.16218288483159699,
+      "roc_auc": 0.9370949200862092,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "false_positive_rate": 0.0,
+      "confusion_matrix_tn_fp_fn_tp": [
+        [
+          99598,
+          0
+        ],
+        [
+          402,
+          0
+        ]
+      ],
+      "fraud_detected": 0,
+      "fraud_missed": 402,
+      "false_alerts": 0,
+      "threshold": 2.0706687298567545
+    }
+  },
+  "runtime_seconds": {
+    "optimized_qsvc_test_prediction": 104.45163150000735
+  },
+  "limitations": [
+    "Original models use Phase 3 saved test predictions; optimized models freshly evaluated after freeze. QSVC executed using exact classical statevector simulation."
+  ]
+}

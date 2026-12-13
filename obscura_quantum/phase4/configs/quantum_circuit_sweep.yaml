@@ -1,0 +1,19 @@
+﻿experiment:
+  stage: C
+  seed: 20261212
+  training_rows: 200
+  input_representation: original_phase2_5_four_features
+  maps:
+    - {id: c1_zz_original_full_r1, kind: zz, reps: 1, entanglement: full}
+    - {id: c2_zz_linear_r1, kind: zz, reps: 1, entanglement: linear}
+    - {id: c3_zz_full_r1, kind: zz, reps: 1, entanglement: full, duplicate_of: c1_zz_original_full_r1}
+    - {id: c4_zz_full_r2, kind: zz, reps: 2, entanglement: full}
+    - {id: c5_ry_rz_ring, kind: rotation, reps: 1, entanglement: cz_ring}
+    - {id: c6_reupload_2, kind: reupload, reps: 2, entanglement: cx_ring}
+  validation_rows: 10000
+  minimum_validation_precision: 0.85
+budget:
+  max_seconds_per_circuit: 1800
+  max_kernel_bytes: 67108864
+  aer_batch_size: 512
+  prediction_batch_rows: 512

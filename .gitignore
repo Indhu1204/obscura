@@ -19,3 +19,25 @@ Thumbs.db
 .vscode/*
 !.vscode/extensions.json
 .idea/
+
+# Python bytecode and local virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.matplotlib/
+.mypy_cache/
+.ruff_cache/
+.coverage
+*.egg-info/
+
+# Local backup and generated quantum arrays are reproducible from the
+# committed manifests, metrics, reports, scripts and frozen inference artifacts.
+public/index.html.backup
+obscura_quantum/**/cache/
+obscura_quantum/**/*.partial.json
+obscura_quantum/**/*.npy
+obscura_quantum/**/*.npz
+obscura_quantum/**/*.joblib
+!obscura_quantum/artifacts/qsvc_aer.joblib
+!obscura_quantum/artifacts/feature_preprocessor.joblib

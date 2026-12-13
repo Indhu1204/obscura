@@ -1,0 +1,156 @@
+{
+  "experiment_id": "F41_COMBINED_SUP_D8_REUPLOAD2",
+  "status": "completed",
+  "evaluation_split": "validation_only",
+  "training_rows": 200,
+  "training_fraud": 100,
+  "validation_rows": 10000,
+  "validation_fraud": 132,
+  "training_ids_sha256": "2e4a4ba69abce0be2b228abbbecb99f3e69db155dcdaab6cba50479a0590b7e9",
+  "validation_ids_sha256": "8279866edf1a1647e171f88fdb33211ee8bedf991f8f723b8362a2f22ffec513",
+  "training_feature_sha256": "93a594d526d0ceb3221012a25b98b0be56d66b0dbf105c8a79d169545bd4f7ad",
+  "validation_feature_sha256": "349a1f59fea7c6df26f1df2bae4d52b1ad63dd3f1214e22d47130351ffe26e3e",
+  "representation": "Phase4 StageB supervised 4-16-8 encoder, fitted on exact original n=200 training sample; d8 latent adjacent pair mean; existing train-only scaler and saved weights",
+  "source_encoder_weights": "../models/B_SUPERVISED_D8_N200_ENCODER.npz",
+  "source_encoder_transform": "../models/B_SUPERVISED_D8_N200_ENCODER_transform.npz",
+  "feature_map": {
+    "id": "ry_rz_reupload_two_blocks",
+    "kind": "RY(x_i), RZ(2*x_i) per block; CX ring after each block",
+    "qubits": 4,
+    "blocks": 2,
+    "parameter_count": 4,
+    "input_map": "four pooled latent angles in [0,pi]"
+  },
+  "qsvc": {
+    "C": 1.0,
+    "class_weight": "balanced",
+    "kernel": "exact Aer statevector fidelity",
+    "validation_metrics": {
+      "rows": 10000,
+      "fraud": 132,
+      "fraud_prevalence": 0.0132,
+      "average_precision": 0.4319395116548564,
+      "roc_auc": 0.9566013806488066,
+      "precision": 0.875,
+      "recall": 0.26515151515151514,
+      "f1": 0.4069767441860465,
+      "false_positive_rate": 0.0005066882853668423,
+      "confusion_matrix_tn_fp_fn_tp": [
+        [
+          9863,
+          5
+        ],
+        [
+          97,
+          35
+        ]
+      ],
+      "fraud_detected": 35,
+      "fraud_missed": 97,
+      "false_alerts": 5,
+      "threshold": 1.7842961929981787
+    },
+    "threshold": {
+      "threshold": 1.7842961929981787,
+      "rule": "max validation recall at precision >= 0.85",
+      "validation_precision": 0.875,
+      "validation_recall": 0.26515151515151514
+    },
+    "recall_at_precision_targets": {
+      "0.8": {
+        "threshold": 1.779050834378779,
+        "validation_recall": 0.2727272727272727,
+        "validation_precision": 0.8181818181818182,
+        "estimable_on_validation": true
+      },
+      "0.85": {
+        "threshold": 1.7842961929981787,
+        "validation_recall": 0.26515151515151514,
+        "validation_precision": 0.875,
+        "estimable_on_validation": true
+      },
+      "0.9": {
+        "threshold": 1.809161063403255,
+        "validation_recall": 0.21212121212121213,
+        "validation_precision": 0.9032258064516129,
+        "estimable_on_validation": true
+      }
+    },
+    "timing": {
+      "state_encoding_seconds": 11.2402543000062,
+      "kernel_seconds": 0.00046300000394694507,
+      "fit_seconds": 0.003612600004998967,
+      "validation_prediction_seconds": 0.05266940002911724,
+      "peak_memory_bytes": 803500032,
+      "rss_before_fit_bytes": 505376768
+    },
+    "kernel_diagnostics": {
+      "shape": [
+        200,
+        200
+      ],
+      "finite": true,
+      "symmetric": true,
+      "symmetry_max_abs": 7.771561172376096e-16,
+      "diagonal_max_abs_from_one": 2.220446049250313e-15,
+      "min_eigenvalue": -2.972187091605336e-15,
+      "negative_eigenvalues_below_tolerance": 0,
+      "positive_semidefinite_within_tolerance": true,
+      "tolerance": 1e-08,
+      "matrix_bytes": 320000,
+      "repair_applied": false
+    }
+  },
+  "matched_rbf": {
+    "C": 1.0,
+    "class_weight": "balanced",
+    "gamma": "scale",
+    "metrics": {
+      "rows": 10000,
+      "fraud": 132,
+      "fraud_prevalence": 0.0132,
+      "average_precision": 0.36677556658899046,
+      "roc_auc": 0.9612437201360996,
+      "precision": 1.0,
+      "recall": 0.007575757575757576,
+      "f1": 0.015037593984962405,
+      "false_positive_rate": 0.0,
+      "confusion_matrix_tn_fp_fn_tp": [
+        [
+          9868,
+          0
+        ],
+        [
+          131,
+          1
+        ]
+      ],
+      "fraud_detected": 1,
+      "fraud_missed": 131,
+      "false_alerts": 0,
+      "threshold": 2.0706687298567545
+    },
+    "threshold": {
+      "threshold": 2.0706687298567545,
+      "rule": "max validation recall at precision >= 0.85",
+      "validation_precision": 1.0,
+      "validation_recall": 0.007575757575757576
+    },
+    "timing": {
+      "training_seconds": 0.0012441000144463032,
+      "prediction_seconds": 0.036857200000667945
+    }
+  },
+  "environment": {
+    "python": "3.11.9",
+    "numpy": "2.1.3",
+    "scikit_learn": "1.6.1",
+    "qiskit": "1.4.2",
+    "qiskit_aer": "0.17.0"
+  },
+  "test_metrics": null,
+  "test_evaluation_status": "not_evaluated",
+  "limitations": [
+    "One validation candidate; one seed; feature encoder inherited from audited Stage B run. Test not loaded."
+  ]
+}

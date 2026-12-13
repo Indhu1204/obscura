@@ -1,0 +1,34 @@
+stage: A
+seed: 20261212
+training_sizes:
+- 200
+- 500
+- 1000
+- 2000
+base_size: 200
+validation_rows: 10000
+minimum_validation_precision: 0.85
+qsvc_c: 1.0
+rbf_c: 1.0
+rbf_gamma: scale
+class_weight: balanced
+quantum_map:
+  name: zz_full_reps1
+  qubits: 4
+  reps: 1
+  entanglement: full
+n_train: 200
+feature_names:
+- log_amount
+- amount_deviation
+- avg_amount_24h
+- txn_count_1h
+preprocessor: unchanged Phase 2.5 fit partition transform
+training_id_sha256: 2e4a4ba69abce0be2b228abbbecb99f3e69db155dcdaab6cba50479a0590b7e9
+validation_id_sha256: 8279866edf1a1647e171f88fdb33211ee8bedf991f8f723b8362a2f22ffec513
+circuit:
+  family: ZZFeatureMap
+  qubits: 4
+  reps: 1
+  entanglement: full pairwise ZZ
+  features: one angle per qubit; ZZ pair interactions

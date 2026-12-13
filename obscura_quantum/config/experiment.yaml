@@ -1,0 +1,54 @@
+experiment:
+  name: obscura-sparkov-qsvm
+  seed: 20261212
+  shots: 4096
+  method: qsvc_exact_aer_statevector_fidelity_kernel
+  qml_reference_kernel: FidelityQuantumKernel
+  feature_map: ZZFeatureMap
+  feature_map_reps: 1
+  entanglement: full
+  simulator: AerSimulator_statevector
+  initial_qubits: 4
+  initial_max_rows: 200
+  classification_threshold: validation_only
+  preserve_natural_prevalence: true
+  pca: false
+  angle_range: [0.0, 3.141592653589793]
+  preprocessor_clip_quantiles: [0.01, 0.99]
+  minimum_validation_precision: 0.85
+  aer_batch_size: 512
+
+data:
+  train_zip_env: OBSCURA_TRAIN_ZIP
+  test_zip_env: OBSCURA_TEST_ZIP
+  timestamp_column: trans_date_trans_time
+  label_column: is_fraud
+  card_column: cc_num
+  validation_policy: latest_chronological_tail_of_training
+  test_policy: supplied_later_chronological_period
+  train_fraction_within_supplied_train_period: 0.8
+  # Candidate feature list to validate against the RF V2 configuration.
+  features:
+    - log_amount
+    - amount_deviation
+    - avg_amount_24h
+    - txn_count_1h
+
+sampling:
+  training_policy: deterministic_class_stratified_evenly_over_time
+  training_examples_per_class: 100
+  validation_policy: latest_contiguous_rows_of_validation_period
+  validation_window_rows: 10000
+  test_policy: earliest_contiguous_rows_of_supplied_test_period
+  test_window_rows: 10000
+  larger_test_window_rows: [10000, 50000, 100000]
+  training_size_sweep: [200, 400, 600, 1000]
+  qml_fidelity_kernel_benchmark_sizes: [24, 50]
+  aer_statevector_benchmark_sizes: [24, 50, 100, 150, 200]
+  max_seconds_per_qml_kernel_benchmark: 60
+  # Training is class-balanced by design; validation/test keep their natural
+  # chronological-window prevalence and are reported as such.
+
+outputs:
+  root: artifacts
+  reports: reports

@@ -1,0 +1,24 @@
+﻿experiment:
+  stage: B
+  seed: 20261212
+  training_size_source: stage_a_validation_selection
+  representations:
+    - {name: original, kind: original, latent_dim: null}
+    - {name: pca4, kind: pca, latent_dim: 4}
+    - {name: pca8, kind: pca, latent_dim: 8, status: skipped_if_input_dim_below_8}
+    - {name: supervised_d4, kind: supervised, latent_dim: 4}
+    - {name: supervised_d8, kind: supervised, latent_dim: 8}
+    - {name: hybrid_d4, kind: hybrid, latent_dim: 4}
+    - {name: hybrid_d8, kind: hybrid, latent_dim: 8}
+  hidden_dim: 16
+  internal_validation_fraction: 0.20
+  max_epochs: 80
+  batch_size: 64
+  learning_rate: 0.005
+  l2: 0.0001
+  patience: 8
+  hybrid_reconstruction_weight: 0.5
+  quantum_projection: contiguous_group_mean
+  rbf_c: 1.0
+  qsvc_c: 1.0
+  minimum_validation_precision: 0.85

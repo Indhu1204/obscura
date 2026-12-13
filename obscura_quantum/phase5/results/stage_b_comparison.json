@@ -1,0 +1,1310 @@
+{
+  "evaluation_split": "phase5 validation only",
+  "runs": [
+    {
+      "experiment_id": "P5_B_ORIGINAL_4_RBF",
+      "status": "completed",
+      "split": "phase5_validation_only",
+      "representation": "original_4",
+      "feature_dimension": 4,
+      "feature_names": [
+        "log_amount",
+        "amount_deviation",
+        "avg_amount_24h",
+        "txn_count_1h"
+      ],
+      "training_ids_sha256": "1aa6e69cee5fc0617e0745838be2c682194b3473f80e3ff55eede1246e209a69",
+      "validation_ids_sha256": "247bb69d011be0623d36f3c16be1d07a97860e86f66e84687a5d8267475ea64f",
+      "validation_metrics": {
+        "rows": 10000,
+        "fraud": 57,
+        "fraud_prevalence": 0.0057,
+        "average_precision": 0.24766582539613902,
+        "roc_auc": 0.9878165190709853,
+        "precision": 1.0,
+        "recall": 0.017543859649122806,
+        "f1": 0.034482758620689655,
+        "false_positive_rate": 0.0,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9943,
+            0
+          ],
+          [
+            56,
+            1
+          ]
+        ],
+        "fraud_detected": 1,
+        "fraud_missed": 56,
+        "false_alerts": 0,
+        "threshold": 1.6891511350179897
+      },
+      "recall_at_precision": {
+        "0.8": {
+          "threshold": 1.6891511350179897,
+          "validation_recall": 0.017543859649122806,
+          "validation_precision": 1.0,
+          "estimable_on_validation": true
+        },
+        "0.85": {
+          "threshold": 1.6891511350179897,
+          "validation_recall": 0.017543859649122806,
+          "validation_precision": 1.0,
+          "estimable_on_validation": true
+        },
+        "0.9": {
+          "threshold": 1.6891511350179897,
+          "validation_recall": 0.017543859649122806,
+          "validation_precision": 1.0,
+          "estimable_on_validation": true
+        }
+      },
+      "threshold_selection": {
+        "threshold": 1.6891511350179897,
+        "rule": "max validation recall at precision >= 0.85",
+        "validation_precision": 1.0,
+        "validation_recall": 0.017543859649122806
+      },
+      "matched_pair_id": "P5_B_ORIGINAL_4_QSVC",
+      "kernel_diagnostics": null,
+      "runtime": {
+        "fit_seconds": 0.003140000015264377,
+        "prediction_seconds": 0.07825519997277297,
+        "kernel_seconds": null
+      },
+      "memory_bytes": 178946048,
+      "test_metrics": null,
+      "test_evaluation_status": "not_evaluated",
+      "configuration": {
+        "C": 1,
+        "class_weight": "balanced",
+        "gamma": "scale",
+        "feature_map": null,
+        "angle_mapping": "[0,pi] train-fitted scaler if required"
+      },
+      "limitations": [
+        "Only core-train data and Phase 5 outer validation; no old validation/test partition accessed."
+      ]
+    },
+    {
+      "experiment_id": "P5_B_ORIGINAL_4_QSVC",
+      "status": "completed",
+      "split": "phase5_validation_only",
+      "representation": "original_4",
+      "feature_dimension": 4,
+      "feature_names": [
+        "log_amount",
+        "amount_deviation",
+        "avg_amount_24h",
+        "txn_count_1h"
+      ],
+      "training_ids_sha256": "1aa6e69cee5fc0617e0745838be2c682194b3473f80e3ff55eede1246e209a69",
+      "validation_ids_sha256": "247bb69d011be0623d36f3c16be1d07a97860e86f66e84687a5d8267475ea64f",
+      "validation_metrics": {
+        "rows": 10000,
+        "fraud": 57,
+        "fraud_prevalence": 0.0057,
+        "average_precision": 0.13730294265167278,
+        "roc_auc": 0.9696656909295265,
+        "precision": 0.1553030303030303,
+        "recall": 0.7192982456140351,
+        "f1": 0.2554517133956386,
+        "false_positive_rate": 0.022427838680478727,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9720,
+            223
+          ],
+          [
+            16,
+            41
+          ]
+        ],
+        "fraud_detected": 41,
+        "fraud_missed": 16,
+        "false_alerts": 223,
+        "threshold": 1.0037732704238
+      },
+      "recall_at_precision": {
+        "0.8": {
+          "threshold": null,
+          "validation_recall": null,
+          "validation_precision": null,
+          "estimable_on_validation": false
+        },
+        "0.85": {
+          "threshold": null,
+          "validation_recall": null,
+          "validation_precision": null,
+          "estimable_on_validation": false
+        },
+        "0.9": {
+          "threshold": null,
+          "validation_recall": null,
+          "validation_precision": null,
+          "estimable_on_validation": false
+        }
+      },
+      "threshold_selection": {
+        "threshold": 1.0037732704238,
+        "rule": "fallback: maximum validation F1; precision target unavailable",
+        "validation_precision": 0.1553030303030303,
+        "validation_recall": 0.7192982456140351
+      },
+      "matched_pair_id": "P5_B_ORIGINAL_4_RBF",
+      "kernel_diagnostics": {
+        "shape": [
+          500,
+          500
+        ],
+        "finite": true,
+        "symmetric": true,
+        "symmetry_max_abs": 5.551115123125783e-16,
+        "diagonal_max_abs_from_one": 2.4424906541753444e-15,
+        "min_eigenvalue": -6.867927763320582e-15,
+        "negative_eigenvalues_below_tolerance": 0,
+        "positive_semidefinite_within_tolerance": true,
+        "tolerance": 1e-08,
+        "matrix_bytes": 2000000,
+        "repair_applied": false
+      },
+      "runtime": {
+        "fit_seconds": 0.01502649998292327,
+        "prediction_seconds": 0.3249442999076564,
+        "kernel_seconds": 0.0029353999998420477
+      },
+      "memory_bytes": 213696512,
+      "test_metrics": null,
+      "test_evaluation_status": "not_evaluated",
+      "configuration": {
+        "C": 1,
+        "class_weight": "balanced",
+        "gamma": null,
+        "feature_map": "reupload_2, four qubits",
+        "angle_mapping": "[0,pi] train-fitted scaler if required"
+      },
+      "limitations": [
+        "Only core-train data and Phase 5 outer validation; no old validation/test partition accessed."
+      ]
+    },
+    {
+      "experiment_id": "P5_B_SUPERVISED_LATENT8_POOLED4_RBF",
+      "status": "completed",
+      "split": "phase5_validation_only",
+      "representation": "supervised_latent8_pooled4",
+      "feature_dimension": 4,
+      "feature_names": [
+        "pooled(latent_0,1)",
+        "pooled(latent_2,3)",
+        "pooled(latent_4,5)",
+        "pooled(latent_6,7)"
+      ],
+      "training_ids_sha256": "1aa6e69cee5fc0617e0745838be2c682194b3473f80e3ff55eede1246e209a69",
+      "validation_ids_sha256": "247bb69d011be0623d36f3c16be1d07a97860e86f66e84687a5d8267475ea64f",
+      "validation_metrics": {
+        "rows": 10000,
+        "fraud": 57,
+        "fraud_prevalence": 0.0057,
+        "average_precision": 0.18047196935768017,
+        "roc_auc": 0.9831972065333806,
+        "precision": 0.2318840579710145,
+        "recall": 0.5614035087719298,
+        "f1": 0.3282051282051282,
+        "false_positive_rate": 0.010660766368299306,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9837,
+            106
+          ],
+          [
+            25,
+            32
+          ]
+        ],
+        "fraud_detected": 32,
+        "fraud_missed": 25,
+        "false_alerts": 106,
+        "threshold": 1.1808365856420042
+      },
+      "recall_at_precision": {
+        "0.8": {
+          "threshold": null,
+          "validation_recall": null,
+          "validation_precision": null,
+          "estimable_on_validation": false
+        },
+        "0.85": {
+          "threshold": null,
+          "validation_recall": null,
+          "validation_precision": null,
+          "estimable_on_validation": false
+        },
+        "0.9": {
+          "threshold": null,
+          "validation_recall": null,
+          "validation_precision": null,
+          "estimable_on_validation": false
+        }
+      },
+      "threshold_selection": {
+        "threshold": 1.1808365856420042,
+        "rule": "fallback: maximum validation F1; precision target unavailable",
+        "validation_precision": 0.2318840579710145,
+        "validation_recall": 0.5614035087719298
+      },
+      "matched_pair_id": "P5_B_SUPERVISED_LATENT8_POOLED4_QSVC",
+      "kernel_diagnostics": null,
+      "runtime": {
+        "fit_seconds": 0.002799100009724498,
+        "prediction_seconds": 0.0979034999909345,
+        "kernel_seconds": null
+      },
+      "memory_bytes": 214953984,
+      "test_metrics": null,
+      "test_evaluation_status": "not_evaluated",
+      "configuration": {
+        "C": 1,
+        "class_weight": "balanced",
+        "gamma": "scale",
+        "feature_map": null,
+        "angle_mapping": "[0,pi] train-fitted scaler if required"
+      },
+      "limitations": [
+        "Only core-train data and Phase 5 outer validation; no old validation/test partition accessed."
+      ]
+    },
+    {
+      "experiment_id": "P5_B_SUPERVISED_LATENT8_POOLED4_QSVC",
+      "status": "completed",
+      "split": "phase5_validation_only",
+      "representation": "supervised_latent8_pooled4",
+      "feature_dimension": 4,
+      "feature_names": [
+        "pooled(latent_0,1)",
+        "pooled(latent_2,3)",
+        "pooled(latent_4,5)",
+        "pooled(latent_6,7)"
+      ],
+      "training_ids_sha256": "1aa6e69cee5fc0617e0745838be2c682194b3473f80e3ff55eede1246e209a69",
+      "validation_ids_sha256": "247bb69d011be0623d36f3c16be1d07a97860e86f66e84687a5d8267475ea64f",
+      "validation_metrics": {
+        "rows": 10000,
+        "fraud": 57,
+        "fraud_prevalence": 0.0057,
+        "average_precision": 0.10919401810088367,
+        "roc_auc": 0.974274416807381,
+        "precision": 0.16766467065868262,
+        "recall": 0.49122807017543857,
+        "f1": 0.25,
+        "false_positive_rate": 0.013979684199939656,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9804,
+            139
+          ],
+          [
+            29,
+            28
+          ]
+        ],
+        "fraud_detected": 28,
+        "fraud_missed": 29,
+        "false_alerts": 139,
+        "threshold": 1.379333237741442
+      },
+      "recall_at_precision": {
+        "0.8": {
+          "threshold": null,
+          "validation_recall": null,
+          "validation_precision": null,
+          "estimable_on_validation": false
+        },
+        "0.85": {
+          "threshold": null,
+          "validation_recall": null,
+          "validation_precision": null,
+          "estimable_on_validation": false
+        },
+        "0.9": {
+          "threshold": null,
+          "validation_recall": null,
+          "validation_precision": null,
+          "estimable_on_validation": false
+        }
+      },
+      "threshold_selection": {
+        "threshold": 1.379333237741442,
+        "rule": "fallback: maximum validation F1; precision target unavailable",
+        "validation_precision": 0.16766467065868262,
+        "validation_recall": 0.49122807017543857
+      },
+      "matched_pair_id": "P5_B_SUPERVISED_LATENT8_POOLED4_RBF",
+      "kernel_diagnostics": {
+        "shape": [
+          500,
+          500
+        ],
+        "finite": true,
+        "symmetric": true,
+        "symmetry_max_abs": 6.661338147750939e-16,
+        "diagonal_max_abs_from_one": 2.4424906541753444e-15,
+        "min_eigenvalue": -2.979070432760986e-14,
+        "negative_eigenvalues_below_tolerance": 0,
+        "positive_semidefinite_within_tolerance": true,
+        "tolerance": 1e-08,
+        "matrix_bytes": 2000000,
+        "repair_applied": false
+      },
+      "runtime": {
+        "fit_seconds": 0.006187399994814768,
+        "prediction_seconds": 0.12292999992496334,
+        "kernel_seconds": 0.0029680999869015068
+      },
+      "memory_bytes": 223625216,
+      "test_metrics": null,
+      "test_evaluation_status": "not_evaluated",
+      "configuration": {
+        "C": 1,
+        "class_weight": "balanced",
+        "gamma": null,
+        "feature_map": "reupload_2, four qubits",
+        "angle_mapping": "[0,pi] train-fitted scaler if required"
+      },
+      "limitations": [
+        "Only core-train data and Phase 5 outer validation; no old validation/test partition accessed."
+      ]
+    },
+    {
+      "experiment_id": "P5_B_ORIGINAL_PLUS_LATENT8_PCA4_RBF",
+      "status": "completed",
+      "split": "phase5_validation_only",
+      "representation": "original_plus_latent8_pca4",
+      "feature_dimension": 4,
+      "feature_names": [
+        "PCA0",
+        "PCA1",
+        "PCA2",
+        "PCA3"
+      ],
+      "training_ids_sha256": "1aa6e69cee5fc0617e0745838be2c682194b3473f80e3ff55eede1246e209a69",
+      "validation_ids_sha256": "247bb69d011be0623d36f3c16be1d07a97860e86f66e84687a5d8267475ea64f",
+      "validation_metrics": {
+        "rows": 10000,
+        "fraud": 57,
+        "fraud_prevalence": 0.0057,
+        "average_precision": 0.1659647074154436,
+        "roc_auc": 0.9848099077019714,
+        "precision": 0.18503937007874016,
+        "recall": 0.8245614035087719,
+        "f1": 0.3022508038585209,
+        "false_positive_rate": 0.020818666398471287,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9736,
+            207
+          ],
+          [
+            10,
+            47
+          ]
+        ],
+        "fraud_detected": 47,
+        "fraud_missed": 10,
+        "false_alerts": 207,
+        "threshold": 0.9994123359136362
+      },
+      "recall_at_precision": {
+        "0.8": {
+          "threshold": null,
+          "validation_recall": null,
+          "validation_precision": null,
+          "estimable_on_validation": false
+        },
+        "0.85": {
+          "threshold": null,
+          "validation_recall": null,
+          "validation_precision": null,
+          "estimable_on_validation": false
+        },
+        "0.9": {
+          "threshold": null,
+          "validation_recall": null,
+          "validation_precision": null,
+          "estimable_on_validation": false
+        }
+      },
+      "threshold_selection": {
+        "threshold": 0.9994123359136362,
+        "rule": "fallback: maximum validation F1; precision target unavailable",
+        "validation_precision": 0.18503937007874016,
+        "validation_recall": 0.8245614035087719
+      },
+      "matched_pair_id": "P5_B_ORIGINAL_PLUS_LATENT8_PCA4_QSVC",
+      "kernel_diagnostics": null,
+      "runtime": {
+        "fit_seconds": 0.0025968000118155032,
+        "prediction_seconds": 0.0781241999939084,
+        "kernel_seconds": null
+      },
+      "memory_bytes": 224731136,
+      "test_metrics": null,
+      "test_evaluation_status": "not_evaluated",
+      "configuration": {
+        "C": 1,
+        "class_weight": "balanced",
+        "gamma": "scale",
+        "feature_map": null,
+        "angle_mapping": "[0,pi] train-fitted scaler if required"
+      },
+      "limitations": [
+        "Only core-train data and Phase 5 outer validation; no old validation/test partition accessed."
+      ]
+    },
+    {
+      "experiment_id": "P5_B_ORIGINAL_PLUS_LATENT8_PCA4_QSVC",
+      "status": "completed",
+      "split": "phase5_validation_only",
+      "representation": "original_plus_latent8_pca4",
+      "feature_dimension": 4,
+      "feature_names": [
+        "PCA0",
+        "PCA1",
+        "PCA2",
+        "PCA3"
+      ],
+      "training_ids_sha256": "1aa6e69cee5fc0617e0745838be2c682194b3473f80e3ff55eede1246e209a69",
+      "validation_ids_sha256": "247bb69d011be0623d36f3c16be1d07a97860e86f66e84687a5d8267475ea64f",
+      "validation_metrics": {
+        "rows": 10000,
+        "fraud": 57,
+        "fraud_prevalence": 0.0057,
+        "average_precision": 0.2545192975180093,
+        "roc_auc": 0.9882840965432791,
+        "precision": 0.23333333333333334,
+        "recall": 0.7368421052631579,
+        "f1": 0.35443037974683544,
+        "false_positive_rate": 0.013879110932314191,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9805,
+            138
+          ],
+          [
+            15,
+            42
+          ]
+        ],
+        "fraud_detected": 42,
+        "fraud_missed": 15,
+        "false_alerts": 138,
+        "threshold": 1.022039003624239
+      },
+      "recall_at_precision": {
+        "0.8": {
+          "threshold": null,
+          "validation_recall": null,
+          "validation_precision": null,
+          "estimable_on_validation": false
+        },
+        "0.85": {
+          "threshold": null,
+          "validation_recall": null,
+          "validation_precision": null,
+          "estimable_on_validation": false
+        },
+        "0.9": {
+          "threshold": null,
+          "validation_recall": null,
+          "validation_precision": null,
+          "estimable_on_validation": false
+        }
+      },
+      "threshold_selection": {
+        "threshold": 1.022039003624239,
+        "rule": "fallback: maximum validation F1; precision target unavailable",
+        "validation_precision": 0.23333333333333334,
+        "validation_recall": 0.7368421052631579
+      },
+      "matched_pair_id": "P5_B_ORIGINAL_PLUS_LATENT8_PCA4_RBF",
+      "kernel_diagnostics": {
+        "shape": [
+          500,
+          500
+        ],
+        "finite": true,
+        "symmetric": true,
+        "symmetry_max_abs": 6.661338147750939e-16,
+        "diagonal_max_abs_from_one": 2.4424906541753444e-15,
+        "min_eigenvalue": -1.2054812684958427e-14,
+        "negative_eigenvalues_below_tolerance": 0,
+        "positive_semidefinite_within_tolerance": true,
+        "tolerance": 1e-08,
+        "matrix_bytes": 2000000,
+        "repair_applied": false
+      },
+      "runtime": {
+        "fit_seconds": 0.0091252000129316,
+        "prediction_seconds": 0.1711649999488145,
+        "kernel_seconds": 0.00529980001738295
+      },
+      "memory_bytes": 216670208,
+      "test_metrics": null,
+      "test_evaluation_status": "not_evaluated",
+      "configuration": {
+        "C": 1,
+        "class_weight": "balanced",
+        "gamma": null,
+        "feature_map": "reupload_2, four qubits",
+        "angle_mapping": "[0,pi] train-fitted scaler if required"
+      },
+      "limitations": [
+        "Only core-train data and Phase 5 outer validation; no old validation/test partition accessed."
+      ]
+    },
+    {
+      "experiment_id": "P5_B_SELECTED2_PLUS_SUPERVISED_LATENT2_RBF",
+      "status": "completed",
+      "split": "phase5_validation_only",
+      "representation": "selected2_plus_supervised_latent2",
+      "feature_dimension": 4,
+      "feature_names": [
+        "avg_amount_24h",
+        "log_amount",
+        "latent_0",
+        "latent_1"
+      ],
+      "training_ids_sha256": "1aa6e69cee5fc0617e0745838be2c682194b3473f80e3ff55eede1246e209a69",
+      "validation_ids_sha256": "247bb69d011be0623d36f3c16be1d07a97860e86f66e84687a5d8267475ea64f",
+      "validation_metrics": {
+        "rows": 10000,
+        "fraud": 57,
+        "fraud_prevalence": 0.0057,
+        "average_precision": 0.10608042759059498,
+        "roc_auc": 0.9768875573223514,
+        "precision": 0.16566265060240964,
+        "recall": 0.9649122807017544,
+        "f1": 0.2827763496143959,
+        "false_positive_rate": 0.027858795132253845,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9666,
+            277
+          ],
+          [
+            2,
+            55
+          ]
+        ],
+        "fraud_detected": 55,
+        "fraud_missed": 2,
+        "false_alerts": 277,
+        "threshold": 0.9971262338680789
+      },
+      "recall_at_precision": {
+        "0.8": {
+          "threshold": null,
+          "validation_recall": null,
+          "validation_precision": null,
+          "estimable_on_validation": false
+        },
+        "0.85": {
+          "threshold": null,
+          "validation_recall": null,
+          "validation_precision": null,
+          "estimable_on_validation": false
+        },
+        "0.9": {
+          "threshold": null,
+          "validation_recall": null,
+          "validation_precision": null,
+          "estimable_on_validation": false
+        }
+      },
+      "threshold_selection": {
+        "threshold": 0.9971262338680789,
+        "rule": "fallback: maximum validation F1; precision target unavailable",
+        "validation_precision": 0.16566265060240964,
+        "validation_recall": 0.9649122807017544
+      },
+      "matched_pair_id": "P5_B_SELECTED2_PLUS_SUPERVISED_LATENT2_QSVC",
+      "kernel_diagnostics": null,
+      "runtime": {
+        "fit_seconds": 0.004698800010373816,
+        "prediction_seconds": 0.09622780000790954,
+        "kernel_seconds": null
+      },
+      "memory_bytes": 217710592,
+      "test_metrics": null,
+      "test_evaluation_status": "not_evaluated",
+      "configuration": {
+        "C": 1,
+        "class_weight": "balanced",
+        "gamma": "scale",
+        "feature_map": null,
+        "angle_mapping": "[0,pi] train-fitted scaler if required"
+      },
+      "limitations": [
+        "Only core-train data and Phase 5 outer validation; no old validation/test partition accessed."
+      ]
+    },
+    {
+      "experiment_id": "P5_B_SELECTED2_PLUS_SUPERVISED_LATENT2_QSVC",
+      "status": "completed",
+      "split": "phase5_validation_only",
+      "representation": "selected2_plus_supervised_latent2",
+      "feature_dimension": 4,
+      "feature_names": [
+        "avg_amount_24h",
+        "log_amount",
+        "latent_0",
+        "latent_1"
+      ],
+      "training_ids_sha256": "1aa6e69cee5fc0617e0745838be2c682194b3473f80e3ff55eede1246e209a69",
+      "validation_ids_sha256": "247bb69d011be0623d36f3c16be1d07a97860e86f66e84687a5d8267475ea64f",
+      "validation_metrics": {
+        "rows": 10000,
+        "fraud": 57,
+        "fraud_prevalence": 0.0057,
+        "average_precision": 0.3798083407549373,
+        "roc_auc": 0.9929263468436755,
+        "precision": 0.4852941176470588,
+        "recall": 0.5789473684210527,
+        "f1": 0.528,
+        "false_positive_rate": 0.00352006436689128,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9908,
+            35
+          ],
+          [
+            24,
+            33
+          ]
+        ],
+        "fraud_detected": 33,
+        "fraud_missed": 24,
+        "false_alerts": 35,
+        "threshold": 1.1271168068762287
+      },
+      "recall_at_precision": {
+        "0.8": {
+          "threshold": null,
+          "validation_recall": null,
+          "validation_precision": null,
+          "estimable_on_validation": false
+        },
+        "0.85": {
+          "threshold": null,
+          "validation_recall": null,
+          "validation_precision": null,
+          "estimable_on_validation": false
+        },
+        "0.9": {
+          "threshold": null,
+          "validation_recall": null,
+          "validation_precision": null,
+          "estimable_on_validation": false
+        }
+      },
+      "threshold_selection": {
+        "threshold": 1.1271168068762287,
+        "rule": "fallback: maximum validation F1; precision target unavailable",
+        "validation_precision": 0.4852941176470588,
+        "validation_recall": 0.5789473684210527
+      },
+      "matched_pair_id": "P5_B_SELECTED2_PLUS_SUPERVISED_LATENT2_RBF",
+      "kernel_diagnostics": {
+        "shape": [
+          500,
+          500
+        ],
+        "finite": true,
+        "symmetric": true,
+        "symmetry_max_abs": 1.1102230246251565e-15,
+        "diagonal_max_abs_from_one": 2.6645352591003757e-15,
+        "min_eigenvalue": -6.574706274234946e-15,
+        "negative_eigenvalues_below_tolerance": 0,
+        "positive_semidefinite_within_tolerance": true,
+        "tolerance": 1e-08,
+        "matrix_bytes": 2000000,
+        "repair_applied": false
+      },
+      "runtime": {
+        "fit_seconds": 0.006877300009364262,
+        "prediction_seconds": 0.11639700006344356,
+        "kernel_seconds": 0.002677799988305196
+      },
+      "memory_bytes": 217174016,
+      "test_metrics": null,
+      "test_evaluation_status": "not_evaluated",
+      "configuration": {
+        "C": 1,
+        "class_weight": "balanced",
+        "gamma": null,
+        "feature_map": "reupload_2, four qubits",
+        "angle_mapping": "[0,pi] train-fitted scaler if required"
+      },
+      "limitations": [
+        "Only core-train data and Phase 5 outer validation; no old validation/test partition accessed."
+      ]
+    },
+    {
+      "experiment_id": "P5_B_SELECTED2_PLUS_PCA2_OF_REMAINING_ORIGINAL_AND_LATENT_RBF",
+      "status": "completed",
+      "split": "phase5_validation_only",
+      "representation": "selected2_plus_pca2_of_remaining_original_and_latent",
+      "feature_dimension": 4,
+      "feature_names": [
+        "avg_amount_24h",
+        "log_amount",
+        "PCA0",
+        "PCA1"
+      ],
+      "training_ids_sha256": "1aa6e69cee5fc0617e0745838be2c682194b3473f80e3ff55eede1246e209a69",
+      "validation_ids_sha256": "247bb69d011be0623d36f3c16be1d07a97860e86f66e84687a5d8267475ea64f",
+      "validation_metrics": {
+        "rows": 10000,
+        "fraud": 57,
+        "fraud_prevalence": 0.0057,
+        "average_precision": 0.14029005277101148,
+        "roc_auc": 0.9827190424013367,
+        "precision": 0.2029520295202952,
+        "recall": 0.9649122807017544,
+        "f1": 0.3353658536585366,
+        "false_positive_rate": 0.021723825807100472,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9727,
+            216
+          ],
+          [
+            2,
+            55
+          ]
+        ],
+        "fraud_detected": 55,
+        "fraud_missed": 2,
+        "false_alerts": 216,
+        "threshold": 0.999644331294451
+      },
+      "recall_at_precision": {
+        "0.8": {
+          "threshold": null,
+          "validation_recall": null,
+          "validation_precision": null,
+          "estimable_on_validation": false
+        },
+        "0.85": {
+          "threshold": null,
+          "validation_recall": null,
+          "validation_precision": null,
+          "estimable_on_validation": false
+        },
+        "0.9": {
+          "threshold": null,
+          "validation_recall": null,
+          "validation_precision": null,
+          "estimable_on_validation": false
+        }
+      },
+      "threshold_selection": {
+        "threshold": 0.999644331294451,
+        "rule": "fallback: maximum validation F1; precision target unavailable",
+        "validation_precision": 0.2029520295202952,
+        "validation_recall": 0.9649122807017544
+      },
+      "matched_pair_id": "P5_B_SELECTED2_PLUS_PCA2_OF_REMAINING_ORIGINAL_AND_LATENT_QSVC",
+      "kernel_diagnostics": null,
+      "runtime": {
+        "fit_seconds": 0.00253950001206249,
+        "prediction_seconds": 0.0761264999746345,
+        "kernel_seconds": null
+      },
+      "memory_bytes": 218513408,
+      "test_metrics": null,
+      "test_evaluation_status": "not_evaluated",
+      "configuration": {
+        "C": 1,
+        "class_weight": "balanced",
+        "gamma": "scale",
+        "feature_map": null,
+        "angle_mapping": "[0,pi] train-fitted scaler if required"
+      },
+      "limitations": [
+        "Only core-train data and Phase 5 outer validation; no old validation/test partition accessed."
+      ]
+    },
+    {
+      "experiment_id": "P5_B_SELECTED2_PLUS_PCA2_OF_REMAINING_ORIGINAL_AND_LATENT_QSVC",
+      "status": "completed",
+      "split": "phase5_validation_only",
+      "representation": "selected2_plus_pca2_of_remaining_original_and_latent",
+      "feature_dimension": 4,
+      "feature_names": [
+        "avg_amount_24h",
+        "log_amount",
+        "PCA0",
+        "PCA1"
+      ],
+      "training_ids_sha256": "1aa6e69cee5fc0617e0745838be2c682194b3473f80e3ff55eede1246e209a69",
+      "validation_ids_sha256": "247bb69d011be0623d36f3c16be1d07a97860e86f66e84687a5d8267475ea64f",
+      "validation_metrics": {
+        "rows": 10000,
+        "fraud": 57,
+        "fraud_prevalence": 0.0057,
+        "average_precision": 0.1390306036905466,
+        "roc_auc": 0.9829166600500043,
+        "precision": 0.18181818181818182,
+        "recall": 0.8771929824561403,
+        "f1": 0.30120481927710846,
+        "false_positive_rate": 0.02262898521572966,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9718,
+            225
+          ],
+          [
+            7,
+            50
+          ]
+        ],
+        "fraud_detected": 50,
+        "fraud_missed": 7,
+        "false_alerts": 225,
+        "threshold": 0.9880169333723838
+      },
+      "recall_at_precision": {
+        "0.8": {
+          "threshold": null,
+          "validation_recall": null,
+          "validation_precision": null,
+          "estimable_on_validation": false
+        },
+        "0.85": {
+          "threshold": null,
+          "validation_recall": null,
+          "validation_precision": null,
+          "estimable_on_validation": false
+        },
+        "0.9": {
+          "threshold": null,
+          "validation_recall": null,
+          "validation_precision": null,
+          "estimable_on_validation": false
+        }
+      },
+      "threshold_selection": {
+        "threshold": 0.9880169333723838,
+        "rule": "fallback: maximum validation F1; precision target unavailable",
+        "validation_precision": 0.18181818181818182,
+        "validation_recall": 0.8771929824561403
+      },
+      "matched_pair_id": "P5_B_SELECTED2_PLUS_PCA2_OF_REMAINING_ORIGINAL_AND_LATENT_RBF",
+      "kernel_diagnostics": {
+        "shape": [
+          500,
+          500
+        ],
+        "finite": true,
+        "symmetric": true,
+        "symmetry_max_abs": 7.771561172376096e-16,
+        "diagonal_max_abs_from_one": 2.6645352591003757e-15,
+        "min_eigenvalue": -6.730031074313952e-15,
+        "negative_eigenvalues_below_tolerance": 0,
+        "positive_semidefinite_within_tolerance": true,
+        "tolerance": 1e-08,
+        "matrix_bytes": 2000000,
+        "repair_applied": false
+      },
+      "runtime": {
+        "fit_seconds": 0.006254699983401224,
+        "prediction_seconds": 0.11839449999388307,
+        "kernel_seconds": 0.0040250000020023435
+      },
+      "memory_bytes": 237371392,
+      "test_metrics": null,
+      "test_evaluation_status": "not_evaluated",
+      "configuration": {
+        "C": 1,
+        "class_weight": "balanced",
+        "gamma": null,
+        "feature_map": "reupload_2, four qubits",
+        "angle_mapping": "[0,pi] train-fitted scaler if required"
+      },
+      "limitations": [
+        "Only core-train data and Phase 5 outer validation; no old validation/test partition accessed."
+      ]
+    },
+    {
+      "experiment_id": "P5_B_FRAUD_AWARE_HYBRID4_RBF",
+      "status": "completed",
+      "split": "phase5_validation_only",
+      "representation": "fraud_aware_hybrid4",
+      "feature_dimension": 4,
+      "feature_names": [
+        "hybrid_latent_0",
+        "hybrid_latent_1",
+        "hybrid_latent_2",
+        "hybrid_latent_3"
+      ],
+      "training_ids_sha256": "1aa6e69cee5fc0617e0745838be2c682194b3473f80e3ff55eede1246e209a69",
+      "validation_ids_sha256": "247bb69d011be0623d36f3c16be1d07a97860e86f66e84687a5d8267475ea64f",
+      "validation_metrics": {
+        "rows": 10000,
+        "fraud": 57,
+        "fraud_prevalence": 0.0057,
+        "average_precision": 0.11253289795596685,
+        "roc_auc": 0.978240885327066,
+        "precision": 0.1864406779661017,
+        "recall": 0.9649122807017544,
+        "f1": 0.3125,
+        "false_positive_rate": 0.024137584230111635,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9703,
+            240
+          ],
+          [
+            2,
+            55
+          ]
+        ],
+        "fraud_detected": 55,
+        "fraud_missed": 2,
+        "false_alerts": 240,
+        "threshold": 1.000002929194597
+      },
+      "recall_at_precision": {
+        "0.8": {
+          "threshold": null,
+          "validation_recall": null,
+          "validation_precision": null,
+          "estimable_on_validation": false
+        },
+        "0.85": {
+          "threshold": null,
+          "validation_recall": null,
+          "validation_precision": null,
+          "estimable_on_validation": false
+        },
+        "0.9": {
+          "threshold": null,
+          "validation_recall": null,
+          "validation_precision": null,
+          "estimable_on_validation": false
+        }
+      },
+      "threshold_selection": {
+        "threshold": 1.000002929194597,
+        "rule": "fallback: maximum validation F1; precision target unavailable",
+        "validation_precision": 0.1864406779661017,
+        "validation_recall": 0.9649122807017544
+      },
+      "matched_pair_id": "P5_B_FRAUD_AWARE_HYBRID4_QSVC",
+      "kernel_diagnostics": null,
+      "runtime": {
+        "fit_seconds": 0.002523999981349334,
+        "prediction_seconds": 0.07890829999814741,
+        "kernel_seconds": null
+      },
+      "memory_bytes": 237621248,
+      "test_metrics": null,
+      "test_evaluation_status": "not_evaluated",
+      "configuration": {
+        "C": 1,
+        "class_weight": "balanced",
+        "gamma": "scale",
+        "feature_map": null,
+        "angle_mapping": "[0,pi] train-fitted scaler if required"
+      },
+      "limitations": [
+        "Only core-train data and Phase 5 outer validation; no old validation/test partition accessed."
+      ]
+    },
+    {
+      "experiment_id": "P5_B_FRAUD_AWARE_HYBRID4_QSVC",
+      "status": "completed",
+      "split": "phase5_validation_only",
+      "representation": "fraud_aware_hybrid4",
+      "feature_dimension": 4,
+      "feature_names": [
+        "hybrid_latent_0",
+        "hybrid_latent_1",
+        "hybrid_latent_2",
+        "hybrid_latent_3"
+      ],
+      "training_ids_sha256": "1aa6e69cee5fc0617e0745838be2c682194b3473f80e3ff55eede1246e209a69",
+      "validation_ids_sha256": "247bb69d011be0623d36f3c16be1d07a97860e86f66e84687a5d8267475ea64f",
+      "validation_metrics": {
+        "rows": 10000,
+        "fraud": 57,
+        "fraud_prevalence": 0.0057,
+        "average_precision": 0.13488755032893843,
+        "roc_auc": 0.9823308648771683,
+        "precision": 0.1991701244813278,
+        "recall": 0.8421052631578947,
+        "f1": 0.3221476510067114,
+        "false_positive_rate": 0.019410640651714776,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9750,
+            193
+          ],
+          [
+            9,
+            48
+          ]
+        ],
+        "fraud_detected": 48,
+        "fraud_missed": 9,
+        "false_alerts": 193,
+        "threshold": 1.0110691982679687
+      },
+      "recall_at_precision": {
+        "0.8": {
+          "threshold": null,
+          "validation_recall": null,
+          "validation_precision": null,
+          "estimable_on_validation": false
+        },
+        "0.85": {
+          "threshold": null,
+          "validation_recall": null,
+          "validation_precision": null,
+          "estimable_on_validation": false
+        },
+        "0.9": {
+          "threshold": null,
+          "validation_recall": null,
+          "validation_precision": null,
+          "estimable_on_validation": false
+        }
+      },
+      "threshold_selection": {
+        "threshold": 1.0110691982679687,
+        "rule": "fallback: maximum validation F1; precision target unavailable",
+        "validation_precision": 0.1991701244813278,
+        "validation_recall": 0.8421052631578947
+      },
+      "matched_pair_id": "P5_B_FRAUD_AWARE_HYBRID4_RBF",
+      "kernel_diagnostics": {
+        "shape": [
+          500,
+          500
+        ],
+        "finite": true,
+        "symmetric": true,
+        "symmetry_max_abs": 6.661338147750939e-16,
+        "diagonal_max_abs_from_one": 3.3306690738754696e-15,
+        "min_eigenvalue": -1.780956057391936e-14,
+        "negative_eigenvalues_below_tolerance": 0,
+        "positive_semidefinite_within_tolerance": true,
+        "tolerance": 1e-08,
+        "matrix_bytes": 2000000,
+        "repair_applied": false
+      },
+      "runtime": {
+        "fit_seconds": 0.006688900000881404,
+        "prediction_seconds": 0.11871209993842058,
+        "kernel_seconds": 0.0028663999983109534
+      },
+      "memory_bytes": 209891328,
+      "test_metrics": null,
+      "test_evaluation_status": "not_evaluated",
+      "configuration": {
+        "C": 1,
+        "class_weight": "balanced",
+        "gamma": null,
+        "feature_map": "reupload_2, four qubits",
+        "angle_mapping": "[0,pi] train-fitted scaler if required"
+      },
+      "limitations": [
+        "Only core-train data and Phase 5 outer validation; no old validation/test partition accessed."
+      ]
+    },
+    {
+      "experiment_id": "P5_B_FEATURE_SELECTION_TOP2_RBF",
+      "status": "completed",
+      "split": "phase5_validation_only",
+      "representation": "feature_selection_top2",
+      "feature_dimension": 2,
+      "feature_names": [
+        "avg_amount_24h",
+        "log_amount"
+      ],
+      "training_ids_sha256": "1aa6e69cee5fc0617e0745838be2c682194b3473f80e3ff55eede1246e209a69",
+      "validation_ids_sha256": "247bb69d011be0623d36f3c16be1d07a97860e86f66e84687a5d8267475ea64f",
+      "validation_metrics": {
+        "rows": 10000,
+        "fraud": 57,
+        "fraud_prevalence": 0.0057,
+        "average_precision": 0.17225676080883326,
+        "roc_auc": 0.9840273771021136,
+        "precision": 0.20444444444444446,
+        "recall": 0.8070175438596491,
+        "f1": 0.3262411347517731,
+        "false_positive_rate": 0.01800261490495826,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9764,
+            179
+          ],
+          [
+            11,
+            46
+          ]
+        ],
+        "fraud_detected": 46,
+        "fraud_missed": 11,
+        "false_alerts": 179,
+        "threshold": 1.061935189101913
+      },
+      "recall_at_precision": {
+        "0.8": {
+          "threshold": null,
+          "validation_recall": null,
+          "validation_precision": null,
+          "estimable_on_validation": false
+        },
+        "0.85": {
+          "threshold": null,
+          "validation_recall": null,
+          "validation_precision": null,
+          "estimable_on_validation": false
+        },
+        "0.9": {
+          "threshold": null,
+          "validation_recall": null,
+          "validation_precision": null,
+          "estimable_on_validation": false
+        }
+      },
+      "threshold_selection": {
+        "threshold": 1.061935189101913,
+        "rule": "fallback: maximum validation F1; precision target unavailable",
+        "validation_precision": 0.20444444444444446,
+        "validation_recall": 0.8070175438596491
+      },
+      "matched_pair_id": "P5_B_FEATURE_SELECTION_TOP2_QSVC",
+      "kernel_diagnostics": null,
+      "runtime": {
+        "fit_seconds": 0.002142999990610406,
+        "prediction_seconds": 0.07068609999259934,
+        "kernel_seconds": null
+      },
+      "memory_bytes": 213340160,
+      "test_metrics": null,
+      "test_evaluation_status": "not_evaluated",
+      "configuration": {
+        "C": 1,
+        "class_weight": "balanced",
+        "gamma": "scale",
+        "feature_map": null,
+        "angle_mapping": "[0,pi] train-fitted scaler if required"
+      },
+      "limitations": [
+        "Only core-train data and Phase 5 outer validation; no old validation/test partition accessed."
+      ]
+    },
+    {
+      "experiment_id": "P5_B_FEATURE_SELECTION_TOP2_QSVC",
+      "status": "completed",
+      "split": "phase5_validation_only",
+      "representation": "feature_selection_top2",
+      "feature_dimension": 2,
+      "feature_names": [
+        "avg_amount_24h",
+        "log_amount"
+      ],
+      "training_ids_sha256": "1aa6e69cee5fc0617e0745838be2c682194b3473f80e3ff55eede1246e209a69",
+      "validation_ids_sha256": "247bb69d011be0623d36f3c16be1d07a97860e86f66e84687a5d8267475ea64f",
+      "validation_metrics": {
+        "rows": 10000,
+        "fraud": 57,
+        "fraud_prevalence": 0.0057,
+        "average_precision": 0.10303493108290385,
+        "roc_auc": 0.8708471621576319,
+        "precision": 0.17391304347826086,
+        "recall": 0.42105263157894735,
+        "f1": 0.24615384615384617,
+        "false_positive_rate": 0.011465352509303027,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9829,
+            114
+          ],
+          [
+            33,
+            24
+          ]
+        ],
+        "fraud_detected": 24,
+        "fraud_missed": 33,
+        "false_alerts": 114,
+        "threshold": 1.6365523160409583
+      },
+      "recall_at_precision": {
+        "0.8": {
+          "threshold": null,
+          "validation_recall": null,
+          "validation_precision": null,
+          "estimable_on_validation": false
+        },
+        "0.85": {
+          "threshold": null,
+          "validation_recall": null,
+          "validation_precision": null,
+          "estimable_on_validation": false
+        },
+        "0.9": {
+          "threshold": null,
+          "validation_recall": null,
+          "validation_precision": null,
+          "estimable_on_validation": false
+        }
+      },
+      "threshold_selection": {
+        "threshold": 1.6365523160409583,
+        "rule": "fallback: maximum validation F1; precision target unavailable",
+        "validation_precision": 0.17391304347826086,
+        "validation_recall": 0.42105263157894735
+      },
+      "matched_pair_id": "P5_B_FEATURE_SELECTION_TOP2_RBF",
+      "kernel_diagnostics": {
+        "shape": [
+          500,
+          500
+        ],
+        "finite": true,
+        "symmetric": true,
+        "symmetry_max_abs": 4.440892098500626e-16,
+        "diagonal_max_abs_from_one": 1.3322676295501878e-15,
+        "min_eigenvalue": -5.929230814700848e-14,
+        "negative_eigenvalues_below_tolerance": 0,
+        "positive_semidefinite_within_tolerance": true,
+        "tolerance": 1e-08,
+        "matrix_bytes": 2000000,
+        "repair_applied": false
+      },
+      "runtime": {
+        "fit_seconds": 0.00786419998621568,
+        "prediction_seconds": 0.11200300004566088,
+        "kernel_seconds": 0.004560899978969246
+      },
+      "memory_bytes": 220041216,
+      "test_metrics": null,
+      "test_evaluation_status": "not_evaluated",
+      "configuration": {
+        "C": 1,
+        "class_weight": "balanced",
+        "gamma": null,
+        "feature_map": "2q ZZFeatureMap reps=1 linear",
+        "angle_mapping": "[0,pi] train-fitted scaler if required"
+      },
+      "limitations": [
+        "Only core-train data and Phase 5 outer validation; no old validation/test partition accessed."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "experiment_id": "A_ORIGINAL_N500_SEED20261212_QSVC",
+  "stage": "A",
+  "status": "completed",
+  "evaluation_split": "validation_only",
+  "training_rows": 500,
+  "training_fraud": 250,
+  "training_legitimate": 250,
+  "training_start": "2019-01-01 00:00:18",
+  "training_end": "2020-03-06 07:15:17",
+  "training_id_sha256": "5f94004b2afb54aa35b51fa7f4baaa0d0ee4604542e1d6407e00f8fc0535ff77",
+  "validation_rows": 10000,
+  "validation_fraud": 132,
+  "validation_id_sha256": "8279866edf1a1647e171f88fdb33211ee8bedf991f8f723b8362a2f22ffec513",
+  "validation_metrics": {
+    "rows": 10000,
+    "fraud": 132,
+    "fraud_prevalence": 0.0132,
+    "average_precision": 0.29989797338660673,
+    "roc_auc": 0.9285769122108807,
+    "precision": 1.0,
+    "recall": 0.007575757575757576,
+    "f1": 0.015037593984962405,
+    "false_positive_rate": 0.0,
+    "confusion_matrix_tn_fp_fn_tp": [
+      [
+        9868,
+        0
+      ],
+      [
+        131,
+        1
+      ]
+    ],
+    "fraud_detected": 1,
+    "fraud_missed": 131,
+    "false_alerts": 0,
+    "threshold": 1.8737739975734287
+  },
+  "threshold_selection": {
+    "threshold": 1.8737739975734287,
+    "rule": "max validation recall at precision >= 0.85",
+    "validation_precision": 1.0,
+    "validation_recall": 0.007575757575757576
+  },
+  "validation_recall_at_precision_targets": {
+    "0.8": {
+      "validation_metric": {
+        "rows": 10000,
+        "fraud": 132,
+        "fraud_prevalence": 0.0132,
+        "average_precision": 0.29989797338660673,
+        "roc_auc": 0.9285769122108807,
+        "precision": 1.0,
+        "recall": 0.007575757575757576,
+        "f1": 0.015037593984962405,
+        "false_positive_rate": 0.0,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9868,
+            0
+          ],
+          [
+            131,
+            1
+          ]
+        ],
+        "fraud_detected": 1,
+        "fraud_missed": 131,
+        "false_alerts": 0,
+        "threshold": 1.8737739975734287
+      },
+      "threshold": 1.8737739975734287,
+      "validation_recall": 0.007575757575757576,
+      "validation_precision": 1.0,
+      "estimable_on_validation": true
+    },
+    "0.85": {
+      "validation_metric": {
+        "rows": 10000,
+        "fraud": 132,
+        "fraud_prevalence": 0.0132,
+        "average_precision": 0.29989797338660673,
+        "roc_auc": 0.9285769122108807,
+        "precision": 1.0,
+        "recall": 0.007575757575757576,
+        "f1": 0.015037593984962405,
+        "false_positive_rate": 0.0,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9868,
+            0
+          ],
+          [
+            131,
+            1
+          ]
+        ],
+        "fraud_detected": 1,
+        "fraud_missed": 131,
+        "false_alerts": 0,
+        "threshold": 1.8737739975734287
+      },
+      "threshold": 1.8737739975734287,
+      "validation_recall": 0.007575757575757576,
+      "validation_precision": 1.0,
+      "estimable_on_validation": true
+    },
+    "0.9": {
+      "validation_metric": {
+        "rows": 10000,
+        "fraud": 132,
+        "fraud_prevalence": 0.0132,
+        "average_precision": 0.29989797338660673,
+        "roc_auc": 0.9285769122108807,
+        "precision": 1.0,
+        "recall": 0.007575757575757576,
+        "f1": 0.015037593984962405,
+        "false_positive_rate": 0.0,
+        "confusion_matrix_tn_fp_fn_tp": [
+          [
+            9868,
+            0
+          ],
+          [
+            131,
+            1
+          ]
+        ],
+        "fraud_detected": 1,
+        "fraud_missed": 131,
+        "false_alerts": 0,
+        "threshold": 1.8737739975734287
+      },
+      "threshold": 1.8737739975734287,
+      "validation_recall": 0.007575757575757576,
+      "validation_precision": 1.0,
+      "estimable_on_validation": true
+    }
+  },
+  "test_metrics": null,
+  "test_evaluation_status": "not_evaluated",
+  "timing": {
+    "state_encoding_seconds": 0.5512682000116911,
+    "kernel_seconds": 0.0028913000132888556,
+    "fit_seconds": 0.008220400020945817,
+    "validation_prediction_seconds": 0.11869420000584796,
+    "peak_memory_bytes": 827219968,
+    "rss_before_fit_bytes": 539422720
+  },
+  "kernel_diagnostics": {
+    "shape": [
+      500,
+      500
+    ],
+    "finite": true,
+    "symmetric": true,
+    "symmetry_max_abs": 4.440892098500626e-16,
+    "diagonal_max_abs_from_one": 1.7763568394002505e-15,
+    "min_eigenvalue": -4.647801378806174e-15,
+    "negative_eigenvalues_below_tolerance": 0,
+    "positive_semidefinite_within_tolerance": true,
+    "tolerance": 1e-08,
+    "matrix_bytes": 2000000,
+    "repair_applied": false
+  },
+  "cache": {
+    "training_states_key": "907ef279f927361c6ac099da7c15c513c14fce0a1333ed0839276fd97a9143ce",
+    "validation_states_key": "b9201af6a885ea2a29278ca051f45a2e3d7a0ddacb1fae9e7b10fcaadb61561a",
+    "kernel_key": "3c866f1d8441246c0052d5cbf8715e3de55b0d43fe84419cacaacdd44dca273a",
+    "training_states_hit": false,
+    "validation_states_hit": true,
+    "kernel_hit": false
+  },
+  "historical_200_validation_max_abs_score_difference": null,
+  "config": {
+    "stage": "A",
+    "seed": 20261212,
+    "training_sizes": [
+      200,
+      500,
+      1000,
+      2000
+    ],
+    "base_size": 200,
+    "validation_rows": 10000,
+    "minimum_validation_precision": 0.85,
+    "qsvc_c": 1.0,
+    "rbf_c": 1.0,
+    "rbf_gamma": "scale",
+    "class_weight": "balanced",
+    "quantum_map": {
+      "name": "zz_full_reps1",
+      "qubits": 4,
+      "reps": 1,
+      "entanglement": "full"
+    },
+    "n_train": 500,
+    "feature_names": [
+      "log_amount",
+      "amount_deviation",
+      "avg_amount_24h",
+      "txn_count_1h"
+    ],
+    "preprocessor": "unchanged Phase 2.5 fit partition transform",
+    "training_id_sha256": "5f94004b2afb54aa35b51fa7f4baaa0d0ee4604542e1d6407e00f8fc0535ff77",
+    "validation_id_sha256": "8279866edf1a1647e171f88fdb33211ee8bedf991f8f723b8362a2f22ffec513",
+    "circuit": {
+      "family": "ZZFeatureMap",
+      "qubits": 4,
+      "reps": 1,
+      "entanglement": "full pairwise ZZ",
+      "features": "one angle per qubit; ZZ pair interactions"
+    }
+  },
+  "limitations": [
+    "Validation metric only; no test arrays or labels read."
+  ]
+}
