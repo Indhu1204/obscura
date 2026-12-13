@@ -341,14 +341,18 @@ def create_app(catalog=None, allowed_origins=None, simulation_service=None, rf_v
                     return _json(respond,"200 OK",result)
                 if path=="/api/transactions/models" and method=="GET":
                     rf_status=rf_v2.status()
-                    qsvc_http_status,qsvc_status=current_qsvc_status()
-                    return _json(respond,"200 OK",{"models":[
+                    models=[
                         {"id":"educational_simulation","name":"Educational Fraud Simulation","status":"available","provenance":"Session-scoped deterministic demonstration rules."},
-                        rf_status,
-                        {"id":"qsvc_research","name":"Saved Phase 2.5 QSVC","status":"available" if qsvc_http_status=="200 OK" else "unavailable",
+                        rf_status]
+                    query=parse_qs(environ.get("QUERY_STRING",""),keep_blank_values=True)
+                    include_qsvc=query.get("include_qsvc",["true"])[0].strip().lower() not in ("0","false","no")
+                    if include_qsvc:
+                        qsvc_http_status,qsvc_status=current_qsvc_status()
+                        models.append({"id":"qsvc_research","name":"Saved Phase 2.5 QSVC","status":"available" if qsvc_http_status=="200 OK" else "unavailable",
                          "inference_available":qsvc_http_status=="200 OK","threshold":qsvc_status.get("threshold"),
                          "provenance":"Frozen saved model and preprocessing; isolated CPU statevector inference, no retraining or QPU execution.",
-                         **({} if qsvc_http_status=="200 OK" else {"error":qsvc_status.get("error","Saved QSVC is unavailable.")})}],
+                         **({} if qsvc_http_status=="200 OK" else {"error":qsvc_status.get("error","Saved QSVC is unavailable.")})})
+                    return _json(respond,"200 OK",{"models":models,
                         "default_model":"educational_simulation"})
                 if path=="/api/transactions/models":
                     return _json(respond,"405 Method Not Allowed",{"error":"Use GET to inspect model availability."})

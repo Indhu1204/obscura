@@ -2,9 +2,9 @@ services:
   - type: web
     name: obscura-quantum-api
     runtime: python
-    plan: starter
+    plan: free
     buildCommand: pip install -r requirements.txt
-    startCommand: gunicorn --bind 0.0.0.0:$PORT server:application
+    startCommand: python -m backend.render_start
     healthCheckPath: /healthz
     envVars:
       - key: PYTHON_VERSION
@@ -12,4 +12,14 @@ services:
       - key: OBSCURA_ALLOWED_ORIGINS
         sync: false
       - key: OBSCURA_RF_V2_ARCHIVE
+        sync: false
+      - key: OBSCURA_R2_ACCOUNT_ID
+        sync: false
+      - key: OBSCURA_R2_BUCKET
+        sync: false
+      - key: OBSCURA_R2_OBJECT_KEY
+        sync: false
+      - key: OBSCURA_R2_ACCESS_KEY_ID
+        sync: false
+      - key: OBSCURA_R2_SECRET_ACCESS_KEY
         sync: false

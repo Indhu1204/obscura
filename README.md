@@ -34,37 +34,42 @@ node --check scripts/build_frontend.mjs
 
 Keep the existing frontend on Vercel as a static site and host the WSGI API as a separate Render Python web service. The API catalogue remains read-only; RF V2 inference uses the pinned scikit-learn runtime and the verified archive supplied through `OBSCURA_RF_V2_ARCHIVE`.
 
-Render's free web instances can sleep after 15 idle minutes and can take about a minute to wake, so the included `render.yaml` selects the paid Starter plan. Render documents paid web services from US$7/month and says they do not spin down. This is a deployment recommendation, not a quote or purchase. Vercel also supports Python WSGI functions, but its Python runtime is documented as Beta; the separate service keeps the existing static deployment intact and makes the current WSGI launch path easier to operate. Actual production latency and cold-start behavior have not been measured.
+The included Render Blueprint targets the Free web plan per the current deployment requirement. Free instances sleep after 15 idle minutes, take about a minute to wake, and lose temporary filesystem changes when they spin down or restart. The startup wrapper therefore downloads the small RF V2 archive from private R2 when needed and verifies its exact size and protected SHA-256 before starting Gunicorn. The archive is cached in `/tmp` for the lifetime of that instance. This does not make the Free filesystem persistent.
 
 ### Deployment sequence
 
-1. Push this project to the Git provider connected to Render. In Render, create a Blueprint from the repository and review `render.yaml`. The service installs `requirements.txt`, starts `server:application` with Gunicorn, and checks `/healthz`.
-2. Set Render environment variable `OBSCURA_ALLOWED_ORIGINS` to a comma-separated exact list of production frontend origins, for example `https://your-project.vercel.app,https://www.example.com`. Do not include paths or a trailing slash. Render supplies `PORT`.
-3. Deploy the API and verify its `/healthz` plus `/api/quantum/overview` endpoints. Record the service's HTTPS origin.
-4. In Vercel project settings, set `OBSCURA_API_BASE_URL` to that HTTPS origin (origin only, no path, credentials, query, or trailing slash). Set the production environment and any preview environment separately as needed.
-5. Set the Vercel Build Command to `node scripts/build_frontend.mjs` and Output Directory to `public`. The build writes `public/runtime-config.js`; the script fails if the API origin is unset or malformed.
-6. Deploy the Vercel frontend, then verify the served `runtime-config.js`, dashboard data, browser network requests, and Render CORS response. Update the Render origin allowlist whenever the production domain changes.
+1. Keep the RF V2 archive private. Create a standard/default-jurisdiction Cloudflare R2 bucket containing only this model archive, create an S3 API token with Object Read only scoped to that bucket, and upload `OBSCURA_RF_V2.zip` as `obscura/rf-v2.zip`. The verified archive is 7,173,701 bytes with SHA-256 `1150de99e356755213f05dd8a4ff28b0fcf73a5cd185fafab955aa7b3522de20`; do not commit it or enable public bucket access.
+2. In Render, create a Blueprint from the repository and review `render.yaml`. Set `OBSCURA_ALLOWED_ORIGINS` to the comma-separated exact frontend origins (no paths/trailing slashes), `OBSCURA_RF_V2_ARCHIVE` to `/tmp/obscura-rf-v2.zip`, and the five `OBSCURA_R2_*` values for the private bucket and read-only token. Mark `OBSCURA_R2_ACCESS_KEY_ID` and `OBSCURA_R2_SECRET_ACCESS_KEY` as secret. Render supplies `PORT` and `PYTHON_VERSION` is pinned in the Blueprint.
+3. The start command `python -m backend.render_start` skips the network download if the destination already has the exact verified archive; otherwise it streams the private R2 object into a temporary file, verifies size and SHA-256, atomically installs it, exports `OBSCURA_RF_V2_ARCHIVE`, and execs Gunicorn. Missing credentials, storage failure, size mismatch, or checksum mismatch leave the API running with RF V2 explicitly unavailable; the existing model adapter still rejects unverified archives.
+4. Deploy the API and verify `/healthz`, `/api/quantum/overview`, `/api/transactions/models` (RF V2 must say `available`), and an actual RF V2 prediction. The Free instance loses `/tmp` on sleep/restart, so each cold wake may download the 7.2 MB object again; Render notes that high service-initiated object-storage traffic can suspend a Free service.
+5. In Vercel project settings, set `OBSCURA_API_BASE_URL` to the Render HTTPS origin (origin only, no path, credentials, query, or trailing slash). Use `node scripts/build_frontend.mjs` as Build Command and `public` as Output Directory. Deploy, then verify `runtime-config.js`, browser requests, and the Render CORS response.
 
 Required configuration:
 
 | Service | Variable | Purpose |
 | --- | --- | --- |
 | Render API | `OBSCURA_ALLOWED_ORIGINS` | Exact Vercel production/preview origins allowed by CORS |
+| Render API | `OBSCURA_RF_V2_ARCHIVE` | `/tmp/obscura-rf-v2.zip` |
+| Render API | `OBSCURA_R2_ACCOUNT_ID` | Cloudflare account ID for the R2 S3 endpoint |
+| Render API | `OBSCURA_R2_BUCKET` | Private R2 bucket name |
+| Render API | `OBSCURA_R2_OBJECT_KEY` | `obscura/rf-v2.zip` |
+| Render API (secret) | `OBSCURA_R2_ACCESS_KEY_ID` | Read-only R2 S3 access key ID |
+| Render API (secret) | `OBSCURA_R2_SECRET_ACCESS_KEY` | Read-only R2 S3 secret access key |
 | Vercel frontend build | `OBSCURA_API_BASE_URL` | HTTPS API origin embedded in generated runtime config |
 | Render runtime | `PORT` | Supplied by Render; no manual value needed |
 
-No API credentials or frontend secrets are used. CORS is not authentication: the research API is public and read-only, as there was no existing app authentication to preserve. Do not place secrets in `OBSCURA_API_BASE_URL`.
+No credentials are used by the frontend or public research API. The Render backend uses the server-side, read-only R2 S3 credentials only to fetch the private model archive. CORS is not authentication: the research API is public and read-only, as there was no existing app authentication to preserve. Do not place secrets in `OBSCURA_API_BASE_URL`.
 
-The production Render runtime installs the pinned QSVC CPU stack from the root `requirements.txt`; when the ignored local `obscura_quantum/.venv` is absent, the QSVC worker uses the service Python. The verified QSVC model, preprocessor, mapping and metadata are kept in `obscura_quantum/artifacts/`; generated arrays and local virtual environments are excluded. The RF V2 ZIP remains outside Git. `OBSCURA_RF_V2_ARCHIVE` must point to a copy accessible on the Render service filesystem; a path on a developer's computer will not work in production. Until that artifact is securely supplied to the service, RF V2 correctly reports unavailable.
+The production Render runtime installs the pinned QSVC CPU stack from the root `requirements.txt`; when the ignored local `obscura_quantum/.venv` is absent, the QSVC worker uses the service Python. The verified QSVC model, preprocessor, mapping and metadata remain in `obscura_quantum/artifacts/`. The RF V2 ZIP remains outside Git and is fetched from private R2; the application verifies it against the hash pinned by the unchanged RF V2 adapter before inference.
 
 ## Hosting comparison and limits
 
 | Option | Compatibility | CORS / operations | Assessment |
 | --- | --- | --- | --- |
 | Vercel Python Function | Current official docs say WSGI is supported; Python runtime is Beta | Same-site deployment can avoid CORS; function bundle/exclusions and production build need Vercel verification | Technically viable, but changes the established static-only project path and remains Beta |
-| Vercel frontend + Render API | Native WSGI process under Gunicorn; provided Blueprint is a deploy template, not an executed cloud test | Requires an exact CORS allowlist and two deployment settings; paid service avoids free-tier sleeping | Recommended for operational simplicity and preserving the static frontend |
+| Vercel frontend + Render API | Native WSGI process under Gunicorn; provided Blueprint is a deploy template, not an executed cloud test | Requires an exact CORS allowlist and private artifact access; Free service sleeps and has an ephemeral filesystem | Preserves the static frontend; verify cold-start and memory behavior on the deployed plan |
 
-The Render deployment has not been created. This project has not been deployed or published. Verify the provider build and live CORS behavior before calling production readiness complete.
+The deployment instructions do not assert a live Render deploy. Verify the provider build, live CORS behavior, model availability, and a real prediction before calling production readiness complete.
 
 ## Swipe Lab (internal educational simulation)
 

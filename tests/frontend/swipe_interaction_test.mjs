@@ -51,10 +51,11 @@ async function runInteraction(kind) {
   const fetch=async(url, options={})=>{
     const path=String(url);calls.push({url:path,method:options.method||'GET'});
     let body={transactions:[]};
-    if(path.endsWith('/models'))body={models:[{id:'rf_v2',status:'available',threshold:0.4462,explanations:'SHAP unavailable'}]};
+    if(new URL(path).pathname.endsWith('/models'))body={models:[{id:'rf_v2',status:'available',threshold:0.4462,explanations:'SHAP unavailable'}]};
     if(path.endsWith('/simulate'))body=educational;
     if(path.endsWith('/rf-v2'))body=rfResult;
-    return {ok:true,status:200,json:async()=>body};
+    const statusFailure=kind==='status_error'&&new URL(path).pathname.endsWith('/models');
+    return {ok:!statusFailure,status:statusFailure?502:200,headers:{get:()=>statusFailure?'text/html':'application/json'},json:async()=>{if(statusFailure)throw new SyntaxError('not JSON');return body}};
   };
   const context={
     window:{OBSCURA_CONFIG:{apiBaseUrl:'https://api.example.test/api/quantum'}},
@@ -66,6 +67,12 @@ async function runInteraction(kind) {
   };
   vm.runInNewContext(script,context);
   await new Promise(resolve=>setImmediate(resolve));
+  if(kind==='status_error'){
+    assert.match(elements.get('rfStatus').textContent,/HTTP 502; text\/html/);
+    assert.ok(elements.get('rfStatus').textContent.includes('Render service logs'));
+    assert.ok(!calls.some(call=>call.method==='POST'));
+    return;
+  }
   if(kind==='card'||kind==='rf')await elements.get('demoCard').listeners.click({});
   if(kind==='button')await elements.get('submitSwipe').listeners.click({});
   if(kind==='drop'){
@@ -84,7 +91,9 @@ async function runInteraction(kind) {
   assert.ok(elements.get('swipeResults').innerHTML.includes(expectedId),`${kind} renders the backend response`);
   assert.ok(!calls.some(call=>call.method==='GET'&&call.url.includes('/simulate')),
     `${kind} does not issue a native GET submission`);
+  assert.ok(calls.some(call=>call.method==='GET'&&call.url.endsWith('/api/transactions/models?include_qsvc=false')),
+    'RF availability checks skip the separate saved QSVC runtime status check');
 }
 
-for(const interaction of ['card','button','drop','rf'])await runInteraction(interaction);
+for(const interaction of ['card','button','drop','rf','status_error'])await runInteraction(interaction);
 console.log('Swipe model interactions passed: educational card/button/drop POST and RF V2 card POST render backend responses.');

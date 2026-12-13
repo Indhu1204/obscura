@@ -366,6 +366,19 @@ class Stage12ModelAndCircuitTests(unittest.TestCase):
         self.request(app,"/api/transactions/reset",method="POST",headers={"HTTP_X_OBSCURA_SESSION":sid})
         self.assertEqual(rf.resets,[sid])
 
+    def test_rf_only_model_status_does_not_start_the_saved_qsvc_worker(self):
+        class ExpensiveQSVCStatus:
+            calls=0
+            def status(self):
+                self.calls+=1
+                raise AssertionError("RF-only status must not launch the QSVC runtime")
+        qsvc=ExpensiveQSVCStatus()
+        app=create_app(rf_v2_adapter=StubRFV2(),qsvc_adapter=qsvc,allowed_origins=set())
+        status,models,_=self.request(app,"/api/transactions/models",query="include_qsvc=false")
+        self.assertEqual(status,200)
+        self.assertEqual({x["id"] for x in models["models"]},{"educational_simulation","rf_v2"})
+        self.assertEqual(qsvc.calls,0)
+
     def test_dataset_evaluation_metrics_prediction_only_and_idempotent_retry(self):
         rf=StubRFV2();app=create_app(rf_v2_adapter=rf,allowed_origins=set())
         records=[
@@ -587,9 +600,9 @@ class Stage12ModelAndCircuitTests(unittest.TestCase):
         self.assertEqual(status,200);self.assertEqual(overview["experiment_count"],94)
 
     @staticmethod
-    def request(app,path,*,method="GET",body=None,headers=None):
+    def request(app,path,*,method="GET",body=None,headers=None,query=""):
         raw=b"" if body is None else json.dumps(body).encode()
-        env={"REQUEST_METHOD":method,"PATH_INFO":path,"QUERY_STRING":"","CONTENT_TYPE":"application/json",
+        env={"REQUEST_METHOD":method,"PATH_INFO":path,"QUERY_STRING":query,"CONTENT_TYPE":"application/json",
              "CONTENT_LENGTH":str(len(raw)),"wsgi.input":BytesIO(raw),**(headers or {})}
         out={}
         def start(status,headers):out["status"]=status
